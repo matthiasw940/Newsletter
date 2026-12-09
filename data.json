@@ -1,70 +1,70 @@
 {
   "weather": {
-    "temp_current": 2.2,
-    "humidity": 73,
-    "wind": 22.0,
-    "temp_max": 2.2,
-    "temp_min": -2.7,
-    "precip": 2.9,
+    "temp_current": 3.3,
+    "humidity": 80,
+    "wind": 19.8,
+    "temp_max": 4.0,
+    "temp_min": 1.8,
+    "precip": 3.7,
     "description": "Leichter Regen",
     "emoji": "🌦️",
     "code": 61,
     "hourly": [
       {
         "hour": "06:00",
-        "temp": -1.4,
+        "temp": 2.6,
         "code": 3,
         "emoji": "☁️",
-        "precip": 0
+        "precip": 5
       },
       {
         "hour": "08:00",
-        "temp": -0.7,
-        "code": 2,
-        "emoji": "⛅",
-        "precip": 0
+        "temp": 3.1,
+        "code": 3,
+        "emoji": "☁️",
+        "precip": 80
       },
       {
         "hour": "10:00",
-        "temp": 0.8,
-        "code": 3,
-        "emoji": "☁️",
-        "precip": 0
+        "temp": 3.6,
+        "code": 61,
+        "emoji": "🌦️",
+        "precip": 93
       },
       {
         "hour": "12:00",
-        "temp": 1.0,
+        "temp": 3.3,
         "code": 61,
         "emoji": "🌦️",
         "precip": 100
       },
       {
         "hour": "14:00",
-        "temp": 1.9,
-        "code": 61,
-        "emoji": "🌦️",
-        "precip": 100
+        "temp": 4.0,
+        "code": 3,
+        "emoji": "☁️",
+        "precip": 70
       },
       {
         "hour": "16:00",
-        "temp": 2.2,
+        "temp": 3.4,
         "code": 61,
         "emoji": "🌦️",
-        "precip": 80
+        "precip": 95
       },
       {
         "hour": "18:00",
-        "temp": 1.7,
-        "code": 3,
-        "emoji": "☁️",
-        "precip": 100
+        "temp": 3.3,
+        "code": 61,
+        "emoji": "🌦️",
+        "precip": 70
       },
       {
         "hour": "20:00",
-        "temp": 1.5,
+        "temp": 3.7,
         "code": 61,
         "emoji": "🌦️",
-        "precip": 73
+        "precip": 45
       }
     ]
   },
@@ -98,6 +98,19 @@
       "source": "ogh.gv.at",
       "featured": false,
       "date": "2026-12-05T12:46:23.434789+00:00"
+    },
+    {
+      "id": "d25c140274bd",
+      "title": "OGH 1Ob157/26h",
+      "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261201_OGH0002_0010OB00157_26H0000_000",
+      "category": "Zivilrecht",
+      "excerpt": "",
+      "source": "RIS",
+      "featured": false,
+      "date": "2026-12-01T00:00:00",
+      "rechtsgebiet": "Zivilrecht",
+      "norm": "",
+      "summary": ""
     },
     {
       "id": "6374d19e8acf",
@@ -362,19 +375,6 @@
       "rechtsgebiet": "Strafrecht",
       "norm": "",
       "summary": ""
-    },
-    {
-      "id": "14eae9533284",
-      "title": "OGH 14Os127/26x",
-      "url": "https://ogd.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261117_OGH0002_0140OS00127_26X0000_000",
-      "category": "Strafrecht",
-      "excerpt": "",
-      "source": "RIS",
-      "featured": false,
-      "date": "2026-11-17T00:00:00",
-      "rechtsgebiet": "Strafrecht",
-      "norm": "",
-      "summary": ""
     }
   ],
   "recht_vfgh": [
@@ -401,6 +401,16 @@
     }
   ],
   "recht_eugh": [
+    {
+      "id": "850ebd0c4ea6",
+      "title": "176/2026 : 9 Dezember 2026 - Urteil des Gerichts in der Rechtssache T-8/24",
+      "url": "https://curia.europa.eu/site/jcms/p1_1000090479",
+      "category": "EuGH",
+      "excerpt": "Meta Platforms Ireland/Europäischer Datenschutzausschuss Institutionelles Recht Zielgerichtete Werbung auf Facebook und Instagram: Das Gericht bestätigt die Rechtmäßigkeit eines Beschlusses des Europäischen Datenschutzausschusses (EDSA) betreffend Meta",
+      "source": "EuGH",
+      "date": "2026-12-09T09:47:58+01:00",
+      "featured": false
+    },
     {
       "id": "abc41fef4bae",
       "title": "175/2026 : 2 Dezember 2026 - Urteile des Gerichts in den Rechtssachen",
@@ -653,19 +663,209 @@
       "date": "2026-10-22T09:53:56+02:00",
       "featured": false,
       "summary": "• **EU-Recht:** Richtlinie 2013/48/EU über das Recht auf Zugang zu einem Rechtsbeistand und Richtlinie 2010/64/EU über Dolmetscherleistungen\n\n• **SV:** Ungarn und Tschechien ermöglichten Vernehmungen von Verdächtigen ohne Rechtsbeistand, wenn dieser nicht rechtzeitig erschien.\n\n• **Rechtsfrage:** Dürfen Mitgliedstaaten die Vernehmung von Verdächtigen ohne anwesenden Anwalt durchführen, wenn dieser eine Frist überschreitet?\n\n• **Entscheidung:** Nein – beide Länder verstoßen gegen Unionsrecht; das Recht auf Zugang zu einem Rechtsbeistand darf nicht durch Fristen faktisch aufgehoben werden.\n\n• **Bedeutung:** Stärkt die Verfahrensrechte von Verdächtigen in der EU und zwingt nationale Strafverfahrensordnungen zur Anpassung an unionsrechtliche Mindestvorgaben."
-    },
-    {
-      "id": "1e6240cab7d1",
-      "title": "151/2026 : 15 Oktober 2026 - Schlussanträge der Generalanwältin/des Generalanwalts in der Rechtssache C-627/24 P",
-      "url": "https://curia.europa.eu/site/jcms/p1_1000088593",
-      "category": "EuGH",
-      "excerpt": "Bytedance v Commission",
-      "source": "EuGH",
-      "date": "2026-10-15T10:21:59+02:00",
-      "featured": false
     }
   ],
   "recht_news": [
+    {
+      "id": "58eaebd384bf",
+      "title": "Hoher Zeitdruck, dicke Bretter: Wer zahlt für die Landwirtschaft in Europa, wenn Budgets knapper werden?",
+      "url": "https://www.derstandard.at/story/3000000353204/hoher-zeitdruck-dicke-bretter-wer-zahlt-fuer-die-landwirtschaft-in-europa-wenn-budgets-knapper-werden?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Während die EU den Finanzrahmen für 2028 bis 2034 schnürt, spitzt sich eine entscheidende Diskussion zu: Die hohen Förderungen für Agrar-Riesen sollen eine Obergrenze bekommen. Noch stellen sich einige Staaten quer",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T15:37:06+00:00",
+      "featured": false
+    },
+    {
+      "id": "8dca288444e4",
+      "title": "Weihnachten zwischen Kaufrausch und Konsumkrise: Advent verliert an Glanz",
+      "url": "https://www.derstandard.at/story/3000000353300/weihnachten-zwischen-kaufrausch-und-konsumkrise-advent-verliert-an-glanz?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Weniger Billigpakete aus China, sparsame Konsumenten und Streit um höhere Gehälter: Das Weihnachtsgeschäft hält Händler alle Jahre wieder in Atem. Die Debatte um offene Sonntage bleibt ein Schattenboxen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T15:30:28+00:00",
+      "featured": false
+    },
+    {
+      "id": "2312391aa868",
+      "title": "Trump soll Fed zu Zinssenkung gedrängt haben – an der Börse rechnet niemand damit",
+      "url": "https://www.derstandard.at/story/3000000353222/trump-soll-fed-zu-zinssenkung-gedraengt-haben-an-der-boerse-rechnet-niemand-damit?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Während Donald Trump auf niedrigere Zinsen drängt, kämpft die US-Notenbank mit hartnäckiger Inflation. An den Finanzmärkten wächst die Sorge, dass die Geldpolitik der Wirtschaft zunehmend schaden könnte",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T14:30:56+00:00",
+      "featured": false
+    },
+    {
+      "id": "cafd20858246",
+      "title": "Widerstandsprozess gegen Familienvater, den acht Polizisten bändigen mussten",
+      "url": "https://www.derstandard.at/story/3000000353330/widerstandsprozess-gegen-familienvater-den-acht-polizisten-baendigen-mussten?ref=rss",
+      "category": "Der Standard Recht",
+      "excerpt": "Ein unbescholtener 47-Jähriger soll versucht haben, einen Polizisten zu schlagen. Er fühlt sich ungerecht behandelt",
+      "source": "Der Standard Recht",
+      "date": "2026-12-09T14:28:46+00:00",
+      "featured": false
+    },
+    {
+      "id": "63eec085dc47",
+      "title": "Online-Glücksspiel wurde liberalisiert",
+      "url": "https://www.derstandard.at/story/3000000353361/online-gluecksspiel-wurde-liberalisiert?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Scharfe Kritik der Grünen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T14:28:02+00:00",
+      "featured": false
+    },
+    {
+      "id": "4a6ed1e43359",
+      "title": "Nulllohnrunde für 38,5-Stunden-Woche in Consultingbranche",
+      "url": "https://www.derstandard.at/story/3000000353356/nulllohnrunde-fuer-385-stunden-woche-in-consultingbranche?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "3,75 Prozent mehr für Teilzeitbeschäftigte",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T14:11:35+00:00",
+      "featured": false
+    },
+    {
+      "id": "40101be0fea9",
+      "title": "Österreich nahm weitere 1,25 Milliarden an Schulden auf",
+      "url": "https://www.derstandard.at/story/3000000353342/oesterreich-nahm-weitere-125-milliarden-an-schulden-auf?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Insgesamt wurden heuer rund 43 Milliarden Euro begeben",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T14:00:22+00:00",
+      "featured": false
+    },
+    {
+      "id": "06d9d100be92",
+      "title": "Julian Jäger, ein Flughafen-Liebhaber, fährt nun Bahn",
+      "url": "https://www.derstandard.at/story/3000000353311/julian-jaeger-ein-flughafen-liebhaber-faehrt-nun-bahn?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Der bisherige Flughafen-Wien-Chef wechselt an die Spitze der ÖBB. Auf ihn wartet eine Reihe an Herausforderungen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T13:34:57+00:00",
+      "featured": false
+    },
+    {
+      "id": "aae4f778f46c",
+      "title": "Konten für digitalen Euro laut EZB-Chefin auf 3000 Euro begrenzt",
+      "url": "https://www.derstandard.at/story/3000000353317/konten-f252r-digitalen-euro-laut-ezb-chefin-auf-3000-euro-begrenzt?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "EZB-Präsidentin Lagarde entgegnet damit den Sorgen der Banken vor einer Entziehung ihrer Einlagen. Der Start des digitalen Euros ist noch offen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T12:35:05+00:00",
+      "featured": false
+    },
+    {
+      "id": "9daa7dc3045e",
+      "title": "Boeing plant Abbau von rund 2500 Arbeitsplätzen",
+      "url": "https://www.derstandard.at/story/3000000353307/boeing-plant-abbau-von-rund-2500-arbeitspl228tzen?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Das Unternehmen lässt offen, wo genau die Stellen wegfallen. Experten äußern Sorgen um die Produktion der 737",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T11:53:52+00:00",
+      "featured": false
+    },
+    {
+      "id": "808c9fc1a568",
+      "title": "Diversion bei Prozess um Korruption im Verteidigungsministerium",
+      "url": "https://www.derstandard.at/story/3000000353233/diversion-bei-prozess-um-korruption-im-verteidigungsministerium?ref=rss",
+      "category": "Der Standard Recht",
+      "excerpt": "Ein 63-jähriger Beamter soll von einem Unternehmer über drei Jahre lang \"Provisionen\" kassiert haben, um ihm Aufträge zu geben. Angeblich ein Einzelfall",
+      "source": "Der Standard Recht",
+      "date": "2026-12-09T11:33:31+00:00",
+      "featured": false
+    },
+    {
+      "id": "9645aa30b4ce",
+      "title": "K.-o.-Tropfen: Nicht das Glas ist das Problem",
+      "url": "https://www.derstandard.at/story/3000000352977/k-o-tropfen-nicht-das-glas-ist-das-problem?ref=rss",
+      "category": "Der Standard Recht",
+      "excerpt": "K.-o.-Tropfen sind kein Partyscherz, sondern Gewalt",
+      "source": "Der Standard Recht",
+      "date": "2026-12-09T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "57d21085eb46",
+      "title": "Alle Jahre wieder wartet die Steuererklärung: Wie kann man am meisten herausholen?",
+      "url": "https://www.derstandard.at/story/3000000353105/alle-jahr-wieder-wartet-die-steuererklaerung-wie-kann-man-am-meisten-herausholen?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Telearbeit, Werbungskosten, Spenden, Investitionen – all das kann steuerlich abgesetzt werden. Was man dazu wissen muss und wo es neue Regelungen gibt",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T11:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "c43ed557d4a8",
+      "title": "Neue ÖBB-Führung: Um diese Probleme muss sich Julian Jäger kümmern",
+      "url": "https://www.derstandard.at/story/3000000353227/neue-oebb-spitze-fix-flughafen-chef-jaeger-fuehr-kuenftig-staatsbahn?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Julian Jäger ist seit 2011 Vorstandsmitglied des Flughafen Wien. Kommendes Jahr wechselt er an die Spitze des ÖBB-Konzerns. Welche Herausforderungen warten auf ihn?",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T10:34:31+00:00",
+      "featured": false
+    },
+    {
+      "id": "2089020e8281",
+      "title": "VW zahlt bis zu 50.000 Euro extra für schnellen Abgang",
+      "url": "https://www.derstandard.at/story/3000000353254/vw-zahlt-bis-zu-50000-euro-extra-fuer-schnellen-abgang?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Volkswagen treibt den Stellenabbau voran. Wer schnell unterschreibt, bekommt mehrere Zehntausend Euro zusätzlich. Wie viel es wirklich ist, hängt vom Gehalt ab",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T09:56:21+00:00",
+      "featured": false
+    },
+    {
+      "id": "0f6e19d9292e",
+      "title": "Heute ist Tag der Entscheidung: Wer führt künftig die ÖBB – und was sind die Herausforderungen?",
+      "url": "https://www.derstandard.at/story/3000000353095/tag-der-entscheidung-bei-den-oebb-wer-fuehrt-kuenftig-den-konzern?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Der ÖBB-Aufsichtsrat entscheidet am Mittwoch über die Konzernspitze. Favorit ist Flughafen-Wien-Vorstand Julian Jäger. Seine Bestellung könnte ein regelrechtes Personalkarussell auslösen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-09T04:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "cf9c21117165",
+      "title": "Einigung der EU-Staaten zu Lockerungen von \"Verbrenner-Aus\" angestrebt",
+      "url": "https://www.derstandard.at/story/3000000353162/einigung-der-eu-staaten-zu-lockerungen-von-verbrenner-aus-angestrebt?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Bei Beratungen am Mittwoch könnte eine Verständigung den Weg für einen förmlichen Beschluss der EU-Staaten ebnen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-08T17:56:44+00:00",
+      "featured": false
+    },
+    {
+      "id": "5ede757d2609",
+      "title": "Volkswagen-Vorstand ringt um Softwarestrategie",
+      "url": "https://www.derstandard.at/story/3000000353161/volkswagen-vorstand-ringt-um-softwarestrategie-kreise?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Ein Insider spricht von einem \"Machtkampf\" im Vorstand",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-08T17:49:28+00:00",
+      "featured": false
+    },
+    {
+      "id": "6b090965e68a",
+      "title": "Stille Nacht, heimliche KI: Wenn beim Geschenke suchen die Technik hilft",
+      "url": "https://www.derstandard.at/story/3000000352599/stille-nacht-heimliche-ki-wenn-beim-geschenke-suchen-die-technik-hilft?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Immer mehr Menschen lassen sich durch eine KI inspirieren, um im Weihnachtsstress Zeit zu sparen. Eine Umfrage zeigt, dass die Beschenkten das aber nicht wirklich wissen wollen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-08T17:20:20+00:00",
+      "featured": false
+    },
+    {
+      "id": "c5612bc9de9b",
+      "title": "Wie sich die Autoindustrie auf die neue Realität einstellt",
+      "url": "https://www.derstandard.at/story/3000000352781/wie-sich-die-autoindustrie-auf-die-neue-realitaet-einstellt?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Bei Audi könnten weitere 12.500 Jobs wegfallen. Mehr Arbeit fürs gleiche Geld gilt künftig bei Mercedes. Bei VW wird noch gerungen. Für die Autobranche neigt sich ein düsteres Jahr dem Ende zu. Das trifft auch die Zulieferer hart",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-08T16:55:57+00:00",
+      "featured": false
+    },
     {
       "id": "f8a0e0dcd9c5",
       "title": "EZB-Chefvolkswirt warnt Frankreich: Hilfe nur bei Marktpanik",
@@ -715,209 +915,59 @@
       "source": "Der Standard Wirtschaft",
       "date": "2026-12-08T10:07:45+00:00",
       "featured": false
-    },
-    {
-      "id": "ef65912c86b1",
-      "title": "Wenn der Kühlschrank heizt: Wer haftet für den Supermarkt-Hack?",
-      "url": "https://www.derstandard.at/story/3000000352332/wenn-der-kuehlschrank-heizt-wer-haftet-fuer-den-supermarkt-hack?ref=rss",
-      "category": "Der Standard Recht",
-      "excerpt": "Nach einem Hackerangriff auf Supermarktkühlungen stellt sich die Frage, wer für verdorbene Lebensmittel und Millionenverluste aufkommen muss",
-      "source": "Der Standard Recht",
-      "date": "2026-12-08T07:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "8a1b3b5dff8f",
-      "title": "Recycling-Wirtschaft steckt in einem Teufelskreis – dabei gäbe es genug Plastikmüll",
-      "url": "https://www.derstandard.at/story/3000000351793/recycling-wirtschaft-steckt-in-einem-teufelskreis-dabei-gaebe-es-genug-plastikmuell?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Europa sammelt und sortiert immer mehr Kunststoffabfälle, gleichzeitig schwinden die Kapazitäten für die Weiterverarbeitung. Neu produziertes Plastik ist einfach billiger",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-08T04:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "32e961c60ef5",
-      "title": "China exportiert mehr Maschinen nach Deutschland als umgekehrt",
-      "url": "https://www.derstandard.at/story/3000000353082/china-exportiert-mehr-maschinen-nach-deutschland-als-umgekehrt?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "China exportierte nach Deutschland Maschinen um 10,8 Milliarden Euro; deutsche Lieferungen lagen bei 10,7 Milliarden Euro",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T22:03:07+00:00",
-      "featured": false
-    },
-    {
-      "id": "c445da908a31",
-      "title": "Möglicher Cyberangriff: Hackergruppe will 80 Mio. Dollar von Nestlé",
-      "url": "https://www.derstandard.at/story/3000000353072/nestle-untersucht-m246glichen-hackerangriff?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Laut Unternehmensangaben werden Hinweise auf einen möglichen Cybersicherheitsvorfall geprüft. Externe Experten wurden hinzugezogen",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T18:51:39+00:00",
-      "featured": false
-    },
-    {
-      "id": "d7780f98c1fc",
-      "title": "Paketzusteller erhalten ab 2027 um 3,3 Prozent mehr Gehalt",
-      "url": "https://www.derstandard.at/story/3000000353063/paketzusteller-erhalten-ab-2027-um-33-prozent-mehr-gehalt?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Die EU möchte auch das Arbeiten im Ausland erleichtern, indem Sozialversicherungsdokumente digital anforderbar sind",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T15:56:50+00:00",
-      "featured": false
-    },
-    {
-      "id": "32ea2e6c2f5d",
-      "title": "Audi baut Fabrik in den USA und streicht Tausende Jobs in Deutschland",
-      "url": "https://www.derstandard.at/story/3000000353056/audi-aufsichtsrat-f252r-werk-in-usa?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Ende Oktober hatten US-Präsident Donald Trump und Audi-Chef Gernot Döllner bei einem Wahlkampfauftritt Pläne für ein Werk in den Vereinigten Staaten verkündet",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T15:24:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "ec285b86a9a4",
-      "title": "Mehrheit der Händler sperrt zu Mariä Empfängnis auf, aber es gibt Ausnahmen",
-      "url": "https://www.derstandard.at/story/3000000353028/8-dezember-mehrheit-der-h228ndler-sperrt-am-feiertag-auf?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Die Rewe-Gruppe (Billa, Bipa, Penny) und Lidl sowie kleinere Händler haben geschlossen. Seit 1995 dürfen die Geschäfte am 8. Dezember offen bleiben",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T13:40:50+00:00",
-      "featured": false
-    },
-    {
-      "id": "20a6c9fa98ef",
-      "title": "Diebstahlsprozess gegen zwei von neun Geschwistern um falsche Wimpern und Puderzucker",
-      "url": "https://www.derstandard.at/story/3000000352974/diebstahlsprozess-gegen-zwei-von-neun-geschwistern-um-falsche-wimpern-und-puderzucker?ref=rss",
-      "category": "Der Standard Recht",
-      "excerpt": "Zwei unbescholtene Jugendliche sollen in mehreren Geschäften Waren nicht bezahlt haben. Warum, wissen sie eigentlich nicht",
-      "source": "Der Standard Recht",
-      "date": "2026-12-07T13:36:52+00:00",
-      "featured": false
-    },
-    {
-      "id": "7e30edf99d74",
-      "title": "Nach Deal zu Beteiligung: Lufthansa bietet auch für vollständige Übernahme der TAP",
-      "url": "https://www.derstandard.at/story/3000000353011/lufthansa-bietet-f252r-vollst228ndige-220bernahme-der-tap?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Die derzeitige Lufthansa-Offerte für eine vollständige Übernahme beläuft sich laut portugiesischem Staatssekretär für Infrastruktur auf 2,552 Milliarden Euro",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T12:17:33+00:00",
-      "featured": false
-    },
-    {
-      "id": "baeeadc3580e",
-      "title": "Mega-Deal scheitert: Tesla und SpaceX beenden Fusionsgespräche",
-      "url": "https://www.derstandard.at/story/3000000353008/mega-deal-scheitert-tesla-und-spacex-beenden-fusionsgespr228che?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Die Sonderausschüsse beider Unternehmen konnten sich nicht auf die notwendigen Bedingungen einigen",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T12:11:28+00:00",
-      "featured": false
-    },
-    {
-      "id": "08c3e175d884",
-      "title": "Deutsche Maschinenbauer: Investitionen wegen fehlender Reformen immer weniger attraktiv",
-      "url": "https://www.derstandard.at/story/3000000352999/fokus-1-zu-viel-b252rokratie-und-hohe-kosten-vdma-sendet-warnsignal?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Zu viel Bürokratie verschrecke die Unternehmen. Außerdem erfüllt die mögliche Wahl eines AfD-Ministerpräsidenten in Sachsen-Anhalt den VDMA-Präsidenten mit \"großer Sorge\"",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T11:55:57+00:00",
-      "featured": false
-    },
-    {
-      "id": "27a573473ad2",
-      "title": "Insider: Agrarchemiekonzern Syngenta streicht rund 1000 Stellen",
-      "url": "https://www.derstandard.at/story/3000000353000/insider-agrarchemiekonzern-syngenta-streicht-rund-1000-stellen?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Das Schweizer Unternehmen verzeichnete im dritten Quartal einen Umsatzrückgang von zehn Prozent",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T11:52:55+00:00",
-      "featured": false
-    },
-    {
-      "id": "b1584197c03b",
-      "title": "EU-Minister segnen Reform für mehr Saatgut-Vielfalt ab",
-      "url": "https://www.derstandard.at/story/3000000352985/eu-minister-segnen-reform-f252r-mehr-saatgut-vielfalt-ab?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Die Verfügbarkeit von hochwertigem, resistentem Saatgut soll mehr Ernährungssicherheit bringen",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T10:51:48+00:00",
-      "featured": false
-    },
-    {
-      "id": "10b066bd33da",
-      "title": "Welche Steuerersparnis steckt in betrieblichen Investitionen?",
-      "url": "https://www.derstandard.at/story/3000000352202/welche-steuerersparnis-steckt-in-betrieblichen-investitionen?ref=rss",
-      "category": "Der Standard Recht",
-      "excerpt": "Gewinnfreibetrag und Investitionsfreibetrag lassen sich kombinieren und schaffen zusätzliche steuerliche Vorteile für Unternehmer:innen und Freiberufler:innen",
-      "source": "Der Standard Recht",
-      "date": "2026-12-07T09:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "fb9aa6241f3d",
-      "title": "Ölpreise legen zu, jüngster Rückgang vorerst gestoppt",
-      "url": "https://www.derstandard.at/story/3000000352928/oelpreise-legen-zu-juengster-rueckgang-vorerst-gestoppt?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Marktbeobachter erklärten den Anstieg mit geopolitischen Risiken im Nahen Osten, die stärker in den Fokus am Ölmarkt gerückt sind",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T08:34:27+00:00",
-      "featured": false
-    },
-    {
-      "id": "5ecc3c90965e",
-      "title": "Veranlagung im Ruhestand: Mit diesen Grundsätzen fährt man am besten",
-      "url": "https://www.derstandard.at/story/3000000352647/veranlagung-im-ruhestand-mit-diesen-grundsaetzen-faehrt-man-am-besten?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Wer von dem bisher vorgesorgtem Kapital zehren will, dem drohen mehr Risiken als beim Ansparen. Wie man ein Sicherheitsnetz einzieht, ohne auf die Ertragskraft der Aktienmärkte zu verzichten",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-07T05:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "874413a37101",
-      "title": "Auf den Absturz folgt bei Bitcoin eine Erholung",
-      "url": "https://www.derstandard.at/story/3000000352862/auf-den-absturz-folgt-bei-bitcoin-eine-erholung?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Die Furcht geht um, dass Künstliche Intelligenz die Verschlüsselung von Kryptowährungen knacken könnte.",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-06T17:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "afb3d25f0da8",
-      "title": "Der Bund holt sich mehr Macht über die Energiepolitik – aber nicht über die Windräder",
-      "url": "https://www.derstandard.at/story/3000000352861/der-bund-holt-sich-mehr-macht-ueber-die-energiepolitik-aber-nicht-ueber-die-windraeder?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Der größte Wurf in der Reformpartnerschaft dürfte in der Energiepolitik gelingen. Neben einer Verfassungsänderung verspricht die Koalition auch milliardenschwere Einsparungen bei Netzkosten. Die Studie dahinter ist aber noch nicht fertig",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-06T15:34:16+00:00",
-      "featured": false
-    },
-    {
-      "id": "e607c19b0c40",
-      "title": "Vor der ÖBB-Chefbestellung gehen die Wogen hoch",
-      "url": "https://www.derstandard.at/story/3000000352837/vor-der-oebb-chefbestellung-gehen-die-wogen-hoch?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Eine ganze Reihe an prominenten Unterstützerinnen wirft sich für Silvia Angelo als ÖBB-Chefin in die Bresche. Aufsichtsratschefin Brigitte Ederer versteht die Aufregung, verteidigt aber die Entscheidung für Julian Jäger",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-06T12:29:41+00:00",
-      "featured": false
-    },
-    {
-      "id": "8773c8348f77",
-      "title": "China is defying the laws of economics to manufacture ever more",
-      "url": "https://www.derstandard.at/story/3000000352485/china-is-defying-the-laws-of-economics-to-manufacture-ever-more?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Its share of the world’s factories is likely to grow even higher over the next few years",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-06T12:03:40+00:00",
-      "featured": false
     }
   ],
   "recht_intl": [
+    {
+      "id": "22111ec3a794",
+      "title": "Unverbindlich verbindlich",
+      "url": "https://verfassungsblog.de/frankreich-proteste-macron-versammlungsfreiheit/",
+      "category": "Frankreich",
+      "excerpt": "Menschenrechte als effektive Begrenzung legitimer Staatsgewalt verdankt Europa bekanntlich (auch) einer französischen Errungenschaft. Wie wenig selbstverständlich dies ist, lässt sich derzeit ausgerechnet in Frankreich beobachten: Auf die jüngsten Proteste reagierte die Exekutive mit zahlreichen Maßnahmen, die in ihrer Summe geeignet sind, Freiheitsrechte, allen voran die Demonstrationsfreiheit, schleichend zu entwerten. Die Linie gab eine unverbindliche Erklärung Staatspräsident Macrons vor. Gerade ihre Unverbindlichkeit bewahrte sie aber vor gerichtlicher Beanstandung durch den Conseil d'État. The post Unverbindlich verbindlich appeared first on Verfassungsblog.",
+      "source": "Verfassungsblog",
+      "date": "2026-12-09T15:54:08+00:00",
+      "featured": false
+    },
+    {
+      "id": "d5f75c13de80",
+      "title": "The Duty of Third States to Prevent Genocide after The Gambia v. Myanmar: From ‘No Finding? No Problem!’ to ‘No Finding, No Problem!’",
+      "url": "https://www.ejiltalk.org/the-duty-of-third-states-to-prevent-genocide-after-the-gambia-v-myanmar-from-no-finding-no-problem-to-no-finding-no-problem/",
+      "category": "Domestic Courts",
+      "excerpt": "One of the most consequential developments in the International Court of Justice’s recent judgment in The Gambia v. Myanmar is the Court’s departure from the position adopted in the 2007 Bosnia v. Serbia ruling that a breach of the duty to prevent genocide requires genocide to have actually been committed. Whereas the question of whether […]",
+      "source": "EJIL:Talk!",
+      "date": "2026-12-09T14:00:14+00:00",
+      "featured": false
+    },
+    {
+      "id": "1f13c4afaa0a",
+      "title": "Democratic Self-Defence at Europe’s Borders",
+      "url": "https://verfassungsblog.de/democratic-self-defence-at-europes-borders/",
+      "category": "Asylum",
+      "excerpt": "In its Grand Chamber judgments of 24 November 2026, the European Court of Human Rights examined the applicants’ removal to Belarus in the context of the instrumentalisation of migration by the Belarusian authorities. I propose democratic self-defence as a conceptual framework for understanding and critically assessing the Court’s response to externally orchestrated hybrid threats. Given the absolute character of Article 3, I argue that the Court’s adaptation of procedural obligations risks undermining the practical effectiveness of its substantive guarantee and, consequently, the very Convention system it seeks to protect. The post Democratic Self-Defence at Europe’s Borders appeared first on Verfassungsblog.",
+      "source": "Verfassungsblog",
+      "date": "2026-12-09T12:59:54+00:00",
+      "featured": false
+    },
+    {
+      "id": "67bfa916d3d9",
+      "title": "The Gambia v. Myanmar: Rethinking the ‘Only Reasonable Inference’ Test and the Coexistence of Intents?",
+      "url": "https://www.ejiltalk.org/the-gambia-v-myanmar-rethinking-the-only-reasonable-inference-test-and-the-coexistence-of-intents/",
+      "category": "EJIL Analysis",
+      "excerpt": "Marko Milanovic’s two posts provided a thorough analysis of the entire judgment in The Gambia v. Myanmar and examined whether the Court had changed its approach to genocide (here and here). This post focuses specifically on one aspect of the judgment–perhaps its most crucial one–namely the “only reasonable inference” test. The Court addressed this test […]",
+      "source": "EJIL:Talk!",
+      "date": "2026-12-09T08:00:49+00:00",
+      "featured": false
+    },
+    {
+      "id": "ae09a25a82f8",
+      "title": "Internet Blackouts, Starlink and the Problem of Self-Created Infeasibility under International Humanitarian Law",
+      "url": "https://www.ejiltalk.org/internet-blackouts-starlink-and-the-problem-of-self-created-infeasibility-under-international-humanitarian-law/",
+      "category": "Armed Conflict",
+      "excerpt": "The Myanmar military conducted 581 airstrikes between July and September 2026, killing at least 353 civilians, according to the Myanmar Internet Project. Of these, 562 hit areas where the military had cut off the internet. Myanmar’s military has cut off phone and internet services in more than 40 per cent of townships around the country. […]",
+      "source": "EJIL:Talk!",
+      "date": "2026-12-08T22:00:49+00:00",
+      "featured": false
+    },
     {
       "id": "3984dff7561f",
       "title": "Patriotisiertes Engagement",
@@ -1117,307 +1167,257 @@
       "source": "Verfassungsblog",
       "date": "2026-12-03T09:33:32+00:00",
       "featured": false
-    },
-    {
-      "id": "1ee2afec0eac",
-      "title": "Whose Security?",
-      "url": "https://verfassungsblog.de/french-police-weapons/",
-      "category": "English Articles",
-      "excerpt": "On 20 November 2026, the French Sénat gave final approval to legislation establishing a presumption of lawfulness for police officers and gendarmes who use their weapons. Although formally neutral, the legislation operates within a system marked by racial inequalities: young men perceived as Black or Maghrebi are disproportionately subjected to police intervention. The presumption risks entrenching these inequalities by strengthening the legal position of those exercising state violence while making accountability more difficult for populations disproportionately exposed to it. The post Whose Security? appeared first on Verfassungsblog.",
-      "source": "Verfassungsblog",
-      "date": "2026-12-02T15:01:01+00:00",
-      "featured": false
-    },
-    {
-      "id": "5b35ba1b5d7b",
-      "title": "Reparation for the Rohingya: Some Preliminary Observations on The Gambia v. Myanmar",
-      "url": "https://www.ejiltalk.org/reparation-for-the-rohingya-some-preliminary-observations-on-the-gambia-v-myanmar/",
-      "category": "EJIL Analysis",
-      "excerpt": "Introduction The merits judgment of 19 November 2026 in The Gambia v Myanmar is a remarkable document. The Court’s first finding of the commission of genocide by a state itself – apart from questions of substantive violations and evidentiary issues – also gives rise to important reflections on the law of state responsibility (see also […]",
-      "source": "EJIL:Talk!",
-      "date": "2026-12-02T14:00:51+00:00",
-      "featured": false
-    },
-    {
-      "id": "25b6a0319cd6",
-      "title": "Merchant Ships as Drone Launchpads – Maritime Law and Aviation Law at the Crossroads",
-      "url": "https://www.ejiltalk.org/merchant-ships-as-drone-launchpads-maritime-law-and-aviation-law-at-the-crossroads/",
-      "category": "Armed Conflict",
-      "excerpt": "Background of the Discussion It was recently reported that two seafarers were prosecuted by the authorities of Singapore (in separate cases) under the Singaporean Air Navigation Act 1966 and the 2019 unmanned aircraft regulations of Singapore. Apparently, both seafarers flew drones – without a permit – from tankers anchored off Singapore, located in the Territorial […]",
-      "source": "EJIL:Talk!",
-      "date": "2026-12-02T08:00:33+00:00",
-      "featured": false
-    },
-    {
-      "id": "b55866457b3e",
-      "title": "From Buzzword to Legal Category",
-      "url": "https://verfassungsblog.de/addictive-design/",
-      "category": "English Articles",
-      "excerpt": "Over the last two months, the European Commission has proposed two major legislative proposals that may significantly change the legal framework for digital technologies in the EU: the KIDS Act and the long-awaited Digital Fairness Act. The proposals differ in scope, but they share one notable feature. For the first time, the term “addictive design” appears in the operative provisions of an EU legislative text. The post From Buzzword to Legal Category appeared first on Verfassungsblog.",
-      "source": "Verfassungsblog",
-      "date": "2026-12-01T19:02:25+00:00",
-      "featured": false
-    },
-    {
-      "id": "5fa8ae7ce703",
-      "title": "The UN’s Project to Renew the International Tax System: The Impasse We All Knew Was Coming",
-      "url": "https://www.ejiltalk.org/the-uns-project-to-renew-the-international-tax-system-the-impasse-we-all-knew-was-coming/",
-      "category": "EJIL Analysis",
-      "excerpt": "International taxation is undergoing a profound yet highly contested transformation. Traditionally, the field has been characterised by a pronounced emphasis on fiscal sovereignty and a fragmented institutional and normative architecture. Rather than being governed by a comprehensive multilateral framework, its international legal rules have developed predominantly through an extensive yet normatively narrow network of bilateral […]",
-      "source": "EJIL:Talk!",
-      "date": "2026-12-01T14:00:08+00:00",
-      "featured": false
     }
   ],
   "national": [
     {
-      "id": "d92f0495a1db",
-      "title": "Demokratin Ocasio-Cortez will für US-Senat kandidieren",
-      "url": "https://orf.at/stories/3450454/",
-      "category": "Ausland",
+      "id": "1d4697721c4f",
+      "title": "Bundeskanzler Stocker zu „Herbst der Ergebnisse“",
+      "url": "https://orf.at/stories/3450571/",
+      "category": "Inland",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-08T15:24:42+01:00",
+      "date": "2026-12-09T18:24:02+01:00",
       "featured": false
     },
     {
-      "id": "220483cf1409",
-      "title": "Schauspielerin Cornelia Froboess gestorben",
-      "url": "https://orf.at/stories/3450453/",
-      "category": "Kultur",
+      "id": "139c2112ddaf",
+      "title": "Prinzessin Dianas „Revenge Dress“ erzielte bei Auktion 5,8 Mio. Dollar",
+      "url": "https://orf.at/stories/3450570/",
+      "category": "Chronik",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-08T15:23:07+01:00",
+      "date": "2026-12-09T18:21:47+01:00",
       "featured": false
     },
     {
-      "id": "5400562ee0f8",
-      "title": "GB: Künftig Lebenslang für Sex mit unter 16-Jährigen",
-      "url": "https://orf.at/stories/3450448/",
-      "category": "Ausland",
+      "id": "5c18fac81d2c",
+      "title": "Wehrdienstreform im Nationalrat verabschiedet",
+      "url": "https://orf.at/stories/3450567/",
+      "category": "Inland",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-08T15:03:47+01:00",
+      "date": "2026-12-09T18:06:39+01:00",
       "featured": false
     },
     {
-      "id": "9cd4ddfa4a6f",
-      "title": "Chaos und Emotion in Magdeburger Landtag",
-      "url": "https://orf.at/stories/3450445/",
-      "category": "Ausland",
-      "excerpt": "Die Wahl von Ulrich Siegmund (AfD) zum Ministerpräsidenten des deutschen Bundeslands Sachsen-Anhalt am Dienstag hat in mehrerlei Hinsicht für Chaos gesorgt. Es gab Störaktionen und Feueralarm. Vor dem Landtag in Magdeburg kam es zu Demos und kleineren Zusammenstößen.",
-      "source": "ORF",
-      "date": "2026-12-08T14:50:26+01:00",
-      "featured": false
-    },
-    {
-      "id": "25bf4138caa4",
-      "title": "5.000 Jahre alte Zeugen: England erlaubt Heiraten in Stonehenge",
-      "url": "https://kurier.at/politik/ausland/england-stonehenge/403211369",
-      "category": "Politik/Ausland",
-      "excerpt": "Kaum eine prähistorische Stätte – die Pyramiden von Gizeh vielleicht ausgenommen – ist weltweit derart bekannt wie Stonehenge. Mehr als eine Million Menschen besuchen den Steinkreis in Südengland jedes Jahr, erkunden die präzise angeordneten, mächtigen Sarsen- und kleineren Blausteine.Doch auch nach 5.000 Jahren gibt der Steinkreis weiter Rätsel auf: War es ein Heiligtum, eine Begräbnisstätte oder doch ein Sonnenkalender? Wie wurden die Steine transportiert? Und wie wurden sie so bearbeitet, sodass sie beim Anschlagen klangvolle Töne abgeben?Bis die Steine uns scheidenZumindest eine Frage erhält kommendes Jahr eine neue Antwort. Ja, heißt es ab 2027, in Stonehenge darf geheiratet werden. Der Denkmalpflege-Verein English Heritage, der die UNESCO-Welterbestätte betreut, nimmt ab 1. Jänner 20",
-      "source": "Kurier",
-      "date": "2026-12-08T14:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "af379f7f5d9a",
-      "title": "Schauspielerin und Sängerin Cornelia Froboess gestorben",
-      "url": "https://kurier.at/kultur/todesfall-schauspielerin-saengerin-cornelia-froboess/403211510",
-      "category": "Kultur",
-      "excerpt": "Cornelia Froboess landete ihren wohl größten Hit bereits als Siebenjährige mit „Pack die Badehose ein“. Vom Kinderstar der Nachkriegszeit entwickelte sie sich zum westdeutschen Teenie-Idol, bevor sie ihrer Karriere eine neue Richtung gab: Froboess ließ den Schlager hinter sich und wurde zur geachteten Bühnen- und Filmschauspielerin. Nun ist sie laut deutschen Medienberichten gestorben.Geboren wird Froboess am 28. Oktober 1943 in Wriezen an der Oder, aber eigentlich ist sie Ur-Berlinerin. Zur Welt kommt sie dort nur, weil ihre hochschwangere Mutter sich während des Zweiten Weltkriegs zeitweise dort vor Bombenangriffen in Sicherheit bringt. Froeboess wächst im Berliner Bezirk Wedding auf. Das ist der „Berliner Göre“ auch nach Jahrzehnten noch anzuhören, Berlinerisch beherrscht sie perfekt.De",
-      "source": "Kurier",
-      "date": "2026-12-08T14:25:31+00:00",
-      "featured": false
-    },
-    {
-      "id": "f9629cba9b12",
-      "title": "US-Notenbank dürfte Leitzins anheben",
-      "url": "https://kurier.at/wirtschaft/us-notenbank-leitzins-anhebung-2026/403211508",
-      "category": "Wirtschaft",
-      "excerpt": "Angesichts der hohen Inflation wird die US-Notenbank Fed ihre Leitzinsen an diesem Mittwoch voraussichtlich anheben. Die überwiegende Mehrheit der von Bloomberg befragten Volkswirte erwartet, dass der Leitzins um 0,25 Prozentpunkte erhöht wird. Die Zinsspanne würde dann zwischen 4,00 und 4,25 Prozent liegen.Auch nach schwachen Arbeitsmarktdaten für den Monat November, die am Freitag veröffentlicht wurden, gibt es am Markt keinen Zweifel, dass die Fed ihren Leitzins anheben wird. Eine Reihe von Fed-Vertretern hatte klare Signale für eine Erhöhung gegeben. Notenbankchef Kevin Warsh hatte auf der Sitzung Mitte September erstmals in seiner Amtszeit den Leitzins um 0,25 Prozentpunkte angehoben. Auf der Sitzung Ende Oktober wurde der Leitzins bestätigt. Fed-Mitglied Christopher Waller hatte für ",
-      "source": "Kurier",
-      "date": "2026-12-08T14:22:35+00:00",
-      "featured": false
-    },
-    {
-      "id": "4194cdb839ce",
-      "title": "Selenskij: Verbündete sollten Raketen in Ukraine abschießen",
-      "url": "https://kurier.at/politik/ausland/ukraine-selenskjj-verbuendete-raketen-in-ukraine-abschiessen/403211507",
-      "category": "Politik/Ausland",
-      "excerpt": "Der ukrainische Präsident Wolodimir Selenskij hat mit Nachdruck für den Einsatz von westlichen Kampfjets beim Abschuss von russischen Drohnen und Raketen auf dem Gebiet seines Landes geworben. Die Ukraine habe selbst nicht genug Flugzeuge und Flugabwehrraketen, um die Angriffe abzuwehren, sagte Selenskij laut einer Mitteilung in seinem Telegram-Kanal.„Für die Flugzeuge und Piloten unserer Partner wäre es nicht gefährlich, Raketen abzuschießen, die in Richtung der westlichen Regionen der Ukraine und anschließend nach Polen und in andere Länder fliegen“, sagte er. „Wir nutzen alte F-16, und sie schießen heute 80 Prozent der Marschflugkörper ab. Das ist ein enormes Ergebnis“, erklärte Selenskij.Trotzdem reiche das nicht für die Luftverteidigung aus. Wenn die Verbündeten ihre Kampfflugzeuge ei",
-      "source": "Kurier",
-      "date": "2026-12-08T14:13:06+00:00",
-      "featured": false
-    },
-    {
-      "id": "c21f304cbef3",
-      "title": "„Wendepunkt“: Internationale Pressestimmen zur Wahl von Siegmund",
-      "url": "https://kurier.at/politik/ausland/ulrich-siegmund-sachsen-anhalt-internationale-pressestimmen/403211506",
-      "category": "Politik/Ausland",
-      "excerpt": "Internationale Tageszeitungen kommentieren die Wahl des AfD-Politikers Ulrich Siegmund zum Ministerpräsidenten Sachsen-Anhalts unter anderem in ihren Onlineausgaben am Dienstagnachmittag wie folgt:Wall Street Journal (New York):„Zum ersten Mal seit dem Ende des Zweiten Weltkriegs wurde ein rechtsextremer Politiker zum Ministerpräsidenten eines deutschen Bundeslandes gewählt - ein Wendepunkt für das Land, in dem der Nationalsozialismus seinen Ursprung hatte, und ein weiterer Rückschlag für die ohnehin schon angeschlagene Regierung von Bundeskanzler Friedrich Merz. (...)Die Wahl markiert einen Wendepunkt für ein Land, dessen Verfassung und Institutionen darauf ausgelegt waren, die Rückkehr der nationalistischen Rechten an die Macht nach dem Aufstieg Hitlers, dem Holocaust und der vernichtend",
-      "source": "Kurier",
-      "date": "2026-12-08T14:08:59+00:00",
-      "featured": false
-    },
-    {
-      "id": "70f4833f0c54",
-      "title": "\"Großer Wurf\" oder \"Fleckerlteppich\"? Worauf sich die Reformpartner verständigt haben",
-      "url": "https://www.derstandard.at/story/3000000353114/grosser-wurf-oder-fleckerlteppich-worauf-sich-die-reformpartner-verstaendigt-haben?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Bis zuletzt wurde in Verhandlungen zu Gesundheit, Bildung, Energie und Verwaltung um die Finanzierung von Facharztzentren und mehr Ganztagsschulen gerungen. Beides soll kommen.",
-      "source": "Der Standard",
-      "date": "2026-12-08T14:04:36+00:00",
-      "featured": false
-    },
-    {
-      "id": "54e52899aed9",
-      "title": "Tochter von Ex-Weltmeister gibt in der F1 Academy Gas",
-      "url": "https://kurier.at/sport/motorsport/motorsport-f1-academy-haekkinen-mclaren-felbermayr/403211503",
-      "category": "Sport/Motorsport",
-      "excerpt": "Mika Häkkinens Tochter Ella fährt in der kommenden Saison für McLaren in der Frauenserie F1 Academy. Sie freue sich, das Erbe der Häkkinens gemeinsam mit dem Team fortzuführen, sagte die 16-Jährige.Vater Mika Häkkinen hatte 1998 und 1999 im Kampf mit Formel-1-Rekordweltmeister Michael Schumacher den Fahrertitel im McLaren-Mercedes gewonnen. Seine Tochter, die auch bei der Formula Winter Series antreten wird, gehört der Nachwuchsakademie des britischen Traditionsteams an.Ella Häkkinen tritt in der F1 Academy unter anderem gegen die Oberösterreicherin Emma Felbermayr an. Die 19-Jährige bestreitet 2027 ihr drittes Jahr für Audi in der Frauenserie, in der abgelaufenen Saison belegte sie den dritten Gesamtrang.",
-      "source": "Kurier",
-      "date": "2026-12-08T14:01:25+00:00",
-      "featured": false
-    },
-    {
-      "id": "2c1c1baeb599",
-      "title": "83-jährige Salzburgerin übergab Polizei Reste ihres Joints",
-      "url": "https://kurier.at/chronik/salzburg/83-jaehrige-salzburgerin-uebergab-polizei-reste-ihres-joints/403211498",
-      "category": "Chronik/Salzburg",
-      "excerpt": "Eine 83-Jährige hat bei einer Verkehrskontrolle am späten Montagabend in Seekirchen (Bezirk Salzburg-Umgebung) den Polizisten den Rest eines Joints überreicht, den sie geraucht hatte.Weiterfahrt untersagtDie Salzburgerin war Beifahrerin eines 24-jährigen Drogenlenkers. Nachdem der Salzburger seinen Führerschein nicht dabei hatte, nahmen die Polizisten ihm diesen digital ab, untersagten die Weiterfahrt und zeigten ihn an. Auch die Pensionistin erhält eine Anzeige, so die Polizei.",
-      "source": "Kurier",
-      "date": "2026-12-08T13:46:59+00:00",
-      "featured": false
-    },
-    {
-      "id": "e38c7efc39d8",
-      "title": "Porsche ruft weltweit mehr als 51.000 Fahrzeuge zurück",
-      "url": "https://orf.at/stories/3450443/",
-      "category": "Wirtschaft",
+      "id": "3a40a9a2ccd8",
+      "title": "Belgien stoppt Pläne für zweites Google-Rechenzentren",
+      "url": "https://orf.at/stories/3450566/",
+      "category": "IT",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-08T13:43:24+01:00",
+      "date": "2026-12-09T17:59:11+01:00",
       "featured": false
     },
     {
-      "id": "09fd0461bec6",
-      "title": "E-Roller-Ganoven wollten Regionalladen in St. Pölten ausräumen",
-      "url": "https://kurier.at/chronik/niederoesterreich/david-kaiblinger-regionalladen-kriminalpolizei-st-poelten/403211497",
-      "category": "PLUS - Chronik/Niederösterreich",
-      "excerpt": "Böse Überraschung für David Kaiblinger, Besitzer des bekannten Regionalladens in der Handel-Mazzetti-Straße in St. Pölten. Unbekannte hatten in der Nacht auf vergangenen Montag versucht, in das Geschäft einzudringen. Was aussieht, als hätte jemand auf die Eingangstür geschossen, war ein Einbruchsversuch.„Einer der Täter wollte die Tür zuerst mit der Schulter aufdrücken. Dann hatte er eine Stange genommen und damit Löcher in das Glas gemacht“, erzählt Kaiblinger im Gespräch mit dem KURIER.Kripo ermitteltEiner aufmerksamen Nachbarin ist es zu verdanken, dass der Coup scheiterte. Sie wurde gegen 4.20 Uhr wach und schrie in Richtung des Duos. Die Täter ergriffen schließlich auf E-Rollern die Flucht.Nun ermittelt die Kriminalpolizei in der Causa, die Spurensicherung wurde bereits durchgeführt. ",
-      "source": "Kurier",
-      "date": "2026-12-08T13:00:45+00:00",
-      "featured": false
-    },
-    {
-      "id": "a891d9f7d1a5",
-      "title": "„Es liegt nun an dir“: Figl macht Druck auf Emmerling",
-      "url": "https://kurier.at/chronik/wien/es-liegt-nun-an-dir-figl-macht-druck-auf-emmerling/403211348",
-      "category": "PLUS - Chronik/Wien",
-      "excerpt": "In der Politik werden derzeit eifrig Briefe geschrieben. Zuletzt haben sich Vizebürgermeisterin Bettina Emmerling (Neos) und Justizministerin Anna Sporrer (SPÖ) nicht gerade freundlich auf dem Postweg über die Strafmündigkeit von Jugendlichen ausgetauscht. Noch ohne Ergebnis.Nun ist auch zu einem anderen Thema ein Brief bei Emmerling eingelangt. Markus Figl, Parteichef der Wiener ÖVP und Bezirksvorsteher der Inneren Stadt, hat in die Tasten gehaut, um sich für den Fortbestand des städtischen Kindergartens am Schottenring 28 stark zu machen. Dem Kindergarten droht, wie berichtet, wegen „anhaltend geringer Anmeldezahlen“ das Aus, wie es vor wenigen Wochen aus der zuständigen MA10 hieß. Gemeinsame Stellungnahme des Bezirks14 Kinder werden derzeit dort betreut, fünf davon werden nächsten Jahr ",
-      "source": "Kurier",
-      "date": "2026-12-08T13:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "f2fc7997493b",
-      "title": "Siegmund erster AfD-Ministerpräsident",
-      "url": "https://orf.at/stories/3450436/",
-      "category": "Ausland",
-      "excerpt": "In Sachsen-Anhalt ist am Dienstag erstmals ein Politiker der rechtsextremen Alternative für Deutschland (AfD) zum Ministerpräsidenten eines deutschen Bundeslandes gewählt worden. Ulrich Siegmund erhielt im zweiten Wahlgang im Landtag von Sachsen-Anhalt 44 von 83 Stimmen und damit die absolute Mehrheit.",
+      "id": "a59df1f7ca48",
+      "title": "Wenig Chancen auf generelles Böllerverbot",
+      "url": "https://orf.at/stories/3450503/",
+      "category": "Chronik",
+      "excerpt": "Verletzungen, Tierleid, Feinstaub, Schmuggel: Seit Jahren setzt zum Jahresausklang die Debatte über ein Böllerverbot ein. Laut einer am Mittwoch präsentierten Umfrage von Greenpeace und Vier Pfoten sprechen sich knapp drei Viertel der Bevölkerung dafür aus. Auch gab es jüngst vereinzelt Vorstöße aus der Politik für strengere Regeln. Die Spitzen der Bundesregierung aber halten wenig von einem generellen Verbot, man setzt auf „Eigenverantwortung“.",
       "source": "ORF",
-      "date": "2026-12-08T12:46:40+01:00",
+      "date": "2026-12-09T17:30:24+01:00",
       "featured": false
     },
     {
-      "id": "e1a27f9d8618",
-      "title": "Siegmund zu erstem AfD-Ministerpräsidenten gewählt",
-      "url": "https://orf.at/stories/3450440/",
-      "category": "Ausland",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-08T12:37:32+01:00",
-      "featured": false
-    },
-    {
-      "id": "9eeee8465621",
-      "title": "„Wetten, dass..?“: Wird sie die neue Moderatorin?",
-      "url": "https://kurier.at/kultur/wetten-dass-hazel-brugger-moderator-kaulitz/403211265",
-      "category": "Kultur",
-      "excerpt": "Die Kritik und die Skepsis im Vorhinein waren groß, das Interesse dementsprechend auch: Rund neun Millionen Zuschauerinnen und Zuschauer in Deutschland und rund 750.000 aus Österreich verfolgten das „Wetten, dass..?“-Revival am Samstag, 5. Dezember – bekanntlich moderiert von den berühmten (und polarisierenden) Zwillingen Tom und Bill Kaulitz. Somit war „Wetten, dass..?“ in Deutschland das meistgesehene TV-Event des Jahres.Und im Nachhinein? War alles, wie so oft, halb so schlimm wie erwartet: Die Wetten waren harmlos-unterhaltsam, die Gäste bemüht, die Kaulitz-Brüder erwiesen sich als geborene Entertainer. Die Mission, die ehemals erfolgreichste TV-Show Europas zu modernisieren, scheint geglückt, der Beweis, dass Live-TV nach wie vor ein Lagerfeuer für alle Generationen sein kann, vollbra",
-      "source": "Kurier",
-      "date": "2026-12-08T12:34:01+00:00",
-      "featured": false
-    },
-    {
-      "id": "fb7ea532c848",
-      "title": "Alko-Lenker in Wien nach Angriff auf Polizei verhaftet",
-      "url": "https://kurier.at/chronik/wien/alkoholfahrt-ottakring-widerstand-polizeikontrolle/403211495",
-      "category": "Chronik/Wien",
-      "excerpt": "Am späten Montagabend hat sich in Wien-Ottakring ein gefährlicher Vorfall auf dem Gürtel ereignet: Ein Autofahrer soll alkoholisiert mit überhöhter Geschwindigkeit und in Schlangenlinien unterwegs gewesen sein, bevor er schließlich angehalten wurde – und dabei die Beamten mutmaßlich attackierte. Der Tatverdächtige befindet sich in polizeilicher Anhaltung.Schlangenlinien auf dem Währinger GürtelGegen 23.50 Uhr des 7. Dezember 2026 war eine Polizeistreife im Rahmen eines Schwerpunkteinsatzes im Bereich des Währinger Gürtels unterwegs, als den Beamten ein Pkw auffiel, der wiederholt die Spur nicht halten konnte und Schlangenlinien fuhr.Zwischenzeitlich soll der Lenker sein Fahrzeug stark beschleunigt und mit überhöhter Geschwindigkeit weitergefahren sein. Im Bereich des Hernalser Gürtels ford",
-      "source": "Kurier",
-      "date": "2026-12-08T12:30:10+00:00",
-      "featured": false
-    },
-    {
-      "id": "74356c9f44fc",
-      "title": "Erste Bilder des neuen NASA–Teleskops",
-      "url": "https://orf.at/stories/3450434/",
-      "category": "Science",
-      "excerpt": "Rund drei Monate nach dem Start des Weltraumteleskops „Nancy Grace Roman Space Telescope“ hat die US-Raumfahrtbehörde NASA erste von diesem gemachte Aufnahmen veröffentlicht. Das Teleskop gebe „eine außergewöhnliche neue Fähigkeit, das Universum auf eine nie da gewesene Art und Weise zu sehen“, sagte NASA-Chef Jared Isaacman am Montag (Ortszeit). Die Aufnahmen seien „geradezu magisch“. In Zukunft soll „Roman“ die großen Rätsel des Universums erforschen.",
-      "source": "ORF",
-      "date": "2026-12-08T12:30:00+01:00",
-      "featured": false
-    },
-    {
-      "id": "a317a7c1a3b6",
-      "title": "Polizei Wien straft Raser bei Schwerpunktaktion ab",
-      "url": "https://kurier.at/chronik/wien/wien-polizeiaktion-strafen-anzeigen/403211494",
-      "category": "Chronik/Wien",
-      "excerpt": "In der Nacht 8. Dezember 2026 führte die Wiener Polizei eine großangelegte, bezirksübergreifende Schwerpunktaktion im Straßenverkehr durch. Von 19 Uhr bis 4 Uhr waren Beamtinnen und Beamte der Stadtpolizeikommanden sowie der Polizeikommissariate Josefstadt, Fünfhaus, Ottakring und Döbling im Einsatz. Ziel der Aktion war die Kontrolle und Ahndung von Verstößen gegen die Straßenverkehrsordnung, das Kraftfahrgesetz und weitere verkehrsrechtliche Vorschriften.Laser, Alkotests und Schnellrichter im EinsatzBesonderes Augenmerk legten die Einsatzkräfte auf Geschwindigkeitsübertretungen, die unter anderem mithilfe eines mobilen Lasermessgeräts festgestellt wurden. Darüber hinaus wurden 255 Alkovortests durchgeführt. Unterstützt wurde die Aktion von rechtkundigen Beamten, die als Schnellrichter fun",
-      "source": "Kurier",
-      "date": "2026-12-08T12:25:29+00:00",
-      "featured": false
-    },
-    {
-      "id": "cbace3e0b62c",
-      "title": "Wien-Margareten: Mann schießt mit Schreckschusswaffe auf Kontrahenten",
-      "url": "https://kurier.at/chronik/wien/schreckschuss-wien-margareten-festnahme/403211493",
-      "category": "Chronik/Wien",
-      "excerpt": "In Wien-Margareten ist am Montagabend ein Streit zwischen zwei Männern gefährlich eskaliert: Ein 24-jähriger Österreicher soll dabei eine Schreckschusswaffe gezogen und auf einen 23-jährigen Brasilianer geschossen haben. Der Vorfall ereignete sich gegen 22.15 Uhr im Bereich der Siebenbrunnengasse. Beide Männer wurden von der Polizei noch an Ort und Stelle angehalten – einer davon festgenommen.Meinungsverschiedenheit als AuslöserLaut Polizeiangaben soll zwischen den beiden Männern zunächst eine Meinungsverschiedenheit entstanden sein, die rasch eskalierte. Der 24-Jährige soll daraufhin eine Schreckschusswaffe gezogen und in Richtung des 23-Jährigen geschossen haben, wodurch dieser leicht verletzt wurde.Als der mutmaßliche Schütze anschließend versucht haben soll, den Ort zu verlassen, soll ",
-      "source": "Kurier",
-      "date": "2026-12-08T12:20:31+00:00",
-      "featured": false
-    },
-    {
-      "id": "1580f1f3623f",
-      "title": "Deutsche Bundesländer wollen Aussichten für AfD-Verbot prüfen",
-      "url": "https://orf.at/stories/3450438/",
-      "category": "Ausland",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-08T12:19:28+01:00",
-      "featured": false
-    },
-    {
-      "id": "0dc93399cec5",
-      "title": "Gesundheitsreform einmal mehr kolossal gescheitert [premium]",
-      "url": "https://www.diepresse.com/41532877/gesundheitsreform-einmal-mehr-kolossal-gescheitert",
+      "id": "14f75fab92bb",
+      "title": "Nationalrat beschließt längeren Wehrdienst",
+      "url": "https://www.diepresse.com/41537473/nationalrat-beschliesst-laengeren-wehrdienst",
       "category": "Die Presse",
-      "excerpt": "Dringend notwendige strukturelle Veränderungen, um die Finanzierung der Spitäler und Ordinationen transparenter sowie effizienter zu gestalten, bleiben aus. Zur Ablenkung von diesem Misserfolg müssen erneut Wahlärzte herhalten.",
+      "excerpt": "Wer zum Bundesheer einrückt, muss künftig insgesamt neun Monate Dienst leisten. Auf sechs Monate Grundwehrdienst folgen je nach Eignung drei Monate als Zeitsoldat oder ein Monat als Zeitsoldat und später 60 Tage Milizübungen.",
       "source": "Die Presse",
-      "date": "2026-12-08T12:15:22+00:00",
+      "date": "2026-12-09T17:08:45+00:00",
       "featured": false
     },
     {
-      "id": "1f4f9219f789",
-      "title": "Wien: Zigarettenautomat durch Pyrotechnik zerstört",
-      "url": "https://kurier.at/chronik/wien/zigarettenautomat-pyrotechnik-wien-sprengung/403211492",
-      "category": "Chronik/Wien",
-      "excerpt": "Derzeit unbekannte Täter versuchten am Abend des 7. Dezember, einen Zigarettenautomaten zu sprengen.Spuren gesichertDer Zigarettenautomat wurde schwer geschädigt, die Polizei geht davon aus, dass pyrotechnische Gegenstände genutzt wurden. Beamte des Landeskriminalamtes Wien sowie sprengstoffkundige Organe sicherten die Spuren, die Ermittlungen sind im Gange.",
+      "id": "7a6b91ec713b",
+      "title": "Luxus-Kreuzfahrt: Wenn das Schiff die Hauptattraktion ist",
+      "url": "https://kurier.at/leben/reise/ms-europa-schiff-reederei-hapag-lloyd-kreuzfahrt-adria-erfahrungsbericht/403211745",
+      "category": "Leben/Reise",
+      "excerpt": "Mit Erstaunen zieht der soignierte Herr aus Frankfurt eine Augenbraue hoch. „Das ist Ihre allererste Kreuzfahrt? Dann beginnen Sie ja an der oberen Fahnenstange!“Die obere Fahnenstange, das ist in diesem Fall das Kreuzfahrtschiff „MS Europa“ von Hapag-Lloyd Cruises, ein eigenständiger Bereich der traditionsreichen Reederei mit Sitz in Hamburg.Der kultivierte Frankfurter im sportlich blauen Sakko habe mit seiner Frau schon fünfzehn Reisen auf allen Weltmeeren absolviert, wie er nebenbei erwähnt. Aber die MS Europa, das „ist jetzt schon ein Höhepunkt“. Viele Gäste waren schon mehrmals an Bord dieses Fünf-Sterne-Plus-Luxuskreuzfahrtschiffes, wie sich bei Plaudereien im Restaurant oder an der Pool-Bar noch herausstellt.Ein Gast, ein CrewmitgliedIm Laufe der Tage auf See kommt man rasch ins Ges",
       "source": "Kurier",
-      "date": "2026-12-08T12:11:12+00:00",
+      "date": "2026-12-09T16:47:21+00:00",
+      "featured": false
+    },
+    {
+      "id": "9bc779b7de2a",
+      "title": "Das Match um den ÖBB-Chefposten: Einer wird gewinnen",
+      "url": "https://kurier.at/meinung/leitartikel/oebb-match-chefposten-matthae-jaeger-angelo/403211736",
+      "category": "PLUS - Meinung/Leitartikel",
+      "excerpt": "Man darf sich eine Kandidatin für einen Posten wünschen, aber die Wirtschaft ist kein Wunschkonzert, wie es der Fall ÖBB und die Bestellung des neuen CEO zeigt. In kurzen Sätzen: Von den drei Hearing-KandidatInnen ist es letztlich Flughafen-Chef Julian Jäger geworden. Die von machen favorisierte ÖBB-Managerin Silvia Angelo wurde es nicht, auch nicht der Dritte, der ehemalige Verbund-Manager Eduard Schreiner.So weit, so nüchtern.Dieser Entscheidung ging ein gar nicht so nüchternes Auswahlverfahren samt renommiertem, internationalen Headhunter voran. Viel wurde interpretiert, viel wurde kritisiert. Die Bahn, im Eigentum des Staates, hat mit dem Aufsichtsrat sieben kompetente Vertreter, die bei Entscheidungen zur Sorgfalt und Treue verpflichtet sind. Denen bei schuldhaften Pflichtverletzungen",
+      "source": "Kurier",
+      "date": "2026-12-09T16:30:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "0dbee8acd4e2",
+      "title": "Pläne für Totalverbot für Käfighaltung und Töten von Kücken",
+      "url": "https://orf.at/stories/3450560/",
+      "category": "Ausland",
+      "excerpt": "",
+      "source": "ORF",
+      "date": "2026-12-09T16:02:32+01:00",
+      "featured": false
+    },
+    {
+      "id": "cdedec15b567",
+      "title": "Beauty-Konzentrate mit Wirkung - Serum oder Öl, das ist die Frage",
+      "url": "https://kurier.at/lifestyle/serum-oder-gesichtsoel-was-passt-besser-zur-haut/403211350",
+      "category": "Lifestyle",
+      "excerpt": "Schon wenige Tropfen können den Unterschied machen. Hoch dosierte Seren gelten nämlich als die Spezialisten der Gesichtspflege: Ihre meist leichten Formulierungen enthalten konzentrierte Wirkstoffe, die auf konkrete Hautbedürfnisse abgestimmt sind. Hyaluronsäure etwa bindet Wasser und polstert die Haut optisch auf, Vitamin C unterstützt einen ebenmäßigen, strahlenden Teint, während Retinol die Zellerneuerung und die Kollagenbildung fördern kann. Seren sind damit die erste Wahl, wenn es um gezielte Pflegeziele wie Feuchtigkeitsmangel, Pigmentflecken, erste Fältchen oder einen fahlen Teint geht.Seren und Gesichtsöle können sich ideal ergänzen. Am besten zuerst das wasserbasierte Serum auftragen, danach das Öl. Es hilft, den Feuchtigkeitsverlust zu reduzieren und die Haut geschmeidig zu halte",
+      "source": "Kurier",
+      "date": "2026-12-09T16:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "5fe965443c47",
+      "title": "Bündnis für Böllerverbot formiert sich in Wien",
+      "url": "https://kurier.at/chronik/wien/wien-boellerverbot-feuerwerk-silvester/403211634",
+      "category": "PLUS - Chronik/Wien",
+      "excerpt": "Wien macht Druck auf die Bundesregierung, um die Silvesterknallerei stärker einzuschränken. Bei der morgigen Sitzung im Wiener Gemeinderat bringen SPÖ, Neos und Grüne einen gemeinsamen Antrag ein. Darin fordern die Parteien den Bund auf, ein Verkaufs-, Besitz- und Verwendungsverbot für besonders lärmerzeugende Feuerwerkskörper durch Privatpersonen umzusetzen.Um ein generelles Feuerwerksverbot geht es dabei ausdrücklich nicht. „Ziel ist kein generelles Feuerwerksverbot, sondern eine gezielte Einschränkung jener pyrotechnischen Gegenstände, von denen relevante Lärmbelastungen und Gefährdungen für Dritte ausgehen“, heißt es in dem Antrag. Lärmarme Alternativen und professionell durchgeführte Feuerwerke sollen weiterhin möglich bleiben.Kleine Minderheit hat Spaß, Mehrheit fühlt sich gestörtRüc",
+      "source": "Kurier",
+      "date": "2026-12-09T16:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "8758f001efe2",
+      "title": "Wie viel der neue ÖBB-Chef Julian Jäger verdient",
+      "url": "https://kurier.at/wirtschaft/wie-viel-der-neue-oebb-chef-julian-jaeger-verdient/403211719",
+      "category": "PLUS - Wirtschaft",
+      "excerpt": "Seit Wochen wird darüber spekuliert, wie viel Julian Jäger, 55, als ÖBB-Chef verdienen wird. Der Vorstand des Wiener Flughafens wurde am Mittwoch mit 1. Juli 2027 vom Aufsichtsrat zum neuen CEO gewählt. Zählen doch die börsenotierten heimischen Unternehmen hierzulande zu den Top-Zahlern, was man von den staatlichen ÖBB nicht behaupten kann.Jäger wird künftig weniger verdienen als derzeit am Flughafen, aber mehr als sein Vorgänger Andreas Matthä.Die Zahlen im Detail:Das Fixgehalt von Matthä liegt bei 532.000 Euro. Jäger soll 650.000 Euro fix verdienen, das sind rund 20 Prozent mehr als sein Vorgänger.An Bonus erhielt Matthä 2025 zusätzlich 173.000 Euro. Macht in Summe 705.000 Euro. Der maximale Bonus für Jäger wird mit 400.000 Euro gedeckelt. Wie man aus dem Aufsichtsrat hört, sind die gena",
+      "source": "Kurier",
+      "date": "2026-12-09T16:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "ab023ad94437",
+      "title": "Prinz Archie: Dieser Mega-Popstar brachte ihm Klavierspielen bei",
+      "url": "https://kurier.at/stars/royals/harry-meghan-archie-coldplay-klavierspielen-chris-martin/403211700",
+      "category": "Stars/Royals",
+      "excerpt": "In einer Sonderausgabe der Magic FM-Radioshow teilte Herzogin Meghan eine besondere Anekdote über ihren Sohn Archie (7). Und die hat einmal mehr den Eindruck erweckt, dass auch die (britische) High-Society ein Dorf ist.Die Radiosendung, die am Abend des 7. Dezember ausgestrahlt wurde, bot neben festlichen Musikstücken auch Grußbotschaften von prominenten Persönlichkeiten, wie die Daily Mail berichtet. Auch Coldplay-Sänger Chris Martin übermittelte in einer aufgezeichneten Nachricht seine Weihnachtswünsche. „Hallo Meghan, hier ist Chris von Coldplay. Ich hoffe, es geht dir gut. Danke für das, was du für WellChild tust. Frohe Weihnachten dir und deiner Familie und allen Zuhörern“, sagte der Sänger in seiner Botschaft. Meghan reagierte herzlich und nostalgisch: „Wir vermissen euch.“Zudem gab ",
+      "source": "Kurier",
+      "date": "2026-12-09T16:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "89347e30c56f",
+      "title": "„Schokoladenfleck“: Mann zerkratzt Millionen-Gemälde mit Schlüssel",
+      "url": "https://kurier.at/chronik/welt/italien-bologna-gemaelde-guido-reni-mit-schluessel-zerkratzt/403211704",
+      "category": "Chronik/Welt",
+      "excerpt": "Ein 29-jähriger Besucher einer Kunstgalerie in Bologna zerkratzte am 6. Dezember ein mehr als 400 Jahre altes Gemälde des italienischen Barockmalers Guido Reni. Der Versicherungswert des Bildes beträgt 1,2 Millionen Euro. Ein Sicherheitsbeamter stoppte den Mann und übergab ihn schließlich der Polizei. Als Begründung gab er an, einen vermeintlichen Schokoladenfleck entfernen zu wollen.Konkret ging es um das Werk „San Francesco consolato da un angelo musicante“ (übersetzt heißt das etwa: „Der heilige Franziskus, getröstet von einem musizierenden Engel“), das in der Nationalpinakothek in Bologna ausgestellt ist.Mann zerkratzte Gemälde mit SchließfachschlüsselWie die italienische Nachrichtenagentur ANSA unter Berufung auf einen Bericht von Il Resto del Carlino mitteilte, ereignete sich der ung",
+      "source": "Kurier",
+      "date": "2026-12-09T15:52:50+00:00",
+      "featured": false
+    },
+    {
+      "id": "fa487f0a8c98",
+      "title": "Große Lawinengefahr im Westen Tirols in hohen Lagen",
+      "url": "https://www.derstandard.at/story/3000000353376/gro223e-lawinengefahr-im-westen-tirols-in-hohen-lagen?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Ab Donnerstag herrscht im Westen Tirols Lawinengefahr der Stufe vier – betroffen sind Silvretta, Verwall sowie die Lechtaler und Allgäuer Alpen",
+      "source": "Der Standard",
+      "date": "2026-12-09T15:31:59+00:00",
+      "featured": false
+    },
+    {
+      "id": "49866370537d",
+      "title": "Weniger Kinder pro Gruppe, mehr Macht für Direktoren: Regierung braucht für Bildungsreform die Opposition",
+      "url": "https://www.derstandard.at/story/3000000353193/weniger-kinder-pro-gruppe-mehr-macht-fuer-direktoren-regierung-braucht-fuer-bildungsreform-die-opposition?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Für Kindergärten sollen bundesweite Qualitätsvorgaben kommen, an den Schulen soll die Zusammensetzung des Personals flexibler werden. Doch allein kann die Koalition die Verfassung nicht ändern",
+      "source": "Der Standard",
+      "date": "2026-12-09T15:29:46+00:00",
+      "featured": false
+    },
+    {
+      "id": "c1d9d094c89e",
+      "title": "Nationalrat: Onlineglücksspiel wurde liberalisiert",
+      "url": "https://orf.at/stories/3450557/",
+      "category": "Inland",
+      "excerpt": "",
+      "source": "ORF",
+      "date": "2026-12-09T15:21:12+01:00",
+      "featured": false
+    },
+    {
+      "id": "68b3373a79e9",
+      "title": "Raumduft-Siegi und sein allergrößter Fan!",
+      "url": "https://kurier.at/meinung/pammesberger/400481944",
+      "category": "Sponsored Content",
+      "excerpt": "Entdecken Sie hier unser KURIER Plus-Angebot.",
+      "source": "Kurier",
+      "date": "2026-12-09T15:20:59+00:00",
+      "featured": false
+    },
+    {
+      "id": "6661757402c9",
+      "title": "Bittere Pleite des ambitionierten Inhabers von vier Gastrobetrieben",
+      "url": "https://kurier.at/wirtschaft/bittere-pleite-des-ambitionierten-inhabers-von-vier-gastrobetrieben/403211721",
+      "category": "Wirtschaft",
+      "excerpt": "Über den Linzer Gastro-Unternehmer Devrim Kocadag ist laut KSV1870 am Landesgericht Linz ein Sanierungsverfahren ohne Eigenverwaltung eröffnet worden. Betroffen sind vier Gastronomiebetriebe in Oberösterreich mit insgesamt 13 Beschäftigten.Zum Unternehmen zählen die „Pleschinger Stube“ in Linz sowie die Lokale „Pizza & Burger Haid“, „Pizza & Burger Sattledt“ und „Hutson Stop St. Valentin“. Nach Angaben des KSV1870 werden die Betriebe derzeit noch fortgeführt. Geplant sei jedoch die Schließung von drei Standorten: der „Pleschinger Stube“ in Linz, des Lokals in Sattledt sowie des „Hutson Stop“ in St. Valentin.Die SchuldenDie Verbindlichkeiten belaufen sich laut KSV1870 auf rund 650.000 Euro. Von der Insolvenz sind laut KSV1870 insgesamt 55 Gläubiger betroffen.Die ZukunftFortgeführt werden so",
+      "source": "Kurier",
+      "date": "2026-12-09T15:16:10+00:00",
+      "featured": false
+    },
+    {
+      "id": "599472579e92",
+      "title": "Fiskalrat empfiehlt erstmals Anhebung des Pensionsalters",
+      "url": "https://kurier.at/politik/inland/fiskalrat-bericht-anhebung-pensionsantrittsalter-empfehlung/403211672",
+      "category": "PLUS - Politik/Inland",
+      "excerpt": "Rund 35 Milliarden Euro gibt der Staat heuer für Pensionen aus. Bis 2031 steigt dieser Wert, angetrieben durch Zuschüsse in die gesetzliche Pensionsversicherung, auf insgesamt 43,5 Milliarden Euro. Heimische Ökonomen warnen schon länger vor dieser Kostenexplosion und fordern eine nachhaltige Reform – zum Beispiel eine Anpassung des gesetzlichen Pensionsantrittsalters an die Lebenserwartung, wie in Dänemark oder Schweden.In der Politik gibt es dafür, abseits der Neos, kaum Befürworter. Nun empfiehlt jedenfalls auch erstmals der Fiskalrat ein höheres gesetzliches Antrittsalter. In dessen Gremien sitzen de facto Österreichs führende Wirtschaftsexperten, entsandt von Regierung, Ländern und Kammern. Sie sollen überwachen, ob Österreich die finanziellen Stabilitätskriterien einhält, aber auch Ei",
+      "source": "Kurier",
+      "date": "2026-12-09T15:08:13+00:00",
+      "featured": false
+    },
+    {
+      "id": "abc9097d6fe5",
+      "title": "Regierung ist stolz auf „Frühling, Sommer, Herbst und Winter der Ergebnisse“",
+      "url": "https://www.diepresse.com/41534956/regierung-ist-stolz-auf-fruehling-sommer-herbst-und-winter-der-ergebnisse",
+      "category": "Die Presse",
+      "excerpt": "Die Regierung verteidigt ihre Ergebnisse der Reformpartnerschaft. Es sei das Geschäft der Opposition, Kritik zu üben.",
+      "source": "Die Presse",
+      "date": "2026-12-09T15:05:35+00:00",
+      "featured": false
+    },
+    {
+      "id": "c2503e9de839",
+      "title": "Neues Adults-only-Resort verbindet Extrem-Ski mit Wellness",
+      "url": "https://kurier.at/leben/reise/robinson-club-fieberbrunn-skigebiet-winter-cluburlaub-piste-pool-wellness-yoga/403211718",
+      "category": "Leben/Reise",
+      "excerpt": "Während draußen im Dunkeln die Pistenraupen arbeiten, wird es im Raum still. Markus spricht langsam und führt die Teilnehmer der Meditation gedanklich in eine winterliche Berglandschaft. Bewusstes Atmen hilft, den fordernden Skitag loszulassen. Einatmen. Ausatmen. Zur Ruhe kommen. Ein paar Stunden zuvor war davon noch wenig zu spüren. Untertags trifft man Markus mit Snowboard und abenteuerlicher Geschwindigkeit auf der Piste. Der Gegensatz passt zum Robinson Fieberbrunn: Hier kann ein Wintertag aus Tempo, Höhenmetern und sportlichem Ehrgeiz bestehen – und Stunden später aus Sauna, Massage und Meditation.Der Vier-Sterne-Club in den Kitzbüheler Alpen liegt direkt an der Talstation der Doischberg-Piste im Skicircus Saalbach Hinterglemm Leogang Fieberbrunn. Zweihundertsiebzig Pistenkilometer b",
+      "source": "Kurier",
+      "date": "2026-12-09T15:02:28+00:00",
+      "featured": false
+    },
+    {
+      "id": "932e6e5c253a",
+      "title": "Warum das Weihnachtsgeschäft in den November gerückt ist",
+      "url": "https://kurier.at/wirtschaft/handel-weihnachten-november-dezember-advent-weihnachtsgeschaeft/403211716",
+      "category": "Wirtschaft",
+      "excerpt": "Trotz gut gefüllter Einkaufstraßen und Shoppingcenter erwartet der heimische Handel heuer insgesamt ein stagnierendes Weihnachtsgeschäft. Der Mehrumsatz, der im Dezember wegen des großen Festes anfällt, soll im Einzelhandel wie 2025 rund 1,24 Milliarden Euro betragen, so aktuelle Zahlen des Handelsverbands (HV) und des Instituts für Wirtschaftsforschung (Wifo). Demnach soll sich der Dezemberumsatz gesamt auf 7,89 Milliarden Euro belaufen. Nominell beträgt das Plus gegenüber dem Vorjahresmonat damit 1,6 und inflationsbereinigt rund 1,0 Prozent.„Wir sehen heuer deutliche Unterschiede zwischen den einzelnen Branchen“, sagt Wifo-Ökonom Jürgen Bierbaumer. Betrachte man nur die Bereiche abseits des Lebensmittelhandels, würden die weihnachtlichen Mehrumsätze im Dezember um 6 Millionen Euro unter ",
+      "source": "Kurier",
+      "date": "2026-12-09T15:01:53+00:00",
+      "featured": false
+    },
+    {
+      "id": "fb4ddfab4a36",
+      "title": "Veranstaltungstipps: Kinder-Eventprogramm für Wien",
+      "url": "https://www.falter.at/kinder/20261209/kinder-tipps-fuers-wochenende",
+      "category": "Kind in Wien",
+      "excerpt": "Das Beste, was Wien und Umgebung aktuell an Kinderkultur und -events zu bieten hat, verraten wir in unseren wöchentlich aktualisierten VeranstaltungstippsLesen Sie den kompletten Artikel auf FALTER.at",
+      "source": "Falter",
+      "date": "2026-12-09T15:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "a34261301f3d",
+      "title": "Was ist Reflux bei Kindern und wann wird er zum Problem, Herr Benkö?",
+      "url": "https://www.falter.at/kinder/20261209/was-ist-reflux-bei-kindern-und-wann-wird-er-zum-problem-herr-benkoe",
+      "category": "Gesundheit",
+      "excerpt": "Worum es sich genau bei Reflux handelt und was dagegen unternommen werden kann, erläutert diese Woche unser KIWI-Experte und Vorstand der Kinderchirurgie KDO Klinik Donaustadt Prim. Priv.-Doz. Dr. Thomas BenköLesen Sie den kompletten Artikel auf FALTER.at",
+      "source": "Falter",
+      "date": "2026-12-09T15:00:00+00:00",
       "featured": false
     }
   ],
@@ -1433,805 +1433,805 @@
       "featured": false
     },
     {
-      "id": "64d70c973a1e",
-      "title": "Liveblog: ++ Merz sieht \"Demokratie nicht abgewählt\" ++",
-      "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+      "id": "1f302a3c07e7",
+      "title": "Großeinsatz: Kinder nach Schulbus-Unfall in Bayern teils schwer verletzt",
+      "url": "https://www.tagesschau.de/inland/regional/bayern/grosseinsatz-nach-schulbus-unfall-100.html",
       "category": "Tagesschau",
-      "excerpt": "Bundeskanzler Merz hat angesichts des ersten AfD-Ministerpräsidenten zur Besonnenheit aufgerufen. Bayerns Ministerpräsident Söder fordert mögliche Abweichler zum Austritt aus der CDU auf, sollten sie für Siegmund gestimmt haben.",
+      "excerpt": "Bei einem Unfall mit einem Schulbus im niederbayerischen Obernzell sind 19 Kinder verletzt worden, einige von ihnen schwer. Laut Polizei kam der Bus von der Straße ab und kippte in einen Straßengraben. Die Unfallursache ist noch unklar.",
       "source": "Tagesschau",
-      "date": "2026-12-08T15:53:57+01:00",
+      "date": "2026-12-09T18:14:11+01:00",
       "featured": false
     },
     {
-      "id": "bfc1c874ee86",
-      "title": "Sachsen-Anhalt: Was eine AfD-Regierung verändern könnte",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/erste-afd-regierung-einfluss-100.html",
+      "id": "a84b366ba0a8",
+      "title": "Liveblog Sachsen-Anhalt: ++ Merkel spricht von \"Einschnitt in die Geschichte\" ++",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html",
       "category": "Tagesschau",
-      "excerpt": "Mit Sachsen-Anhalt wird zum ersten Mal ein Bundesland von einer Partei regiert, die vom Verfassungsschutz als gesichert rechtsextremistisch eingestuft ist. Auch ohne eigene Mehrheit hat sie einen gewissen Handlungsspielraum. Von Iris Sayram.",
+      "excerpt": "Die ehemalige Kanzlerin Merkel hat die Wahl des AfD-Politikers Siegmund zum Ministerpräsidenten von Sachsen-Anhalt als \"Einschnitt in die Geschichte der Bundesrepublik Deutschland\" bezeichnet. Die Linke protestiert im Bundestag.",
       "source": "Tagesschau",
-      "date": "2026-12-08T15:46:18+01:00",
+      "date": "2026-12-09T18:10:46+01:00",
       "featured": false
     },
     {
-      "id": "474db952455f",
-      "title": "NRW setzt Versprechen um - auch drittes Kitajahr wird kostenlos",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/nrw-kostenloses-kitajahr-landesregierung-100.html",
+      "id": "c2699130eb7d",
+      "title": "Marktbericht: DAX auf Klettertour",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
       "category": "Tagesschau",
-      "excerpt": "Die Landesregierung in NRW will auch das dritte Kitajahr beitragsfrei machen. Damit ist der Kita-Besuch in den drei Jahren vor Schulstart bald kostenlos. Manche Kommungen sind schon vorgeprescht.",
+      "excerpt": "Der DAX hat sich zur Wochenmitte robust gezeigt und zugelegt. Dies trotz der Aussicht auf eine weitere Zinserhöhung in den USA sowie einer weiteren Gewinnwarnung von Volkswagen.",
       "source": "Tagesschau",
-      "date": "2026-12-08T15:39:22+01:00",
+      "date": "2026-12-09T18:06:50+01:00",
       "featured": false
     },
     {
-      "id": "6cbb7acae02c",
-      "title": "Steinmeier mahnt Siegmund zur Verfassungstreue",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/reaktionen-wahl-siegmund-100.html",
+      "id": "277ccd5cf96e",
+      "title": "V-Leute in Sachsen-Anhalt - Operation Quellenschutz",
+      "url": "https://www.tagesschau.de/investigativ/ndr-wdr/sachsen-anhalt-afd-verfassungsschutz-100.html",
       "category": "Tagesschau",
-      "excerpt": "Bundespräsident Steinmeier hat den neuen AfD-Ministerpräsidenten zur Achtung des Grundgesetzes aufgefordert. Kanzler Merz sprach von einer \"tiefen Zäsur\". In Politik und Zivilgesellschaft überwiegen Sorge und Entsetzen.",
+      "excerpt": "Das Bundesamt für Verfassungsschutz hat nach Recherchen von WDR und NDR bereits vor Wochen V-Leute aus der rechtsextremen Szene Sachsen-Anhalts übernommen - um sie vor einer möglichen Enttarnung durch die neue AfD-Landesregierung zu schützen.",
       "source": "Tagesschau",
-      "date": "2026-12-08T15:25:37+01:00",
+      "date": "2026-12-09T18:03:53+01:00",
       "featured": false
     },
     {
-      "id": "93f780598b0a",
-      "title": "Deutlicher Anstieg bei Insolvenzen in Deutschland",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/insolvenzen-pleiten-krise-100.html",
+      "id": "5eb4470cbe70",
+      "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Tumulte im Bundestag",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html",
       "category": "Tagesschau",
-      "excerpt": "Die Zahl der Insolvenzen in Deutschland steigt rapide - es trifft fast alle Branchen gleich hart. Wo liegen die Gründe? Und wie können sich Firmen in der Wirtschaftskrise gegen eine finanzielle Schieflagen wappnen? Von F. Siegel.",
+      "excerpt": "Die Ministerpräsidentenwahl in Sachsen-Anhalt hat auch den Bundestag beschäftigt. Die Befragung von Bundeskanzler Merz nutzte die Linke zu scharfen Attacken gegen die CDU. Merz hielt dagegen und nannte die Vorwürfe \"infam\".",
       "source": "Tagesschau",
-      "date": "2026-12-08T15:05:57+01:00",
+      "date": "2026-12-09T17:28:29+01:00",
       "featured": false
     },
     {
-      "id": "a763bef90109",
-      "title": "Far right takes power in German state for first time since World War Two",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC World",
-      "excerpt": "Germany's chancellor warns of a \"profound turning-point\" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.",
-      "source": "BBC World",
-      "date": "2026-12-08T15:00:06+00:00",
-      "featured": false
-    },
-    {
-      "id": "3f045e322360",
-      "title": "Warum die Schläge zweier Pöschwies-Aufseher gegen Brian Keller rechtens waren",
-      "url": "https://www.nzz.ch/zuerich/warum-die-schlaege-zweier-poeschwies-aufseher-gegen-brian-keller-rechtens-waren-ld.10086450",
-      "category": "NZZ",
-      "excerpt": "Das Zürcher Obergericht spricht zwei Gefängnismitarbeiter vollumfänglich frei.",
-      "source": "NZZ",
-      "date": "2026-12-08T14:58:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "f87c9cc7ab51",
-      "title": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-      "url": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-      "category": "United States Defense and Military Forces",
-      "excerpt": "Internal communications reviewed by The Times reveal a deepening rift between two militaries that have spent decades working in solidarity.",
-      "source": "New York Times",
-      "date": "2026-12-08T14:57:25+00:00",
-      "featured": false
-    },
-    {
-      "id": "1a9cfe0864c9",
-      "title": "Sanktionen, Netzsperren und Cyberangriffe erschweren die Internetnutzung in Iran",
-      "url": "https://www.nzz.ch/international/iran-wie-zensur-und-us-sanktionen-den-internetzugang-erschweren-ld.10086290",
-      "category": "NZZ",
-      "excerpt": "Das Internet in Iran ist teilweise wieder verfügbar. Doch die Verbindung bricht immer wieder ab, und das Land erlebt eine Welle von Cyberangriffen. Internationale Sanktionen begünstigen diese.",
-      "source": "NZZ",
-      "date": "2026-12-08T14:55:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "ae25be4c5d2e",
-      "title": "Magnum-Starfotograf Micha Bar-Am ist tot: wie er das Bild Israels prägte",
-      "url": "https://www.nzz.ch/feuilleton/magnum-starfotograf-micha-bar-am-ist-tot-wie-er-das-bild-israels-praegte-ld.10086197",
-      "category": "NZZ",
-      "excerpt": "Als Chronist eines Landes im permanenten Ausnahmezustand hielt Micha Bar-Am Kriege und Staatsgründung, Politiker und Pioniere, Soldaten und Stranddiven fest. Seine rund 500 000 Aufnahmen erzählen die Geschichte Israels – schonungslos, widersprüchlich und voller Zuneigung zu seinen Menschen.",
-      "source": "NZZ",
-      "date": "2026-12-08T14:53:24+00:00",
-      "featured": false
-    },
-    {
-      "id": "852d54d61299",
-      "title": "UK canned cocktail sales leap as Christmas dinner cost up over 3%",
-      "url": "https://www.theguardian.com/business/2026/dec/08/uk-sales-canned-cocktails-cost-christmas-dinner-prices",
-      "category": "Supermarkets",
-      "excerpt": "Prices rising fastest for household items such as batteries but falling most for butter, cheese and chocolatesBusiness live – latest updatesSales of pre-mixed ready-to-drink alcohol have jumped as the festive season ramps up, while the cost of a traditional Christmas dinner has risen sharply.The cost of a traditional Christmas dinner for four has risen to £33.58, an increase of £1.09 on last year, or 3.3%, according to the retail analysts Worldpanel by Numerator. Continue reading...",
-      "source": "The Guardian",
-      "date": "2026-12-08T14:50:04+00:00",
-      "featured": false
-    },
-    {
-      "id": "4824f08e0330",
-      "title": "FTSE 100 hits new all-time high; US trade deficit widens – business live",
-      "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-      "category": "Business",
-      "excerpt": "Rolling coverage of the latest economic and financial newsAI is raising concerns over digital security: tell us how you are respondingOther European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%.Dan Coatsworth, head of markets at AJ Bell, says European and Asian markets have a spring in their step:“This suggests investors are embracing the festive spirit and not dwelling on the multitude of concerns around AI that have dogged the tech sector in recent months. Whether this positivity is sustained remains an unknown, particularly as futures prices imply another bad day on Wall Street.“The FTSE 100 enjoyed broad-based gains, with consumer-facing stocks being the exception. British American Tobacco fell on a disappointing update, while supermarkets fel",
-      "source": "The Guardian",
-      "date": "2026-12-08T14:48:48+00:00",
-      "featured": false
-    },
-    {
-      "id": "e12d0c48474d",
-      "title": "MELDUNGEN KULTUR - Schauspielerin und Sängerin Cornelia Froboess gestorben",
-      "url": "https://www.nzz.ch/feuilleton/us-filmverband-kuert-sandra-hueller-als-beste-schauspielerin-ld.10064027",
-      "category": "NZZ",
-      "excerpt": "Die neuesten Meldungen aus dem Feuilleton.",
-      "source": "NZZ",
-      "date": "2026-12-08T14:47:34+00:00",
-      "featured": false
-    },
-    {
-      "id": "6a060cf802df",
-      "title": "Catalan writers up in arms over Barcelona bursary for authors using Spanish",
-      "url": "https://www.theguardian.com/world/2026/dec/08/catalan-writers-up-in-arms-over-barcelona-bursary-for-authors-using-spanish",
-      "category": "Barcelona",
-      "excerpt": "Literary union accuses council leaders of ‘excluding authors who write in the city’s own language’Catalan writers are protesting against a council bursary that supports Latin American authors writing about Barcelona in Spanish.Piedad Bonnett, a Colombian poet and novelist, was awarded a €20,000 (£16,700) share of the €80,000 fund this week to set down her impressions of the Catalan capital. Continue reading...",
-      "source": "The Guardian",
-      "date": "2026-12-08T14:39:37+00:00",
-      "featured": false
-    },
-    {
-      "id": "9d1d9e42d9d6",
-      "title": "Live Updates: Far-Right Party to Govern Part of Germany for 1st Time Since 1945",
-      "url": "https://www.nytimes.com/live/2026/12/08/world/germany-afd-far-right",
-      "category": "New York Times",
-      "excerpt": "The Alternative for Germany party, or AfD, won a vote to formally take power in the state of Saxony-Anhalt, breaking a blockade against far-right parties since the end of the Nazi era.",
-      "source": "New York Times",
-      "date": "2026-12-08T14:37:42+00:00",
-      "featured": false
-    },
-    {
-      "id": "b5fc1b6869c8",
-      "title": "Alexandria Ocasio-Cortez says she will run for Chuck Schumer’s Senate seat in 2028 – US politics live",
-      "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
+      "id": "225d04761977",
+      "title": "Fed expected to raise interest rates despite Trump pressure – US politics live",
+      "url": "https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates",
       "category": "US news",
-      "excerpt": "New York congresswoman makes announcement days after Senate majority leader says he will stand down at next electionAlexandria Ocasio-Cortez announces run for US Senate in 2028Sign up for the Breaking News US emailOne quick note, as we continue to bring you the latest on Alexandria Ocasio-Cortez’s announcement to run for US Senate in 2028.Progressive strategist Adam Wren points to what this could mean for the age profile of the 2028 field. At 37, Ocasio-Cortez was the youngest Democrat regularly mentioned as a potential contender. With her attention now focused on another federal office, former transportation secretary Pete Buttigieg, 44, could become the youngest Democrat to mount a second presidential campaign. On the Republican side, vice-president JD Vance, 42, is the youngest of the p",
+      "excerpt": "President posts on Truth Social complaining current rates are too high amid reports his aide has written to Fed officials urging a cutTrump aide ‘emailed Fed officials urging them to cut interest rates’Sign up to the Breaking News US emailAt 10am ET we’ll bring you the latest from the supreme court, when oral arguments begin in a case that will determine the legality of the Trump administration’s so called “third country” deportations.The justices will now consider whether the lower court judges who initially halted the administration’s deportation flights had the authority to do so, and if the policy itself violated the constitution. Continue reading...",
       "source": "The Guardian",
-      "date": "2026-12-08T14:36:19+00:00",
+      "date": "2026-12-09T17:19:27+00:00",
       "featured": false
     },
     {
-      "id": "86a0e377cc53",
-      "title": "Badenoch hits back at ‘ridiculous’ criticism of her ‘when a woman says no’ consent joke about Labour MPs – UK politics live",
-      "url": "https://www.theguardian.com/politics/live/2026/dec/08/mps-vote-palace-of-wesminster-burnham-downing-street-lobby-badenoch-uk-politics-latest-news-updates",
+      "id": "d14fbe97ae21",
+      "title": "Iranian ambassador summoned by foreign secretary after man charged with spying on UK staff",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/09/siavash-rastinifard-spying-uk-foreign-office-iran",
+      "category": "UK news",
+      "excerpt": "British-Iranian national Siavash Rastinifard accused of spying on staff at Foreign Office for IranThe Iranian ambassador to the UK has been summoned by the foreign secretary after a man was charged by police with spying for Iran.It is alleged that Siavash Rastinifard, a British-Iranian national, carried out surveillance on staff at the Foreign, Commonwealth and Development Office (FCDO). Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-09T17:19:12+00:00",
+      "featured": false
+    },
+    {
+      "id": "ddd788bb41ec",
+      "title": "52 Years After She Made It, a Family Finally Eats Grandma’s Christmas Pudding",
+      "url": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
+      "category": "Pudding",
+      "excerpt": "Prepared in England, the dehydrated Christmas pudding was an heirloom until it was eaten last month at a gathering of relatives. “There was a bit of a tang,” one said.",
+      "source": "New York Times",
+      "date": "2026-12-09T17:12:12+00:00",
+      "featured": false
+    },
+    {
+      "id": "dee3f95862d6",
+      "title": "Merz denies rebels from his party helped far-right AfD to victory in German state – Europe live",
+      "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates",
+      "category": "Ukraine",
+      "excerpt": "Chancellor says there is ‘no evidence’ that CDU members supported Ulrich Siegmund in vote that will see far-right party lead Saxony-AnhaltWe are just getting a line that Ukraine and US negotiating teams will hold talks on ending the war later today, which will also include Europeans.Kyiv’s ‌top negotiator Kyrylo ​Budanov ⁠told ​that to Ukraine’s Suspilne public ​broadcaster, Reuters reported. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-09T17:10:54+00:00",
+      "featured": false
+    },
+    {
+      "id": "b668ab817e55",
+      "title": "Ed Davey says cross-party talks left him thinking leaders could find solution to social care crisis – UK politics live",
+      "url": "https://www.theguardian.com/politics/live/2026/dec/09/andy-burnham-kemi-badenoch-pmqs-cyber-attacks-social-care-bbc-education-reforms-latest-news-updates",
       "category": "Politics",
-      "excerpt": "Conservative leader says ‘I have no apology to make’ after joke made in Commons last night Adults who have sex with children under the age of 16 will face prosecution for rape even if they have consent, under new laws to be introduced in England and Wales. Caroline Davies has the story.At her press conference, Kemi Badenoch also claimed that Andy Burnham had “something to hide” because he had not yet released full details of all the meetings he had with Manchester City when he was mayor of Greater Manchester.What is very suspicious about what’s happened with Manchester City is that the prime minister gave an interview where he said he only had one meeting. And now we know that there are multiple meetings that took place – I believe, up to 14.My view is that there’s only one reason why he w",
+      "excerpt": "Lib Dem leader says solution could be possible if everyone could ‘put egos aside’At his press conference, Nigel Farage also announced what he described as 10 “golden rules” that Reform UK candidates would have to endorse. They are all about enforcing a hard Brexit (going beyond the hard Brexit negotiated by Boris Johnson that is being partially eased by Andy Burnham). The Conservatives also want to preserve a hard version of Brexit, but in some respects (such as the treatment of EU nationals with settled status, or on fishing policy) these rules go beyond Tory policy.For the record, they are:1) The UK must not rejoin the European Union; its single market or its customs union.2) The UK must regain and retain control over its own laws. There is no place in the UK for EU law or the jurisdicti",
       "source": "The Guardian",
-      "date": "2026-12-08T14:36:08+00:00",
+      "date": "2026-12-09T17:07:40+00:00",
       "featured": false
     },
     {
-      "id": "b0c8dbb8574d",
-      "title": "California man sentenced to more than 30 years in prison for starting one of state’s largest wildfires",
-      "url": "https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
-      "category": "California",
-      "excerpt": "Ronnie Dean Stout, reportedly frustrated with his broken down vehicle, pushed it over a ridge in flamesA man who started one of California’s largest wildfires when he got frustrated with his broken down vehicle and pushed it over a ridge in flames must serve more than three decades in prison, a judge has ruled.Ronnie Dean Stout was convicted of intentional arson in July for the 2024 Park fire that torched almost 430,000 acres (1,740 sq km) in Butte and Tehama counties in the north of the state and became the fourth-largest in the state’s history. Continue reading...",
+      "id": "f6d743eed243",
+      "title": "Italy strikes deal with Nasa to build first home for humans on the moon",
+      "url": "https://www.theguardian.com/world/2026/dec/09/italy-build-first-homes-humans-moon-nasa-deal",
+      "category": "Italy",
+      "excerpt": "Giorgia Meloni calls agreement to develop pressurised habitat for astronauts ‘significant achievement’Italy has struck a deal with the US to build the first home for humans on the moon – a move the Italian prime minister, Giorgia Meloni, hailed as a “significant achievement”.The deal between the Italian space agency and Nasa to develop a pressurised habitat on the lunar surface is the first big partnership agreement made by the US space agency since announcing plans earlier this year to build a permanent base on the moon by 2032 as part of an expansion of its Artemis programme. Continue reading...",
       "source": "The Guardian",
-      "date": "2026-12-08T14:35:01+00:00",
+      "date": "2026-12-09T17:07:20+00:00",
       "featured": false
     },
     {
-      "id": "4920649063a2",
-      "title": "Far-right victory in German state for first time since second world war marks ‘profound turning point’, says Merz – Europe live",
-      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates",
-      "category": "Germany",
-      "excerpt": "German chancellor insists ‘liberal democracy is strong’ as AfD’s Ulrich Siegmund elected state premier in Saxony-AnhaltFar-right politician elected as German state premier for first time since 1945Berlin correspondentAs well as the protests taking place outside the parliament building in Magdeburg, there have been disturbances inside the chamber, with a member of the far-left Die Linke party producing a loudspeaker from a black briefcase, with which he started shouting into the room. The items were immediately confiscated from him. Continue reading...",
-      "source": "The Guardian",
-      "date": "2026-12-08T14:34:17+00:00",
-      "featured": false
-    },
-    {
-      "id": "254523b3554b",
-      "title": "LIVE-TICKER - Die USA nach den Midterms: Trump droht wegen US-Haushaltskrach mit Truppenabzug aus Europa +++ Ocasio-Cortez will 2028 in den Senat",
-      "url": "https://www.nzz.ch/international/die-usa-nach-den-midterms-trump-droht-wegen-us-haushaltskrach-mit-truppenabzug-aus-europa-ld.10056111",
+      "id": "3ee8373b506a",
+      "title": "Der krisengeschüttelte Migros-Discounter Denner hat eine neue Führung – die muss nun schnell liefern",
+      "url": "https://www.nzz.ch/wirtschaft/michel-gruber-wird-neuer-ceo-von-denner-mario-irminger-uebernimmt-das-verwaltungsratspraesidium-ld.10087686",
       "category": "NZZ",
-      "excerpt": "Die neuesten Meldungen aus den USA während der zweiten Amtszeit von Präsident Donald Trump.",
+      "excerpt": "Michel Gruber wird CEO, der Noch-Migros-Chef Mario Irminger übernimmt das Präsidium. Das Duo arbeitet seit Jahren zusammen. Aber bei Denner muss es sich etwas einfallen lassen.",
       "source": "NZZ",
-      "date": "2026-12-08T14:29:14+00:00",
+      "date": "2026-12-09T17:06:51+00:00",
       "featured": false
     },
     {
-      "id": "3e6627705db3",
-      "title": "Zwei Jahre nach Assad-Sturz: Syrien richtet sich langsam wieder auf",
-      "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html",
+      "id": "6c5210e05858",
+      "title": "Andrew Tate charged with further four sex offences",
+      "url": "https://www.theguardian.com/news/2026/dec/09/andrew-tate-charged-with-further-four-sex-offences",
+      "category": "Andrew Tate",
+      "excerpt": "Influencer faces extradition from US at request of UK authorities after arrest in Miami last JulyAndrew Tate has been charged with four offences of sexual activity with a 15-year-old girl.The self-described misogynist influencer is facing extradition from the US at the request of UK authorities. He has been in custody since his arrest in Miami in July over a string of other alleged sex offences. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-09T17:05:28+00:00",
+      "featured": false
+    },
+    {
+      "id": "4a570186f3cc",
+      "title": "Opferzahl nach Angriffen auf Dörfer in Nigeria auf 134 gestiegen",
+      "url": "https://www.derstandard.at/story/3000000353385/nigeria-opferzahl-nach-angriffen-auf-d246rfer-auf-134-gestiegen?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Bei den Attacken auf mehrheitlich christliche Dörfer wurden laut einem Bericht von \"Kirche in Not\" 155 Menschen verletzt und mehr als 2000 vertrieben",
+      "source": "Der Standard",
+      "date": "2026-12-09T17:04:53+00:00",
+      "featured": false
+    },
+    {
+      "id": "3429e55caff6",
+      "title": "Taiwan-Flagge in \"GTA 6\" löst Kontroverse in China aus",
+      "url": "https://www.derstandard.at/story/3000000353219/taiwan-flagge-in-gta-6-loest-kontroverse-in-china-aus?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "In dem umjubelten neuen Videospiel kommt eine Flagge der umstrittenen Insel vor. Chinas staatlich kontrollierte Medien protestieren",
+      "source": "Der Standard",
+      "date": "2026-12-09T17:02:05+00:00",
+      "featured": false
+    },
+    {
+      "id": "466b198ef7eb",
+      "title": "Merz furiously denies own party helped AfD seize power in Saxony-Anhalt",
+      "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt",
+      "category": "Friedrich Merz",
+      "excerpt": "Chancellor threatens to expel any party members found to have helped Ulrich Siegmund become premier in German stateFriedrich Merz furiously rejected the charge on Wednesday that members of his own party had helped ease the country’s first far-right state leader into office since the Nazi era.In a stormy session of parliament, Merz said there was “no evidence whatsoever” that members of theChristian Democrats (CDU) had given any or all of the five votes to Ulrich Siegmund, putting him into the state premier role in the eastern state of Saxony-Anhalt. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-09T17:01:12+00:00",
+      "featured": false
+    },
+    {
+      "id": "d0f383a73ae8",
+      "title": "Keira Knightley, Connor Storrie and Amanda Seyfried lead 2027 Sundance lineup",
+      "url": "https://www.theguardian.com/film/2026/dec/09/sundance-2027-lineup",
+      "category": "Sundance film festival",
+      "excerpt": "Festival moves to Boulder, Colorado, featuring 107 films including actors such as Melissa McCarthy and Daniel RadcliffeWorld premieres of films including Keira Knightley, Connor Storrie and Amanda Seyfried will head up next year’s Sundance film festival.The long-running celebration of independent cinema will be moving to Boulder, Colorado, for the first edition outside Utah. A total of 107 films will premiere representing 42 countries. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-09T17:00:04+00:00",
+      "featured": false
+    },
+    {
+      "id": "343399465d7f",
+      "title": "Israel: Eisenkot schließt Koalitionsvereinbarung mit Ultraorthodoxen",
+      "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html",
       "category": "Tagesschau",
-      "excerpt": "Groß waren Jubel und Erleichterung, als das Assad-Regime in Syrien gestürzt wurde - verbunden mit viel Hoffnung auf eine bessere Zukunft. Zwei Jahre später zeigt sich: Der Wiederaufbau Syriens geht nur langsam voran. Von Nina Amin und Vera Rudolph.",
+      "excerpt": "Israels Oppositionsführer Eisenkot hat sich mit den Ultraorthodoxen auf eine Regierungsbeteiligung geeinigt. Am Donnerstag soll das Parlament über die Koalition abstimmen. Doch Eisenkots Mehrheit ist dünn - und auch im eigenen Lager gibt es Zweifel.",
       "source": "Tagesschau",
-      "date": "2026-12-08T14:26:32+01:00",
+      "date": "2026-12-09T16:59:01+01:00",
       "featured": false
     },
     {
-      "id": "467318a43a96",
-      "title": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
-      "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-      "category": "AI (artificial intelligence)",
-      "excerpt": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect publicAI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027.The $3.4tn US tech company, which is one of the biggest investors in OpenAI and Anthropic and operates vast datacentres underpinning global AI infrastructure, on Tuesday called for “bold action now to protect the public”, including new checks on who is accessing AI models to prevent misuse. Continue reading...",
+      "id": "44f30632b2a0",
+      "title": "Watch the moment Diana's iconic 'revenge dress' sells for $5.8m",
+      "url": "https://www.bbc.co.uk/news/videos/c6d91p4x35ngo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC World",
+      "excerpt": "The strapless evening dress was worn by the princess to a dinner in 1994, hours after the then-Prince Charles admitted to an affair during their marriage.",
+      "source": "BBC World",
+      "date": "2026-12-09T16:55:04+00:00",
+      "featured": false
+    },
+    {
+      "id": "f77158511a5d",
+      "title": "Das Fachwissen sitzt im Kabinett Siegmund in der zweiten Reihe",
+      "url": "https://www.tagesschau.de/inland/innenpolitik/kabinett-siegmund-sachsen-anhalt-100.html",
+      "category": "Tagesschau",
+      "excerpt": "Erstmals stellt die AfD in Sachsen-Anhalt eine Regierung. Acht Minister sollen das Parteiprogramm schnell umsetzen. Doch sie bringen wenig Erfahrung mit. Die Fachleute sitzen in der zweiten Reihe. Von Lars Frohmüller.",
+      "source": "Tagesschau",
+      "date": "2026-12-09T16:50:02+01:00",
+      "featured": false
+    },
+    {
+      "id": "e1364400e052",
+      "title": "Was sich unter einem neuen israelischen Premier Eisenkot ändern soll – und was nicht",
+      "url": "https://www.derstandard.at/story/3000000353258/was-sich-unter-einem-neuen-israelischen-premier-eisenkot-aendern-soll-und-was-nicht?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Ankündigungen wie jene zur Untersuchung des 7. Oktober will Eisenkot einhalten – den Ultraorthodoxen sagte er entgegen seiner Wahlversprechen allerdings weitreichende Ausnahmen zu",
+      "source": "Der Standard",
+      "date": "2026-12-09T16:49:27+00:00",
+      "featured": false
+    },
+    {
+      "id": "1ab31d48f1f8",
+      "title": "Iran Shuts Down to Contend With Flu and Energy Crisis",
+      "url": "https://www.nytimes.com/2026/12/09/world/middleeast/iran-shutdown-flu-energy-holiday.html",
+      "category": "US and Israeli Attack on Iran (2026)",
+      "excerpt": "The impromptu announcement of a one-day national shutdown underscored the challenges the country faces heading into winter.",
+      "source": "New York Times",
+      "date": "2026-12-09T16:46:34+00:00",
+      "featured": false
+    },
+    {
+      "id": "3022e4f45396",
+      "title": "Keine Brandmauer in der EU: Mitteparteien verbünden sich, aber Mehrheiten mit rechts aussen sind weiterhin möglich",
+      "url": "https://www.nzz.ch/international/keine-brandmauer-in-der-eu-mitte-parteien-verbuenden-sich-aber-mehrheiten-mit-rechtsaussen-sind-weiterhin-moeglich-ld.10087214",
+      "category": "NZZ",
+      "excerpt": "Die Sozialdemokraten verzichten im EU-Parlament auf das Präsidium, erhalten von der Volkspartei und den Liberalen aber inhaltliche Zusicherungen – ausser bei Migrationsthemen.",
+      "source": "NZZ",
+      "date": "2026-12-09T16:32:47+00:00",
+      "featured": false
+    },
+    {
+      "id": "f6e38498bba2",
+      "title": "Dow will pay for Louisiana tap water tests for likely toxin after investigation",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/dow-louisiana-test-tap-water-toxin",
+      "category": "Louisiana",
+      "excerpt": "Move comes after Floodlight/Guardian investigation revealed facility near New Orleans released 40 tons of chemical in 2024Dow will pay for new water tests after a Floodlight/Guardian investigation revealed this week that one of the company’s facilities outside New Orleans released massive amounts of a likely carcinogenic toxin into the air and Mississippi River.The new tests were announced on Tuesday by a local representative who said the company was cooperating with St Charles parish. Continue reading...",
       "source": "The Guardian",
-      "date": "2026-12-08T14:22:39+00:00",
-      "featured": false
-    },
-    {
-      "id": "72aa171f9bd7",
-      "title": "LIVE-TICKER - Iran-Krieg: USA verhängen neue Sanktionen gegen Iran",
-      "url": "https://www.nzz.ch/international/iran-krieg-bahrain-geraet-erneut-unter-iranischen-beschuss-ld.10021246",
-      "category": "NZZ",
-      "excerpt": "Angriffe, Gegenangriffe und internationale Reaktionen: Der Krieg in Iran verändert die Lage im Nahen Osten. Die neuesten Entwicklungen im Ticker.",
-      "source": "NZZ",
-      "date": "2026-12-08T14:20:11+00:00",
-      "featured": false
-    },
-    {
-      "id": "a950ec93fd39",
-      "title": "LIVE-TICKER - SVP-Bundesratswahl: Die Grünen halten an ihrer Kandidatin fest +++ Chiesa hat die erste Etappe im Hearing-Marathon hinter sich",
-      "url": "https://www.nzz.ch/schweiz/svp-bundesratswahl-im-liveticker-wer-ersetzt-guy-parmelin-ld.10085216",
-      "category": "NZZ",
-      "excerpt": "Kurz vor der Wahl von Guy Parmelins Nachfolger ist auf dem SVP-Ticket ein Platz frei. Die SVP-Fraktion setzt den Tessiner Ständerat Marco Chiesa neben Thomas Aeschi aufs offizielle Ticket.",
-      "source": "NZZ",
-      "date": "2026-12-08T14:12:44+00:00",
+      "date": "2026-12-09T16:30:03+00:00",
       "featured": false
     }
   ],
   "finance": [
     {
-      "id": "57a406efc9bb",
-      "title": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
-      "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
-      "category": "International Trade and World Market",
-      "excerpt": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
+      "id": "9d6344c0beda",
+      "title": "Wall Street already has the customers crypto wants",
+      "url": "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "A proposed SEC rule could lower the cost of offering crypto for brokerages that already manage trillions of dollars in client assets.",
+      "source": "Cointelegraph",
+      "date": "2026-12-09T17:21:03+00:00",
+      "featured": false
+    },
+    {
+      "id": "a137b57d6244",
+      "title": "The recent stock market slide complicates the Fed’s interest rate plan.",
+      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/the-recent-stock-market-slide-complicates-the-feds-interest-rate-plan",
+      "category": "NYT Business",
+      "excerpt": "",
       "source": "NYT Business",
-      "date": "2026-12-08T14:35:43+00:00",
+      "date": "2026-12-09T17:01:00+00:00",
       "featured": false
     },
     {
-      "id": "b51f232645a9",
-      "title": "ECB sets May 2027 test for Pontes DLT platform as adoption reaches 34 firms",
-      "url": "https://cointelegraph.com/news/ecb-sets-may-2027-testing-campaign-pontes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "A mid-2027 upgrade will add settlement finality in the Eurosystem DLT and extend settlement hours. The Appia blueprint is targeted for later in 2028.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T14:20:01+00:00",
-      "featured": false
-    },
-    {
-      "id": "93441b02d367",
-      "title": "The Secret Money Behind Trump’s D.C. Makeover",
-      "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
-      "category": "Trump, Donald J",
-      "excerpt": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.",
+      "id": "f5beed5ad902",
+      "title": "Reading the Fed’s Projections Like a Pro.",
+      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/how-to-read-the-feds-projections-like-a-pro",
+      "category": "Interest Rates",
+      "excerpt": "",
       "source": "NYT Business",
-      "date": "2026-12-08T14:18:21+00:00",
+      "date": "2026-12-09T17:00:21+00:00",
       "featured": false
     },
     {
-      "id": "aaa2f7c0ee42",
-      "title": "'Don't go without', says council in festive food offer",
-      "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
-      "source": "BBC Business",
-      "date": "2026-12-08T13:56:50+00:00",
-      "featured": false
-    },
-    {
-      "id": "a9989c052263",
-      "title": "Zcash poll sees near-unanimous support for quantum security measures",
-      "url": "https://cointelegraph.com/news/zcash-poll-near-unanimous-support-quantum-security-measures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Zcash developers are accelerating efforts to protect the network against cryptographic threats, but disagree over ZEC holders’ role in determining security response.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T13:43:40+00:00",
-      "featured": false
-    },
-    {
-      "id": "d6141361ef5b",
-      "title": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-      "source": "BBC Business",
-      "date": "2026-12-08T13:37:16+00:00",
-      "featured": false
-    },
-    {
-      "id": "28b35837a11e",
-      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-      "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Magazine",
-      "excerpt": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T13:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "8836a08faa62",
-      "title": "What Did Jensen Huang Know, and When?",
-      "url": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
-      "category": "internal-storyline-no",
-      "excerpt": "Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.",
+      "id": "396d1eee41f5",
+      "title": "What a Fed rate increase means for credit cards, mortgages and more.",
+      "url": "https://www.nytimes.com/2026/12/09/business/economy/fed-interest-rates-mortgages-credit-cards.html",
+      "category": "United States Politics and Government",
+      "excerpt": "",
       "source": "NYT Business",
-      "date": "2026-12-08T13:12:14+00:00",
+      "date": "2026-12-09T16:59:58+00:00",
       "featured": false
     },
     {
-      "id": "864a84edee6f",
-      "title": "Donald Trump given NBA championship ring",
-      "url": "https://www.bbc.co.uk/sport/basketball/videos/c5742rxjwj7ko?at_medium=RSS&at_campaign=rss",
+      "id": "b5de30483eeb",
+      "title": "NI numbers stolen in Hargreaves Lansdown cyber attack",
+      "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
       "category": "BBC Business",
-      "excerpt": "BBC Sport's Sam Harris explains how US President Donald Trump was given an NBA championship ring.",
+      "excerpt": "Other personal information including names and dates of birth have been compromised in the incident.",
       "source": "BBC Business",
-      "date": "2026-12-08T12:59:47+00:00",
+      "date": "2026-12-09T16:59:42+00:00",
       "featured": false
     },
     {
-      "id": "9f6a6d95e468",
-      "title": "Tories pledge to scrap stamp duty on shares for most companies",
-      "url": "https://www.bbc.co.uk/news/articles/cqj6lpk814xdo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "The plan received backing from the London Stock Exchange but would not initially cover the biggest companies.",
-      "source": "BBC Business",
-      "date": "2026-12-08T12:40:14+00:00",
-      "featured": false
-    },
-    {
-      "id": "b46ad6cd1f8a",
-      "title": "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
-      "url": "https://cointelegraph.com/news/qivalis-euro-stablecoin-rollout-ethereum-partners?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Partners can now integrate EURqi into their systems as Qivalis tests issuance and redemption ahead of public listings planned for early 2027.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T12:33:11+00:00",
-      "featured": false
-    },
-    {
-      "id": "191a957d4549",
-      "title": "EU weighs KuCoin transaction ban in new Russia sanctions package",
-      "url": "https://cointelegraph.com/news/eu-proposes-kucoin-transaction-ban-russia-sanctions-package?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Austria’s financial regulator said Monday it had ordered KuCoin’s Austrian entity to halt operations to ensure compliance with EU sanctions.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T12:11:06+00:00",
-      "featured": false
-    },
-    {
-      "id": "10fe709d52d2",
-      "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
-      "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "The data of more than five million people have also been compromised in a separate cyber-attack, Australia's postal service says.",
-      "source": "BBC Business",
-      "date": "2026-12-08T11:35:44+00:00",
-      "featured": false
-    },
-    {
-      "id": "f65cbd297e09",
-      "title": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
-      "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
-      "category": "Pakistan",
-      "excerpt": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
+      "id": "b7bb1b720a12",
+      "title": "Here’s the latest.",
+      "url": "https://www.nytimes.com/live/2026/12/09/business/fed-meeting-interest-rates-warsh/heres-the-latest",
+      "category": "Interest Rates",
+      "excerpt": "",
       "source": "NYT Business",
-      "date": "2026-12-08T11:24:11+00:00",
+      "date": "2026-12-09T16:58:29+00:00",
       "featured": false
     },
     {
-      "id": "15a4b8b3bf7b",
-      "title": "India to release bulk whisky held in trade tariff row",
-      "url": "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "The row has centred over whether bulk whisky imports should be taxed at a higher rate than the levy on bottled whisky.",
-      "source": "BBC Business",
-      "date": "2026-12-08T11:13:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "6fca08938028",
-      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
-      "url": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Yuga Labs said a patch passed initial tests and was under external review ahead of ApeChain’s planned restart, a week after the $9.9 million exploit.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T11:00:47+00:00",
-      "featured": false
-    },
-    {
-      "id": "ca116ce54892",
-      "title": "Singapore’s largest bank opens its gold vault to retail with 1-gram tokens",
-      "url": "https://cointelegraph.com/news/dbs-launches-tokenized-physical-gold-singaporean-retail-investors?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "DBS and POSB customers can trade gold tokens through the digibank app, with each token backed by one gram of bullion in a DBS vault in Singapore.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T10:31:57+00:00",
-      "featured": false
-    },
-    {
-      "id": "cd48751d0d08",
-      "title": "Nvidia made 'non-public' agreement with China, top lawyer tells Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "Nvidia's general counsel Tim Teter was questioned about the terms to which his company agreed when acquiring an Israeli firm.",
-      "source": "BBC Business",
-      "date": "2026-12-08T10:17:17+00:00",
-      "featured": false
-    },
-    {
-      "id": "a123026e7a3c",
-      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
-      "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T10:03:06+00:00",
-      "featured": false
-    },
-    {
-      "id": "3105fd5efcf6",
-      "title": "Kid’s Meals Get an Adult Twist: Burgers, Fries and a Side of Merch",
-      "url": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
-      "category": "Fast Food Industry",
-      "excerpt": "“Home Alone” socks. “Peanuts” and “Frosty” beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with grown-ups.",
+      "id": "877cafbca72a",
+      "title": "Trump Wrote to Fed Officials Pushing for Lower Interest Rates Before December Meeting",
+      "url": "https://www.nytimes.com/2026/12/08/business/trump-federal-reserve-interest-rates.html",
+      "category": "United States Politics and Government",
+      "excerpt": "President Trump reached out to members of the Federal Reserve’s Board of Governors on Saturday evening, according to people familiar with the matter.",
       "source": "NYT Business",
-      "date": "2026-12-08T10:02:41+00:00",
+      "date": "2026-12-09T16:45:56+00:00",
       "featured": false
     },
     {
-      "id": "fda3ef9920aa",
-      "title": "Why China’s Electric Cars Are So Popular in Europe",
-      "url": "https://www.nytimes.com/2026/12/08/business/leapmotor-stellantis-fiat-ev-china.html",
-      "category": "Electric and Hybrid Vehicles",
-      "excerpt": "Italy tells the story: Fiat is 127 years old, but Leapmotor’s tiny T03, which arrived about 27 months ago, has quickly become the country’s best-selling electric vehicle.",
-      "source": "NYT Business",
-      "date": "2026-12-08T10:01:46+00:00",
-      "featured": false
-    },
-    {
-      "id": "ece883e4e8f2",
-      "title": "We earn $290,000 - how our seesaw marriage has helped our careers",
-      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
-      "source": "BBC Business",
-      "date": "2026-12-08T08:53:27+00:00",
-      "featured": false
-    },
-    {
-      "id": "ef4d18ddd7aa",
-      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
-      "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "id": "f269dcddca4e",
+      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
       "category": "Markets",
-      "excerpt": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT.",
+      "excerpt": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price.",
       "source": "Cointelegraph",
-      "date": "2026-12-08T08:31:57+00:00",
+      "date": "2026-12-09T16:27:50+00:00",
       "featured": false
     },
     {
-      "id": "447a7672cbde",
-      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
-      "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027.",
-      "source": "Cointelegraph",
-      "date": "2026-12-08T07:43:49+00:00",
+      "id": "04f12f4f26a2",
+      "title": "Fed expected to raise rates as Trump demands a cut - here's what it means",
+      "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+      "source": "BBC Business",
+      "date": "2026-12-09T16:08:33+00:00",
       "featured": false
     },
     {
-      "id": "8624909b9927",
-      "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
-      "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
-      "category": "Artificial Intelligence",
-      "excerpt": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
+      "id": "5148ccbb21b7",
+      "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+      "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+      "source": "BBC Business",
+      "date": "2026-12-09T16:08:16+00:00",
+      "featured": false
+    },
+    {
+      "id": "8af39d52eba8",
+      "title": "Amid Digital Wariness, Kodak Bets on Bringing Back Microfilm",
+      "url": "https://www.nytimes.com/2026/12/09/us/kodak-return-microfilm-document-storage.html",
+      "category": "Archives and Records",
+      "excerpt": "The company announced it would revive its line of microfilm as concern over cyberattacks and data loss have prompted renewed interest in analog records.",
       "source": "NYT Business",
-      "date": "2026-12-08T06:32:20+00:00",
+      "date": "2026-12-09T16:08:11+00:00",
+      "featured": false
+    },
+    {
+      "id": "b42cd32006fd",
+      "title": "Third of adults struggle financially, survey says",
+      "url": "https://www.bbc.co.uk/news/articles/c6x291k9198go?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "A survey says 31% of adults reported financial difficulties, a similar proportion to 2025 (30%).",
+      "source": "BBC Business",
+      "date": "2026-12-09T15:52:06+00:00",
+      "featured": false
+    },
+    {
+      "id": "9263baa3341a",
+      "title": "After 5,000 Operations, a Surgeon Faces a New Challenge: Retirement",
+      "url": "https://www.nytimes.com/2026/12/09/business/surgeon-new-york-retirement.html",
+      "category": "Retirement",
+      "excerpt": "Dr. Peter McCann has known that he wanted to be a doctor since childhood. But once he leaves the operating room for the final time, what comes next?",
+      "source": "NYT Business",
+      "date": "2026-12-09T15:52:01+00:00",
+      "featured": false
+    },
+    {
+      "id": "eb6aa4c80459",
+      "title": "Living wage campaign sets higher rate for 2027",
+      "url": "https://www.bbc.co.uk/news/articles/ck79248w3077o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "The Jersey Living Wage Campaign has decided what minimum income is needed to meet basic needs.",
+      "source": "BBC Business",
+      "date": "2026-12-09T15:40:05+00:00",
+      "featured": false
+    },
+    {
+      "id": "6fef7d399fec",
+      "title": "How Russia’s Oil Outpost in India Is Sending Fuel Back Home",
+      "url": "https://www.nytimes.com/2026/12/09/business/india-russia-oil-nayara.html",
+      "category": "India",
+      "excerpt": "A vast, mostly Russian-owned refinery is helping Moscow replenish its fuel supplies, sending oil on a 16,000-mile round trip.",
+      "source": "NYT Business",
+      "date": "2026-12-09T14:59:41+00:00",
+      "featured": false
+    },
+    {
+      "id": "b0010b44e385",
+      "title": "How could you get a £10 Christmas bonus?",
+      "url": "https://www.bbc.co.uk/news/videos/ck9d7327qj26o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "Nearly 19 million people will receive a small amount of free money from the government in the run-up to Christmas",
+      "source": "BBC Business",
+      "date": "2026-12-09T14:56:28+00:00",
+      "featured": false
+    },
+    {
+      "id": "8e7ce4164916",
+      "title": "Why the Man City scandal's been met by a wall of silence in Abu Dhabi",
+      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+      "source": "BBC Business",
+      "date": "2026-12-09T14:44:10+00:00",
+      "featured": false
+    },
+    {
+      "id": "e637ebc83ed3",
+      "title": "Polymarket says secured funds and pledges top fundraising target",
+      "url": "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "The Financial Times reported earlier that investor concerns about competition from Kalshi and political backlash have delayed Polymarket’s proposed $1 billion round.",
+      "source": "Cointelegraph",
+      "date": "2026-12-09T14:41:15+00:00",
+      "featured": false
+    },
+    {
+      "id": "42af66b21a16",
+      "title": "These Documents Are Missing From the Epstein Files",
+      "url": "https://www.nytimes.com/2026/12/09/us/epstein-files-missing-documents.html",
+      "category": "Epstein, Jeffrey E (1953- )",
+      "excerpt": "A Times analysis identified many absent files, including F.B.I. interviews with Jeffrey Epstein’s associates, a tip about President Trump and video footage of his interviews with Steve Bannon.",
+      "source": "NYT Business",
+      "date": "2026-12-09T14:26:36+00:00",
+      "featured": false
+    },
+    {
+      "id": "6baa86b2b5dd",
+      "title": "Man Who Posed as Pilot for 245 Free Flights Gets 6 Months in Prison",
+      "url": "https://www.nytimes.com/2026/12/08/us/flight-attendant-sentence-fraud-canada-us-airlines.html",
+      "category": "Impostors (Criminal)",
+      "excerpt": "A former flight attendant used a fake badge claiming he was a pilot in order to get hundreds of free flights for more than four years, prosecutors said.",
+      "source": "NYT Business",
+      "date": "2026-12-09T14:25:50+00:00",
+      "featured": false
+    },
+    {
+      "id": "05d1e1e68ff8",
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware.",
+      "source": "Cointelegraph",
+      "date": "2026-12-09T14:16:46+00:00",
+      "featured": false
+    },
+    {
+      "id": "c2c6097d4251",
+      "title": "U.S. Charges Executive With Helping Megaspeed Divert Nvidia Chips to China",
+      "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+      "category": "Appointments and Executive Changes",
+      "excerpt": "An executive was accused of working on Megaspeed’s behalf to divert Nvidia chips, in the first criminal charges since revelations of Nvidia’s chief executive’s affair with a suspected Chinese intelligence asset.",
+      "source": "NYT Business",
+      "date": "2026-12-09T13:54:25+00:00",
+      "featured": false
+    },
+    {
+      "id": "9f1fe651183b",
+      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Magazine",
+      "excerpt": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging.",
+      "source": "Cointelegraph",
+      "date": "2026-12-09T13:30:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "6af4fbe1bcec",
+      "title": "Ethereum Foundation, Bitmine back decentralization policy group as regulators debate DeFi",
+      "url": "https://cointelegraph.com/news/ethereum-foundation-bitmine-back-decentralization-research-center-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "The Decentralization Research Center’s 2027 backing comes as US and European regulators debate decentralization criteria.",
+      "source": "Cointelegraph",
+      "date": "2026-12-09T13:30:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "78f7a83e386d",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "source": "Cointelegraph",
+      "date": "2026-12-09T13:24:23+00:00",
       "featured": false
     }
   ],
   "crypto": {
-    "btc_eur": 43029,
-    "btc_usd": 46696,
-    "btc_24h": 0.4076846777073993,
-    "eth_eur": 1309.81,
-    "eth_usd": 1421.43,
-    "eth_24h": -1.988580581549931
+    "btc_eur": 46688,
+    "btc_usd": 50762,
+    "btc_24h": 8.416432592968642,
+    "eth_eur": 1381.72,
+    "eth_usd": 1502.29,
+    "eth_24h": 5.915135354411875
   },
   "sport_articles": [
     {
-      "id": "f30605696f8d",
-      "title": "ÖSV-Hoffnung gewinnt in St. Moritz erste EC-Abfahrt",
-      "url": "https://sport.orf.at/stories/3166018/",
-      "category": "Ski Alpin",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T15:33:36+01:00",
-      "featured": false
-    },
-    {
-      "id": "a1a5c2fe2051",
-      "title": "$1m plan for bare-knuckle 'Champions League'",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/c6x2814392j4o?at_medium=RSS&at_campaign=rss",
+      "id": "794ac4500595",
+      "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
+      "url": "https://www.bbc.co.uk/iplayer/episodes/m0033nbk/watch/p0prz4yh?at_mid=Mnkk9JFNu4&at_campaign=BBC_Trailer_The_Baddies&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033nbk&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=BBC_Trailer_The_Baddies&at_bbc_team=BBC",
       "category": "BBC Sport",
-      "excerpt": "The International Boxing Association (IBA) announces plans for a bare-knuckle Champions League with a prize fund of more than US $1 million.",
+      "excerpt": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
       "source": "BBC Sport",
-      "date": "2026-12-08T14:53:23+00:00",
+      "date": "2026-12-25T15:36:25+00:00",
       "featured": false
     },
     {
-      "id": "1cc00fb1c25b",
-      "title": "Loughnane equals record for Flat wins in calendar year",
-      "url": "https://www.bbc.co.uk/sport/horse-racing/articles/c3grep0z8y7wo?at_medium=RSS&at_campaign=rss",
+      "id": "9f750f35b6df",
+      "title": "Decade of acrimony spills out at chaotic Fury-AJ news conference",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq39g23vx3d8o?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "Champion jockey Billy Loughnane equals Sir Gordon Richards' 79-year-old record for most British Flat wins in a calendar year.",
+      "excerpt": "A coin toss, 20 minutes of incessant arguing and a decade's worth of grievances spill out as Tyson Fury and Anthony Joshua's final news conference descends into disorder.",
       "source": "BBC Sport",
-      "date": "2026-12-08T14:47:36+00:00",
+      "date": "2026-12-09T17:18:01+00:00",
       "featured": false
     },
     {
-      "id": "ce96abb3a2dc",
-      "title": "Barcelona empfängt ManCity im Schlager",
-      "url": "https://sport.orf.at/stories/3166001/",
-      "category": "Fußball:ECL",
-      "excerpt": "Der FC Barcelona geht am Dienstag (21.00 Uhr) ohne seinen verletzten Jungstar Lamine Yamal in den Schlager des sechsten Spieltages der Champions-League-Ligaphase. Der überlegene Tabellenführer in Spanien empfängt Manchester City und will mit einem Heimsieg seinen Platz in der Spitzengruppe festigen. Der noch ungeschlagene Titelverteidiger Paris Saint-Germain gastiert bei Aston Villa und die personalgeschwächten Bayern kämpfen im Heimspiel gegen Slavia Prag gegen die Krise an. Indes freut sich Leipzigs Christoph Baumgartner auf Old Trafford.",
-      "source": "ORF Sport",
-      "date": "2026-12-08T14:30:06+01:00",
-      "featured": false
-    },
-    {
-      "id": "f483a39a7128",
-      "title": "Austrias Frauen feiern Kantersieg gegen Altach",
-      "url": "https://sport.orf.at/stories/3166016/",
-      "category": "Fußball",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T14:27:35+01:00",
-      "featured": false
-    },
-    {
-      "id": "7417cea3309e",
-      "title": "Fire destroys ex-British Superbike champion's bikes",
-      "url": "https://www.bbc.co.uk/news/articles/c34gn0vjg70ko?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "The fire happened when a lorry carrying the bikes was on its way to the Superbike World Championship test in Valencia.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T14:07:36+00:00",
-      "featured": false
-    },
-    {
-      "id": "4feae55c5847",
-      "title": "Häkkinens Tochter erhält McLaren-Cockpit in F1-Academy",
-      "url": "https://sport.orf.at/stories/3166015/",
-      "category": "Motorsport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T14:01:25+01:00",
-      "featured": false
-    },
-    {
-      "id": "a4676b2f89b5",
-      "title": "Mutmaßlicher Femizid an Hindernisläuferin erschüttert Äthiopiens Sport",
-      "url": "https://www.derstandard.at/story/3000000353140/mutmasslicher-femizid-an-hindernislaeuferin-erschuettert-aethiopiens-sport?ref=rss",
-      "category": "Der Standard Sport",
-      "excerpt": "Die 20-jährige Frehiwot Gesese wurde tot in Addis Abeba aufgefunden, ihr Mann nahm sich laut einer BBC-Meldung das Leben",
-      "source": "Der Standard Sport",
-      "date": "2026-12-08T13:48:05+00:00",
-      "featured": false
-    },
-    {
-      "id": "311dd5394845",
-      "title": "Fury und Joshua liefern sich verbalen Schlagabtausch",
-      "url": "https://sport.orf.at/stories/3166014/",
-      "category": "Sport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T13:41:02+01:00",
-      "featured": false
-    },
-    {
-      "id": "95bc8281c831",
-      "title": "ÖFB-Legionär Seiwald fällt bis Jahresende aus",
-      "url": "https://sport.orf.at/stories/3166013/",
-      "category": "Fußball",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T13:26:16+01:00",
-      "featured": false
-    },
-    {
-      "id": "edbeec57e4fe",
-      "title": "Man Utd fan group rules out protest before Leipzig game",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T13:07:35+00:00",
-      "featured": false
-    },
-    {
-      "id": "4d237dd77d24",
-      "title": "Football's hidden climate costs - could clubs go out of business?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T12:54:30+00:00",
-      "featured": false
-    },
-    {
-      "id": "af8e649248dc",
-      "title": "Schafzahl peilt mit Seattle PWHL-Play-off an",
-      "url": "https://sport.orf.at/stories/3165997/",
-      "category": "Eishockey",
-      "excerpt": "Theresa Schfazahl hat mit ihrem Club Seattle Torrent in der nordamerikanischen Frauen-Eishockey-Profiliga (PWHL), die vor ihrer vierten Saison von acht auf zwölf Mannschaften gewachsen ist, in dieser Saison viel vor. Seattle musste zwar am Samstag zum Auftakt eine knappe 2:3-Niederlage gegen die Vancouver Goldeneyes hinnehmen. Die Leistung gegen den Mitfavoriten machte allerdings Lust auf mehr. Das Erreichen des Play-offs ist das klare Ziel, wie Schafzahl betonte.",
-      "source": "ORF Sport",
-      "date": "2026-12-08T12:45:02+01:00",
-      "featured": false
-    },
-    {
-      "id": "0f5c8e0a086a",
-      "title": "Weltcup-Auftakt in der Halfpipe mit Baumgartner",
-      "url": "https://sport.orf.at/stories/3166010/",
-      "category": "Ski Alpin",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T12:25:50+01:00",
-      "featured": false
-    },
-    {
-      "id": "edbeacc731f6",
-      "title": "F1 prospect, 16, signals change in McLaren focus",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "McLaren are focusing on younger driving talent and view 16-year-old Dries van Langendonck as their next likely candidate for a Formula 1 seat.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T12:23:10+00:00",
-      "featured": false
-    },
-    {
-      "id": "998adcf0b8b4",
-      "title": "Infantinos Wiederwahl rückt näher: Auch Ostasien hält dem Fifa-Präsidenten die Treue",
-      "url": "https://www.derstandard.at/story/3000000353124/infantinos-wiederwahl-rueckt-naeher-auch-ostasien-haelt-dem-fifa-praesidenten-die-treue?ref=rss",
-      "category": "Der Standard Sport",
-      "excerpt": "Acht weitere Verbände wollen den umstrittenen Fußball-Boss im Amt halten, nur Japan war von der Erklärung ausgenommen",
-      "source": "Der Standard Sport",
-      "date": "2026-12-08T11:51:44+00:00",
-      "featured": false
-    },
-    {
-      "id": "eda446f016c4",
-      "title": "Ostasien-Verbände unterstützen Infantino",
-      "url": "https://sport.orf.at/stories/3166009/",
-      "category": "Fußball",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T11:28:05+01:00",
-      "featured": false
-    },
-    {
-      "id": "e0bbc876137f",
-      "title": "Australia's civil war rumbles on - could they really get booed?",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T11:25:25+00:00",
-      "featured": false
-    },
-    {
-      "id": "9b49bf1b7fd0",
-      "title": "Ferrari sieht weiteres Wachstumspotenzial bei Produktion",
-      "url": "https://sport.orf.at/stories/3166008/",
-      "category": "Motorsport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T11:23:51+01:00",
-      "featured": false
-    },
-    {
-      "id": "2d0ca9d6662e",
-      "title": "Ethiopian athlete Gesese killed and body hidden under bed",
-      "url": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Gesese, 20, rose to national prominence in 2024 when she won bronze in the 3,000m steeplechase at the World Athletics Under-20 Championships in Peru.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T11:15:45+00:00",
-      "featured": false
-    },
-    {
-      "id": "039c67119e2a",
-      "title": "Ex-Darts-Profi Heaver mit 51 Jahren gestorben",
-      "url": "https://sport.orf.at/stories/3166007/",
-      "category": "Sport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T11:14:34+01:00",
-      "featured": false
-    },
-    {
-      "id": "6578680a4f77",
-      "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T11:01:45+00:00",
-      "featured": false
-    },
-    {
-      "id": "5b28f55da329",
-      "title": "Seahawks breeze past Cowboys in hunt for the playoffs",
-      "url": "https://www.bbc.co.uk/sport/american-football/videos/c615e238z83po?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "The Seattle Seahawks beat the Dallas Cowboys 36–10 at Lumen Field, scoring 36 unanswered points after falling behind early on.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T10:59:46+00:00",
-      "featured": false
-    },
-    {
-      "id": "78762b4e14ee",
-      "title": "Fury wary of flu but predicts 'early night' against Joshua",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cjn50pww5qvzo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Tyson Fury says he will need just one round to work out how to approach his fight with Anthony Joshua and is expecting an \"early night\" against his British heavyweight rival.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T10:52:05+00:00",
-      "featured": false
-    },
-    {
-      "id": "1da428bde855",
-      "title": "'I felt like a rotten potato' - Crowley on injury",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cq36grz0z189o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Ireland and Munster fly-half Jack Crowley says there is no concrete timeline for his return to action and admits to feeling like a \"rotten potato\" while recovering from an unusual injury over the summer.",
-      "source": "BBC Sport",
-      "date": "2026-12-08T10:37:54+00:00",
-      "featured": false
-    },
-    {
-      "id": "a221a149e05d",
-      "title": "Wettsüchtiger Ex-NBA-Profi sagt, er habe eine halbe Milliarde Dollar gewettet",
-      "url": "https://www.derstandard.at/story/3000000353097/wettsuechtiger-enba-profi-sagt-er-habe-eine-halbe-milliarde-dollar-gewettet?ref=rss",
-      "category": "Der Standard Sport",
-      "excerpt": "Jontay Porter flog auf und ist nun lebenslang gesperrt. In \"60 Minutes\" enthüllte er Details, die auch die NBA schlecht aussehen lassen",
-      "source": "Der Standard Sport",
-      "date": "2026-12-08T10:22:38+00:00",
-      "featured": false
-    },
-    {
-      "id": "c68f0464a123",
-      "title": "Österreicherinnen träumen vom Aufstieg",
-      "url": "https://sport.orf.at/stories/3165977/",
-      "category": "Sport",
-      "excerpt": "Die Österreicherinnen haben bei der Handball-EM nach der Sensation gegen die Niederlande Lust auf mehr. Letzter Gruppengegner im Kampf um den Einzug in die Hauptrunde ist am Dienstag (ab 17.50 Uhr, live in ORF1, Anpfiff: 18.00 Uhr) in Brünn Tschechien. Der Mitgastgeber ist nach zwei Spielen noch sieglos. Je nach Ausgang der Partie und des anschließenden Spiels der Niederländerinnen gegen Tabellenführer Kroatien ist für Österreich vom Gruppensieg bis zum Aus als Letzter noch alles möglich.",
-      "source": "ORF Sport",
-      "date": "2026-12-08T10:15:07+01:00",
-      "featured": false
-    },
-    {
-      "id": "24dd090b6446",
-      "title": "Messi spricht über Leidenszeit nach Tod seines Vaters",
-      "url": "https://sport.orf.at/stories/3166006/",
+      "id": "6c3ab8f54c24",
+      "title": "Vergewaltigungsvorwurf: Ex-Kicker Alves freigesprochen",
+      "url": "https://sport.orf.at/stories/3166063/",
       "category": "Chronik",
       "excerpt": "",
       "source": "ORF Sport",
-      "date": "2026-12-08T10:11:43+01:00",
+      "date": "2026-12-09T17:15:55+01:00",
       "featured": false
     },
     {
-      "id": "979d600ec055",
-      "title": "Mariah Carey singt Nationalhymne bei Super Bowl",
-      "url": "https://sport.orf.at/stories/3166003/",
-      "category": "US-Sport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-08T10:01:23+01:00",
+      "id": "f32f423ebf02",
+      "title": "Norwich boss Clement diagnosed with cancer",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and will take an extended period of leave from the Championship club.",
+      "source": "BBC Sport",
+      "date": "2026-12-09T17:14:35+00:00",
       "featured": false
     },
     {
-      "id": "ac5c6901a6f5",
-      "title": "Zwei Rossi-Assits reichen Vancouver erneut nicht",
-      "url": "https://sport.orf.at/stories/3166002/",
-      "category": "Eishockey",
+      "id": "bae0c94a568a",
+      "title": "Scheib und Shiffrin starten in Super-G von Beaver Creek",
+      "url": "https://sport.orf.at/stories/3166062/",
+      "category": "Ski Alpin",
       "excerpt": "",
       "source": "ORF Sport",
-      "date": "2026-12-08T09:57:02+01:00",
+      "date": "2026-12-09T17:13:18+01:00",
+      "featured": false
+    },
+    {
+      "id": "5dc769cca4e5",
+      "title": "'Built for her' - Brighton unveil updated women's stadium plans",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwz0k2442pdro?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Brighton women unveil updated plans for their bespoke stadium, which is proposed to open for the 2030-31 season.",
+      "source": "BBC Sport",
+      "date": "2026-12-09T17:10:14+00:00",
+      "featured": false
+    },
+    {
+      "id": "ffe3c88914de",
+      "title": "One in five women unpaid at recent international tournaments",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union.",
+      "source": "BBC Sport",
+      "date": "2026-12-09T17:01:50+00:00",
+      "featured": false
+    },
+    {
+      "id": "c287c7a56dce",
+      "title": "LASK und Salzburg schaffen Aufstieg",
+      "url": "https://sport.orf.at/stories/3166059/",
+      "category": "Fußball",
+      "excerpt": "Die U19-Teams des LASK und von Red Bull Salzburg haben den Aufstieg ins Sechzehntelfinale der UEFA Youth League geschafft. Die Linzer schlossen die Ligaphase am Mittwoch mit einem 5:2-Heimsieg gegen Fenerbahce Istanbul als Tabellenzwölfter ab und sicherten sich damit souverän einen der 22 Aufstiegsplätze. Die „Jungbullen“ gewannen im Meisterweg nach dem 5:0-Heimsieg gegen Roter Stern Belgrad auch im Drittrundenrückspiel auswärts mit 2:1.",
+      "source": "ORF Sport",
+      "date": "2026-12-09T16:46:31+01:00",
+      "featured": false
+    },
+    {
+      "id": "4f34563f05c1",
+      "title": "WSG-Toptorjäger fällt nach Operation monatelang aus",
+      "url": "https://sport.orf.at/stories/3166060/",
+      "category": "Fußball:BLG",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-09T16:41:22+01:00",
+      "featured": false
+    },
+    {
+      "id": "90b779e29a5d",
+      "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
+      "source": "BBC Sport",
+      "date": "2026-12-09T16:03:21+00:00",
+      "featured": false
+    },
+    {
+      "id": "1a5e451b5200",
+      "title": "Beweislage nicht ausreichend: Dani Alves von Vergewaltigungsvorwurf freigesprochen",
+      "url": "https://www.derstandard.at/story/3000000353382/beweislage-nicht-ausreichend-dani-alves-von-vergewaltigungsvorwurf-freigesprochen?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Der Oberste Gerichtshof Spaniens bestätigte ein Urteil des Obergerichts von Katalonien aus dem Jahr 2025, das eine Verurteilung des früheren Barcelona-Verteidigers aufgehoben hatte",
+      "source": "Der Standard Sport",
+      "date": "2026-12-09T16:01:05+00:00",
+      "featured": false
+    },
+    {
+      "id": "a0fb82ba8149",
+      "title": "Fans warten nach WM-Ticket-Weiterverkauf weiterhin auf Tausende Dollar",
+      "url": "https://www.derstandard.at/story/3000000353370/fans-warten-nach-wm-ticket-weiterverkauf-weiterhin-auf-tausende-dollar?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Laut einem Medienbericht haben sich Hunderte beschwert, dass die FIFA das Geld zurückhalte und wenig Informationen preisgebe",
+      "source": "Der Standard Sport",
+      "date": "2026-12-09T15:45:01+00:00",
+      "featured": false
+    },
+    {
+      "id": "f9aba27baa76",
+      "title": "Bowlers shine but familiar errors hurt England in warm-up",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
+      "source": "BBC Sport",
+      "date": "2026-12-09T15:43:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "4c023312c044",
+      "title": "Penalty threshold much lower this term - Rangers boss McInnes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckzd92m1944zo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Derek McInnes believes the bar for penalty awards has been set significantly lower this season as he questions the \"outrage\" around recent Rangers spot-kicks.",
+      "source": "BBC Sport",
+      "date": "2026-12-09T15:35:48+00:00",
+      "featured": false
+    },
+    {
+      "id": "94bd2c2ff5da",
+      "title": "Salzburg schafft in Belgrad Youth-League-Aufstieg",
+      "url": "https://sport.orf.at/stories/3166057/",
+      "category": "Fußball",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-09T15:04:02+01:00",
+      "featured": false
+    },
+    {
+      "id": "182f0f1ad01d",
+      "title": "Fans warten nach WM-Ticketverkauf auf ihr Geld",
+      "url": "https://sport.orf.at/stories/3166056/",
+      "category": "Fußball",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-09T14:58:33+01:00",
+      "featured": false
+    },
+    {
+      "id": "808efe784931",
+      "title": "ÖSV gibt Aufgebot für Damen-Speed-Auftakt bekannt",
+      "url": "https://sport.orf.at/stories/3166055/",
+      "category": "Ski Alpin",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-09T14:58:25+01:00",
+      "featured": false
+    },
+    {
+      "id": "e82bedd81b5e",
+      "title": "Ski-Ass Stary startet mit zwei Siegen in Saison",
+      "url": "https://sport.orf.at/stories/3166053/",
+      "category": "Sport",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-09T14:49:56+01:00",
+      "featured": false
+    },
+    {
+      "id": "fae2b91bacd7",
+      "title": "Gewerkschaft fordert höhere Vergütung für Fußballerinnen und nimmt die FIFA in die Pflicht",
+      "url": "https://www.derstandard.at/story/3000000353367/gewerkschaft-fordert-hoehere-verguetung-fuer-fussballerinnen-und-nimmt-die-fifa-in-die-pflicht?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Spielerinnen kritisierten unzureichende medizinische Unterstützung sowie Probleme bei Verpflegung, Unterkunft und Transport. Direktorin für Frauenfußball bei der FIFPRO fordert die FIFA auf, Mindeststandards einzuführen",
+      "source": "Der Standard Sport",
+      "date": "2026-12-09T14:49:34+00:00",
+      "featured": false
+    },
+    {
+      "id": "8e7ce4164916",
+      "title": "Why the Man City scandal has been met by wall of silence in Abu Dhabi",
+      "url": "https://www.bbc.co.uk/news/articles/c5rmgpnkwr4xo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "The scandal hasn't done Abu Dhabi's reputation in the UK any good, but whether that applies more broadly is up for debate.",
+      "source": "BBC Sport",
+      "date": "2026-12-09T14:44:10+00:00",
+      "featured": false
+    },
+    {
+      "id": "e826806fcba0",
+      "title": "Emotionaler Eriksen zieht Schlussstrich",
+      "url": "https://sport.orf.at/stories/3166050/",
+      "category": "Fußball",
+      "excerpt": "Der dänische Teamspieler Christian Eriksen hat im Alter von 34 Jahren seine Karriere beendet. Das gab der Mittelfeldspieler am Mittwoch in einem emotionalen Post in den sozialen Medien bekannt. Eriksen erlitt bei der EM 2021 einen Herzstillstand. Die Bilder, wie seine Mitspieler einen Sichtschutz bildeten, während Rettungskräfte ihn wiederbelebten, gingen um die Welt. Nach einem weiteren Zusammenbruch vor wenigen Monaten zieht der Däne nun einen Schlussstrich.",
+      "source": "ORF Sport",
+      "date": "2026-12-09T14:40:17+01:00",
+      "featured": false
+    },
+    {
+      "id": "579610051313",
+      "title": "Debakel zwingt Bayern zur Selbstkritik",
+      "url": "https://sport.orf.at/stories/3166039/",
+      "category": "Fußball:ECL",
+      "excerpt": "Nach dem Champions-League-Desaster in der sechsten Runde Ligaphase gegen Außenseiter Slavia Prag wird beim FC Bayern zumindest nicht nach Ausreden gesucht. Die Top Acht für eine direkte Achtelfinal-Qualifikation sind nach der 3:5-Niederlage am Dienstag außer Reichweite. „Wir wissen, dass wir uns in eine beschissene Situation gebracht haben“, sagte Bayern-Vorstand Max Eberl nach dem Prag-Schock.",
+      "source": "ORF Sport",
+      "date": "2026-12-09T14:40:16+01:00",
+      "featured": false
+    },
+    {
+      "id": "db367616f43d",
+      "title": "Olympiasiegerin Vadlau besteht ersten Härtetest",
+      "url": "https://sport.orf.at/stories/3166051/",
+      "category": "Sport",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-09T14:32:59+01:00",
+      "featured": false
+    },
+    {
+      "id": "0226fcb25722",
+      "title": "Spanish Supreme Court upholds Alves' rape acquittal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6ly5p0xy88po?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
+      "source": "BBC Sport",
+      "date": "2026-12-09T14:21:07+00:00",
+      "featured": false
+    },
+    {
+      "id": "a24eb4e073ff",
+      "title": "Dänischer Teamspieler Eriksen beendet Karriere",
+      "url": "https://sport.orf.at/stories/3166049/",
+      "category": "Fußball",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-09T13:59:46+01:00",
+      "featured": false
+    },
+    {
+      "id": "57ed1b204e7d",
+      "title": "Eriksen beendet nach Zusammenbrüchen seine Karriere",
+      "url": "https://www.derstandard.at/story/3000000353343/eriksen-beendet-nach-zusammenbruechen-seine-karriere?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Nach dem um die Welt gehenden Drama bei der EM 2021 fällte der 34-jährige Däne nach einem weiteren Kollaps im Juni die Entscheidung aufzuhören",
+      "source": "Der Standard Sport",
+      "date": "2026-12-09T13:51:37+00:00",
+      "featured": false
+    },
+    {
+      "id": "c97bcafd8e0e",
+      "title": "Liga gibt zu: City gegen Arsenal doppelt benachteiligt",
+      "url": "https://sport.orf.at/stories/3166048/",
+      "category": "Fußball",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-09T13:48:13+01:00",
+      "featured": false
+    },
+    {
+      "id": "818e1376b0d5",
+      "title": "Concern or defiance? Man City fans' verdict on the club they love",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
+      "source": "BBC Sport",
+      "date": "2026-12-09T13:36:11+00:00",
+      "featured": false
+    },
+    {
+      "id": "8a1aef6cf285",
+      "title": "Bobpilotin Beierl über fehlendes Preisgeld: \"Es hilft nix, ich kann es nicht ändern\"",
+      "url": "https://www.derstandard.at/story/3000000353312/bobpilotin-beierl-soll-ich-mich-nach-dem-schlaganfall-eingraben?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Katrin Beierl schrieb mit ihrem Sieg in Igls Sportgeschichte, kaufen kann sie sich davon nichts. Die Bobpilotin spricht über Rückschläge, Freudentränen und ihren Kampf zurück nach einem Schlaganfall",
+      "source": "Der Standard Sport",
+      "date": "2026-12-09T13:33:09+00:00",
+      "featured": false
+    },
+    {
+      "id": "00104c1cea00",
+      "title": "Aussie star Caslick '100% open' to Red Roses switch",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c60qj22k0980o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Charlotte Caslick, an Olympic gold medallist and two-time Sevens player of the year, says she would be interested in switching allegiance from Australia",
+      "source": "BBC Sport",
+      "date": "2026-12-09T13:18:52+00:00",
       "featured": false
     }
   ],
@@ -2240,6 +2240,6 @@
     "date": "2026-11-16T12:14:02.916117+00:00"
   },
   "_meta": {
-    "last_updated": "2026-12-08T15:00:32.202933+00:00"
+    "last_updated": "2026-12-09T17:29:38.264395+00:00"
   }
 }
