@@ -1,69 +1,69 @@
 {
   "weather": {
-    "temp_current": 11.1,
-    "humidity": 68,
-    "wind": 19.5,
-    "temp_max": 12.7,
-    "temp_min": 5.7,
-    "precip": 0.1,
+    "temp_current": 11.2,
+    "humidity": 74,
+    "wind": 18.3,
+    "temp_max": 14.2,
+    "temp_min": 4.8,
+    "precip": 0.2,
     "description": "Bewölkt",
     "emoji": "☁️",
     "code": 3,
     "hourly": [
       {
         "hour": "06:00",
-        "temp": 8.8,
-        "code": 2,
-        "emoji": "⛅",
-        "precip": 0
+        "temp": 5.5,
+        "code": 80,
+        "emoji": "🌦️",
+        "precip": 3
       },
       {
         "hour": "08:00",
-        "temp": 9.6,
-        "code": 2,
-        "emoji": "⛅",
-        "precip": 0
+        "temp": 10.7,
+        "code": 3,
+        "emoji": "☁️",
+        "precip": 85
       },
       {
         "hour": "10:00",
-        "temp": 10.5,
+        "temp": 11.0,
         "code": 3,
         "emoji": "☁️",
-        "precip": 0
-      },
-      {
-        "hour": "12:00",
-        "temp": 11.7,
-        "code": 3,
-        "emoji": "☁️",
-        "precip": 10
-      },
-      {
-        "hour": "14:00",
-        "temp": 12.6,
-        "code": 2,
-        "emoji": "⛅",
         "precip": 18
       },
       {
-        "hour": "16:00",
-        "temp": 12.0,
-        "code": 2,
-        "emoji": "⛅",
+        "hour": "12:00",
+        "temp": 11.6,
+        "code": 3,
+        "emoji": "☁️",
+        "precip": 3
+      },
+      {
+        "hour": "14:00",
+        "temp": 13.1,
+        "code": 3,
+        "emoji": "☁️",
         "precip": 0
+      },
+      {
+        "hour": "16:00",
+        "temp": 13.7,
+        "code": 3,
+        "emoji": "☁️",
+        "precip": 5
       },
       {
         "hour": "18:00",
-        "temp": 10.5,
-        "code": 1,
-        "emoji": "🌤️",
-        "precip": 0
+        "temp": 13.9,
+        "code": 3,
+        "emoji": "☁️",
+        "precip": 5
       },
       {
         "hour": "20:00",
-        "temp": 9.0,
-        "code": 1,
-        "emoji": "🌤️",
+        "temp": 13.1,
+        "code": 3,
+        "emoji": "☁️",
         "precip": 0
       }
     ]
@@ -824,6 +824,86 @@
   ],
   "recht_news": [
     {
+      "id": "65be1d0b0a50",
+      "title": "Bis zu 20 Prozent: Ryanair und Lufthansa kündigen höhere Flugpreise an",
+      "url": "https://www.derstandard.at/story/3000000355201/bis-zu-20-prozent-ryanair-und-lufthansa-kuendigen-hoehere-flugpreise-an?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Ryanair spricht sehr offensiv von Preissteigerungen bis 20 Prozent im kommenden Jahr. Auch die AUA-Mutter Lufthanse wiederholte mehrfach höhrere Ticketpreise",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-20T09:36:24+00:00",
+      "featured": false
+    },
+    {
+      "id": "e34218f7501a",
+      "title": "Ardo-Aus: Sozialplan soll am Montag präsentiert werden",
+      "url": "https://www.derstandard.at/story/3000000355170/ardo-aus-sozialplan-soll-am-montag-praesentiert-werden?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Für die Sicherung der heimischen Spinatproduktion stellen das Landwirtschaftsministerium und das Land Niederösterreich zwei Millionen Euro bereit",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-20T06:21:42+00:00",
+      "featured": false
+    },
+    {
+      "id": "d9bf71985eb3",
+      "title": "Langzeit-Wienerberger-Chef Heimo Scheuch 60-jährig gestorben",
+      "url": "https://www.derstandard.at/story/3000000355163/langzeit-wienerberger-chef-heimo-scheuch-60-j228hrig-gestorben?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Scheuch wurde sechzig Jahre alt. Erst kürzlich war er aus gesundheitlichen Gründen von seiner Position zurückgetreten",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-19T17:44:13+00:00",
+      "featured": false
+    },
+    {
+      "id": "8386d48d29c4",
+      "title": "Digitale Bescherung unterm Christbaum? Wo die Welt noch aus Bauklötzen besteht",
+      "url": "https://www.derstandard.at/story/3000000354494/digitale-bescherung-unterm-christbaum-wo-die-welt-noch-aus-baukloetzen-besteht?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Zu Weihnachten wächst die Sehnsucht nach einem Ausgleich zur Digitalisierung – mit Holz statt Hightech, Tinte statt Touchscreen und Brettspielen statt Zocken. Wie Matador, Miller und Piatnik gegen den Zeitgeist bestehen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-19T16:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "a9391d82fc96",
+      "title": "Disney World and the paradox at the heart of America’s economy",
+      "url": "https://www.derstandard.at/story/3000000354626/disney-world-and-the-paradox-at-the-heart-of-americas-economy?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "The park also offers a lesson in price discrimination (and a lot of fun)",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-19T16:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "fed0a4bdfb1e",
+      "title": "72 Prozent der Schweizer Großkonzerne haben lückenhafte Steuerdaten",
+      "url": "https://www.derstandard.at/story/3000000355146/72-prozent-der-schweizer-gro223konzerne-mit-l252ckenhaften-steuerdaten?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Die Steuerzahlungen nach Ländern werden laut einer Studie ofe nicht offengelegt. Für mehr Transparenz dürften neue EU-Vorschriften sorgen",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-19T12:35:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "1b393d41480f",
+      "title": "Wiener Wirtschaftsbund bestätigt Vertrag mit Ruck – dieser bestehe aber nicht mehr",
+      "url": "https://www.derstandard.at/story/3000000355145/neue-enth252llungen-um-ex-wiener-wirtschaftskammer-chef-ruck?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Scharfe Kritik der FPÖ an mittlerweile gekündigtem Beratervertrag für Ex-Spitzenkämmerer",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-19T12:32:44+00:00",
+      "featured": false
+    },
+    {
+      "id": "f74b51f608c2",
+      "title": "Wie klingt die Justiz, Herr Gerichtspräsident?",
+      "url": "https://www.derstandard.at/story/3000000354673/wie-klingt-die-justiz-herr-gerichtspraesident?ref=rss",
+      "category": "Der Standard Wirtschaft",
+      "excerpt": "Michael Kunz spielt Nasenflöte und Gitarre und singt (mitunter gemeine) Wienerlieder. Den Zustand der Justiz assoziiert der Präsident des Handelsgerichts Wien mit der Tonart Moll, Schostakowitsch, eruptivem Jazz und Mahler",
+      "source": "Der Standard Wirtschaft",
+      "date": "2026-12-19T11:36:32+00:00",
+      "featured": false
+    },
+    {
       "id": "a2eca8d8d09e",
       "title": "US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors",
       "url": "https://www.derstandard.at/story/3000000355125/us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors?ref=rss",
@@ -992,86 +1072,6 @@
       "source": "Der Standard Wirtschaft",
       "date": "2026-12-18T10:00:40+00:00",
       "featured": false
-    },
-    {
-      "id": "41a0e94706c4",
-      "title": "Deutsche Bahn kann 100 Milliarden Euro in Schienen-Sanierung investieren",
-      "url": "https://www.derstandard.at/story/3000000354975/deutsche-bahn-kann-100-milliarden-euro-in-schienen-sanierung-investieren?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "\"Die Sanierung wird sich lohnen\", verspricht Bahn-Chefin Evelyn Palla",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-18T09:17:44+00:00",
-      "featured": false
-    },
-    {
-      "id": "70d8b113645b",
-      "title": "FDA lässt neue Abnehmspritze von Novo Nordisk in USA zu",
-      "url": "https://www.derstandard.at/story/3000000354917/fda-l228sst-neue-abnehmspritze-von-novo-nordisk-zu?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Mit Glemway will der dänische Pharmakonzern Marktanteile zurückgewinnen, die er an Mounjaro-Hersteller Eli Lilly verloren hat",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-18T06:04:33+00:00",
-      "featured": false
-    },
-    {
-      "id": "e5262fd34d87",
-      "title": "Österreichs Wasserleitungen und Kanäle altern: Bis 2033 stehen Investitionen von elf Milliarden Euro an",
-      "url": "https://www.derstandard.at/story/3000000354914/elf-mrd-euro-bis-2033-f252r-214sterreichs-wasserinfrastruktur-n246tig?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Dazu rechnet die neue Investitionskostenerhebung mit einem jährlichen Förderungsbedarf von 180 Millionen. Ab 2029 werde es zusätzliche Mittel brauchen, unterstreicht das Umweltministerium",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-18T05:43:39+00:00",
-      "featured": false
-    },
-    {
-      "id": "f5f56f562bd9",
-      "title": "Die Mär vom großen Wurf: Warum Reformen Regierungen mehr schaden als nützen",
-      "url": "https://www.derstandard.at/story/3000000354395/die-maer-vom-grossen-wurf-warum-reformen-regierungen-mehr-schaden-als-nuetzen?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Das Pensionsalter anheben, kleine Spitäler zusperren, die Länder abschaffen: Wenn die Regierung endlich durchgreift, wird sie auch mehr Zustimmung finden, glauben viele Kommentatoren. Ein Irrtum",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-18T05:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "31ba515f427e",
-      "title": "CATL verklagt Pentagon wegen Einstufung als chinesische Militärfirma",
-      "url": "https://www.derstandard.at/story/3000000354912/catl-verklagt-pentagon-wegen-einstufung-als-chinesische-milit228rfirma?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Der weltgrößte Batteriehersteller entwickle Batterien für die zivile Nutzung und sei nicht unter der Kontrolle der chinesischen Regierung",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-18T04:50:50+00:00",
-      "featured": false
-    },
-    {
-      "id": "ba4beec2d916",
-      "title": "Windkraftbetrüger Hendrik Holt kassierte auch von österreichischer Firma",
-      "url": "https://www.derstandard.at/story/3000000354527/windkraftschwindler-hendrik-holt-kassierte-auch-von-oesterreichischer-firma?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "STANDARD-Recherchen zeigen, dass Hendrik Holt Geld von der WEB im Waldviertel bekam. Für die Niederösterreicher war es eine bittere Erfahrung",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-18T04:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "c4379928af5b",
-      "title": "Wirtschaftsforscher Bonin: \"Der KI-Boom rettet uns – wenn er keine Blase ist\"",
-      "url": "https://www.derstandard.at/story/3000000354910/wirtschaftsforscher-bonin-der-ki-boom-rettet-uns-wenn-er-keine-blase-ist?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Holger Bonin vom IHS war am Donnerstagabend in der ZIB-2 zu Gast, um über die Konjunkturprognose für das kommende Jahr zu sprechen",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-17T21:56:57+00:00",
-      "featured": false
-    },
-    {
-      "id": "646657a50dcd",
-      "title": "Signa Holding war laut Gutachten schon im August 2022 pleite",
-      "url": "https://www.derstandard.at/story/3000000354907/signa-holding-war-laut-gutachten-schon-im-august-2022-pleite?ref=rss",
-      "category": "Der Standard Wirtschaft",
-      "excerpt": "Bisher war man von November 2022 als Zeitpunkt der Zahlungsunfähigkeit ausgegangen. Der Zeitraum für Haftungsverfahren verlängert sich damit",
-      "source": "Der Standard Wirtschaft",
-      "date": "2026-12-17T18:34:05+00:00",
-      "featured": false
     }
   ],
   "recht_intl": [
@@ -1083,6 +1083,16 @@
       "excerpt": "Communities and civil society groups across the world are challenging data centre developments, sometimes with reference to their impacts on climate change. However, legal efforts to align AI growth with climate goals must grapple with complexities and tensions driven by mismatched governance frameworks, and current data centre claims indicate limitations to this new type of claim’s ability to manage AI’s impact on climate change. The post Climate Change and Computing in Courts appeared first on Verfassungsblog.",
       "source": "Verfassungsblog",
       "date": "2026-12-19T09:31:54+00:00",
+      "featured": false
+    },
+    {
+      "id": "6f308b4560df",
+      "title": "In Response to Russian Cyber Attacks, the UK Needs to Revisit its Position on Sovereignty in Cyberspace",
+      "url": "https://www.ejiltalk.org/in-response-to-russian-cyber-attacks-the-uk-needs-to-revisit-its-position-on-sovereignty-in-cyberspace/",
+      "category": "Cyber",
+      "excerpt": "On 14 December, the UK government announced that Russia’s Federal Security Service (FSB) had “almost certainly carried out an offensive cyber-attack against a target in Britain’s energy sector” in June. The operation, mounted by the FSB’s Centre 16, was the first known attack of its kind by the Russian state against the United Kingdom. According […]",
+      "source": "EJIL:Talk!",
+      "date": "2026-12-19T07:27:38+00:00",
       "featured": false
     },
     {
@@ -1103,6 +1113,16 @@
       "excerpt": "Kann es sein, dass wir den Peak der globalen faschistischen Machtergreifung bereits gesehen haben? Die Frage ist nicht nur rhetorisch gemeint. Ich weiß es nicht und würde mir keinesfalls eine solche Prognose zutrauen. Aber wenn es so wäre? Und wovon hängt es eigentlich ab, ob es so ist? Wir beim Verfassungsblog verspüren jedenfalls keinerlei Lust, uns zu verkriechen und in Depression zu versinken. Wir werden weiter tun, was wir immer tun, und wenn Sie dabei sein wollen, sind Sie herzlich willkommen. The post Hier brennt noch Licht appeared first on Verfassungsblog.",
       "source": "Verfassungsblog",
       "date": "2026-12-18T19:56:17+00:00",
+      "featured": false
+    },
+    {
+      "id": "a210ce153037",
+      "title": "The Gambia v. Myanmar: the ICJ’s Finding on Discriminatory Nationality Law",
+      "url": "https://www.ejiltalk.org/the-gambia-v-myanmar-the-icjs-finding-on-discriminatory-nationality-law/",
+      "category": "Genocide",
+      "excerpt": "The Remaking of the I.C.J Contentious Proceedings The Gambia v. Myanmar has prompted numerous debates, particularly about the definition of genocide. What has gone largely unnoticed, however, is the impact of the judgment to citizenship studies. “Nationality” has been a central discussion since the institution of the proceedings. Myanmar, alongside other points, argued that the […]",
+      "source": "EJIL:Talk!",
+      "date": "2026-12-18T15:30:44+00:00",
       "featured": false
     },
     {
@@ -1304,277 +1324,257 @@
       "source": "Verfassungsblog",
       "date": "2026-12-15T11:24:18+00:00",
       "featured": false
-    },
-    {
-      "id": "393188deabbb",
-      "title": "No Citizenship Order, but No NVC Either: Reading the Restitution Measures in Gambia v. Myanmar",
-      "url": "https://www.ejiltalk.org/no-citizenship-order-but-no-nvc-either-reading-the-restitution-measures-in-gambia-v-myanmar/",
-      "category": "Genocide",
-      "excerpt": "On 20 November, the day after the International Court of Justice found that Myanmar committed genocide against the Rohingya, Bangladesh’s State Minister for Foreign Affairs said Dhaka would press the UN and its partners “so that we can provide safe passage within a year to a year and a half” (BSS). That timetable runs ahead […]",
-      "source": "EJIL:Talk!",
-      "date": "2026-12-15T08:00:18+00:00",
-      "featured": false
-    },
-    {
-      "id": "66b466a29f8f",
-      "title": "Value Equality as the Limit to Differentiated Membership of the Union",
-      "url": "https://verfassungsblog.de/value-equality-as-the-limit-to-differentiated-membership-of-the-union/",
-      "category": "English Articles",
-      "excerpt": "The next enlargement of the European Union will be the first since the rule of law crisis in Poland and Hungary demonstrated that a State’s commitment to the values in Article 2 TEU is not guaranteed after it becomes a Member State. The Commission’s Communication “Preparing for a wider Union” of 6 October 2026 has responded to the problem by proposing a temporary institutional safeguard clause that would apply to future accession treaties. This proposal would institutionalise suspicion of new Member States for up to ten years while requiring their courts to be trusted, and so differentiate the one element of membership that must be equal from accession. The post Value Equality as the Limit to Differentiated Membership of the Union appeared first on Verfassungsblog.",
-      "source": "Verfassungsblog",
-      "date": "2026-12-14T16:19:06+00:00",
-      "featured": false
     }
   ],
   "national": [
     {
-      "id": "1672fc4fa619",
-      "title": "Insiderwette auf Maduro-Sturz: US-Elitesoldat verurteilt",
-      "url": "https://orf.at/stories/3451490/",
-      "category": "Ausland",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-19T10:26:08+01:00",
-      "featured": false
-    },
-    {
-      "id": "4e520392fb73",
-      "title": "Debatte über Kostüm: China-Premiere von „Dune“ abgesagt",
-      "url": "https://orf.at/stories/3451489/",
-      "category": "Kultur",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-19T10:17:36+01:00",
-      "featured": false
-    },
-    {
-      "id": "4bd128de08cd",
-      "title": "Messengerüberwachung für DSN ohne Alternative",
-      "url": "https://orf.at/stories/3451484/",
-      "category": "Inland",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-19T09:59:43+01:00",
-      "featured": false
-    },
-    {
-      "id": "f2b30591f174",
-      "title": "Staatsschutz hält Messenger-Überwachung weiterhin für alternativlos",
-      "url": "https://www.derstandard.at/story/3000000355126/messenger-220berwachung-dsn-sieht-keine-alternative?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Nach dem Richterspruch des VfGH arbeitet die DSN bereits an einer Nachfolgeregelung",
-      "source": "Der Standard",
-      "date": "2026-12-19T09:08:29+00:00",
-      "featured": false
-    },
-    {
-      "id": "18aa1bbeb0a8",
-      "title": "Verfassungsschutz sieht keine Alternative zu Messenger-Überwachung",
-      "url": "https://www.diepresse.com/41564946/verfassungsschutz-sieht-keine-alternative-zu-messenger-ueberwachung",
-      "category": "Die Presse",
-      "excerpt": "Für die Direktion Staatsschutz und Nachrichtendienst (DSN) ist das Kippen der Messenger-Überwachung durch das Höchstgericht keine Überraschung. Man arbeite bereits an neuen Entwürfen für eine mögliche Nachfolgeregelung.",
-      "source": "Die Presse",
-      "date": "2026-12-19T09:03:13+00:00",
-      "featured": false
-    },
-    {
-      "id": "4cf772b4a60c",
-      "title": "24-Jähriger verletzte Vater mit Drehstuhlrad und attackierte Polizistin",
-      "url": "https://kurier.at/chronik/wien/wien-meidling-vater-verletzt-polizistin-attackiert/403214235",
-      "category": "Chronik/Wien",
-      "excerpt": "Ein alkoholisierter 24-Jähriger hat am Freitagvormittag in der elterlichen Wohnung in Wien-Meidling für mehrere Polizeieinsätze gesorgt. Binnen zwei Stunden wurden Beamte des Stadtpolizeikommandos Meidling insgesamt dreimal wegen des randalierenden Mannes alarmiert.Bei den ersten beiden Einsätzen gelang es den Polizisten, den türkischen Staatsangehörigen zu beruhigen. Er verließ die Wohnung jeweils freiwillig. Beim dritten Vorfall soll die Situation jedoch eskaliert sein: Der 24-Jährige verletzte seinen 73-jährigen Vater laut Polizei mit einem Rad eines Drehstuhls.Polizistin mit Kniestoß attackiertAuch gegenüber den einschreitenden Beamten wurde der Mann zunehmend aggressiv. Er schrie und beschimpfte die Polizisten. Als er trotz mehrfacher Aufforderung sein Verhalten nicht einstellte und e",
-      "source": "Kurier",
-      "date": "2026-12-19T09:02:53+00:00",
-      "featured": false
-    },
-    {
-      "id": "3e2d8edee877",
-      "title": "Böhmermanns letztes „ZDF Magazin Royale“ als Endabrechnung",
-      "url": "https://orf.at/stories/3451480/",
-      "category": "Kultur",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-19T08:48:16+01:00",
-      "featured": false
-    },
-    {
-      "id": "8a61a5d5ab52",
-      "title": "Caritas: Lage in Ukraine spitzt sich dramatisch zu",
-      "url": "https://orf.at/stories/3451479/",
-      "category": "Ausland",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-19T08:42:14+01:00",
-      "featured": false
-    },
-    {
-      "id": "aaeded238178",
-      "title": "USA: KI-Software soll Aufgaben von Fluglotsen übernehmen",
-      "url": "https://orf.at/stories/3451477/",
-      "category": "IT",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-19T08:23:55+01:00",
-      "featured": false
-    },
-    {
-      "id": "c44b2cc55a50",
-      "title": "Angezählt? Korinna Schumann, die Ministerin zwischen den Stühlen [premium]",
-      "url": "https://www.diepresse.com/41555811/angezaehlt-korinna-schumann-die-ministerin-zwischen-den-stuehlen",
-      "category": "Die Presse",
-      "excerpt": "Im bevorstehenden SPÖ-Umbau wird Korinna Schumann immer wieder als Ablösekandidatin genannt. Warum eigentlich? Und was will die Sozialministerin überhaupt?",
-      "source": "Die Presse",
-      "date": "2026-12-19T08:21:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "53709cc86108",
-      "title": "Elf Tote in Ecuador nach heftigen Überschwemmungen",
-      "url": "https://orf.at/stories/3451476/",
-      "category": "Chronik",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-19T08:11:32+01:00",
-      "featured": false
-    },
-    {
-      "id": "c28cc8eac509",
-      "title": "Anthropic schränkt KI-Forschung mit Claude ein",
-      "url": "https://orf.at/stories/3451475/",
-      "category": "IT",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-19T08:03:15+01:00",
-      "featured": false
-    },
-    {
-      "id": "9a5b0406e7f3",
-      "title": "Burg-Star Roland Koch: „Ich suche nach milderndenUmständen“",
-      "url": "https://kurier.at/freizeit/zeitgeist/roland-koch-burgtheater-tatort-tv-schauspieler/403213925",
-      "category": "PLUS - Freizeit/Zeitgeist",
-      "excerpt": "Er gehört zu den faszinierendsten Schauspielern des Landes – vielleicht gerade, weil Roland Koch keine Angst vor menschlichen Abgründen hat. Egal, ob auf der Bühne oder in seinen vielen Filmrollen. Egal ob Tatort-Ermittler, Leibarzt eines Fürsten (Der Fürst und das Mädchen) oder fieser Banker (Geld.Macht.Liebe). Mit der freizeit sprach der überaus analytischen Geist, der erfreulich wenig Ehrfurcht vor der eigenen Person zeigt, auch über seine Anfänge, sein Scheitern - und seine eher einseitige Liebe zum Schwimmen.Roland Koch wurde am 29.5. 1959 in Uezwil in der Schweiz geboren. Nach dem Lehramt studierte er Ethnopsychoanalyse, danach besuchte er die Schauspielschule in Zürich. Er ist seit 1999 Ensemble-Mitglied am Burgtheater. Neben großen dramatischen Rollen auf der Bühne ist er auch für ",
-      "source": "Kurier",
-      "date": "2026-12-19T08:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "d361ecd86e6c",
-      "title": "Vea Kaisers „Fabelhafte Welt“: Wie schläft ein Christkind",
-      "url": "https://kurier.at/kolumnen/vea-kaisers-kolumne-fabelhafte-welt/403212520",
-      "category": "Kolumnen",
-      "excerpt": "In den letzten Jahren habe ich Kekse gebacken, Adventkalender befüllt und Kränze geflochten. Geschenke verpackt und Feiern ausgerichtet. Nur gegen den Einzug eines Weihnachtswichtels habe ich mich gewehrt. Falls Sie diese bei meiner Elterngeneration beliebte Spielerei nicht kennen: Ein Wichtel zieht im November ein und treibt nächtens Schabernack. Morgens bestaunen die Kinder seine Streiche. Bisher verweigerte ich, mir nach einem Tag, an dem ich mit meinen Sätzen gerungen habe, noch Wichtelstreiche abzuringen. Doch heuer sehnten sich unsere Söhne derart nach einem Wichtel, wie sie ihn aus dem Kindergarten kannten, dass sie die Esszimmerwand mit Buntstiften bemalten: „Mama, schau, wir haben endlich einen Wichtel!“ Also zog offiziell einer ein. Da mein Mann und ich ständig auf ihn vergaßen, ",
-      "source": "Kurier",
-      "date": "2026-12-19T08:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "07a9d5495d64",
-      "title": "Trinkgeldvorschläge bei Kartenzahlung unbeliebt",
-      "url": "https://orf.at/stories/3451474/",
+      "id": "6ac325c3e48f",
+      "title": "Venedig kann Eintrittsgebühr für Tagestouristen erhöhen",
+      "url": "https://orf.at/stories/3451561/",
       "category": "Wirtschaft",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-19T07:58:39+01:00",
+      "date": "2026-12-20T09:53:22+01:00",
       "featured": false
     },
     {
-      "id": "c015a04f74fa",
-      "title": "Handelsstreit: Trump droht Südkorea mit Truppenabzug",
-      "url": "https://orf.at/stories/3451473/",
+      "id": "b330b7b07dac",
+      "title": "Tote vor Lampedusa: Rom verteidigt Migrationspolitik",
+      "url": "https://orf.at/stories/3451559/",
       "category": "Ausland",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-19T07:48:19+01:00",
+      "date": "2026-12-20T09:49:31+01:00",
       "featured": false
     },
     {
-      "id": "6a05cc5c593d",
-      "title": "Zwei Tote bei ICE-Unfall in Deutschland",
-      "url": "https://orf.at/stories/3451471/",
-      "category": "Chronik",
+      "id": "3687640feb17",
+      "title": "Bis zu EU-weiter Lösung: Österreich will nationale Altersgrenze für Soziale Netzwerke",
+      "url": "https://www.derstandard.at/story/3000000355196/aufhebung-der-eu-stillhaltefrist-f252r-social-media-verbot-gefordert?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Österreich fordert mit zwölf EU-Ländern, solange der EU Kids Act noch verhandelt wird, nationale Lösungen für die Social-Media-Nutzung beschließen zu dürfen",
+      "source": "Der Standard",
+      "date": "2026-12-20T09:28:51+00:00",
+      "featured": false
+    },
+    {
+      "id": "04ddd87d5488",
+      "title": "Rosenkranz geht von längerem Corona-U-Ausschuss aus",
+      "url": "https://www.derstandard.at/story/3000000355192/rosenkranz-geht-von-laengerem-corona-u-ausschuss-aus?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Der Nationalratspräsident lässt Kritik an der Vorsitzführung abprallen. Den AfD-Politiker Ulrich Siegmund bezeichnet er als \"sympathischen, charismatischen Mensch\"",
+      "source": "Der Standard",
+      "date": "2026-12-20T09:07:36+00:00",
+      "featured": false
+    },
+    {
+      "id": "29297bb91c20",
+      "title": "Fliegen wird teurer: Airlines planen Preiserhöhungen",
+      "url": "https://kurier.at/wirtschaft/teure-tickets-weniger-ziele-fliegen-2027-schwieriger/403214490",
+      "category": "Wirtschaft",
+      "excerpt": "Selten sind sich die Airline-Chefs so einig wie vor diesem Winter: „Fliegen wird teurer“ lautet die Botschaft an die Kunden für das Jahr 2027. Bis zu 20 Prozent will beispielsweise Ryanair-Boss Michael O'Leary im kommenden Jahr aufschlagen, sollten die Kerosinpreise nicht deutlich sinken. Auch der Chef der AUA-Mutter Lufthansa, Carsten Spohr, und Condor-Pendant Peter Gerber haben wiederholt höhere Ticketpreise angekündigt.Laut dem internationalen Airline-Verband IATA ist der Kerosinpreis zuletzt zwar wieder etwas gefallen, lag Mitte Dezember mit rund 131 Dollar pro Barrel aber immer noch rund 45 Prozent über dem Vorjahreswert. Wegen des Iran-Kriegs ist das Angebot knapper, gleichzeitig stiegen die Kosten für Transport und Weiterverarbeitung des Rohöls in Raffinerien.Kleine Airlines in Turb",
+      "source": "Kurier",
+      "date": "2026-12-20T09:05:56+00:00",
+      "featured": false
+    },
+    {
+      "id": "36dc8994f366",
+      "title": "Jahreshoroskop 2027: Steinbock",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-steinbock/403205027",
+      "category": "Horoskop",
+      "excerpt": "Stabile Grundlagen schaffen und neue Perspektiven entwickeln.Beruf und Erfolg2027 gewinnen die Bereiche Familie, Wohnen, Karriere und Sicherheit an Bedeutung. Damit könnte sich Ihr Augenmerk stärker auf die Frage richten, wie sich berufliche Verpflichtungen und private Bedürfnisse miteinander vereinbaren lassen. Vielleicht möchten Sie Ihre Wohnsituation verändern, sich ein Arbeitszimmer einrichten oder berufliche Aufgaben künftig anders organisieren. Auch familiäre Verpflichtungen können Entscheidungen beeinflussen. Entscheidend ist der Umgang mit Ihren persönlichen Ressourcen. Wie viel Zeit und wie viel Kraft können Sie in ein Projekt oder in Ihre Karriere investieren, ohne dabei unter Druck zu geraten? Es gilt auch, Ihre Einnahmequellen zu überdenken oder neue Wege zu suchen, um Ihre wir",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "99e0728e1317",
+      "title": "Jahreshoroskop 2027: Wassermann",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-wassermann/403205029",
+      "category": "Horoskop",
+      "excerpt": "Persönliche Veränderungen und neue Möglichkeiten der Zusammenarbeit.Beruf und ErfolgDer Kosmos unterstützt Sie dabei, Ihre Kenntnisse zu vertiefen, Kommunikationsfähigkeiten auszubauen und neue berufliche Kontakte zu knüpfen. Besonders Tätigkeiten in Technologie, Wissenschaft, Beratung, Bildung und Medien können interessante Entwicklungsmöglichkeiten bieten. Ihre Intuition ist nun sehr ausgeprägt, sodass Sie zur rechten Zeit am rechten Ort sind, ohne dabei einem konkreten Plan zu folgen.Auch Ihre Kreativität und Ihre Bereitschaft, ungewöhnliche Ideen auszuprobieren, nehmen zu. Vielleicht entdecken Sie ein bisher ungenutztes Talent oder entwickeln ein Projekt, das sich deutlich von herkömmlichen Angeboten unterscheidet. Wichtig ist nur, vorher einen Ressourcencheck vorzunehmen, denn manche ",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "47db4a0ac3b5",
+      "title": "TV-Klassiker: Diese Filme dürfen zu Weihnachten nicht fehlen",
+      "url": "https://kurier.at/kultur/tv-klassiker-weihnachtsfilme/403214455",
+      "category": "PLUS - Kultur",
+      "excerpt": "Wann stellen sich weihnachtliche Gefühle ein? Wenn ein Achtjähriger mit Bügeleisen und Bettfedern sein leeres Familienhaus verteidigt, weil ihn seine Eltern zu Hause vergessen haben? Wenn die ersten Takte von „Drei Haselnüsse für Aschenbrödel“ erklingen und der tschechische Prinz in weißen Strümpfen „Ich werde sie am Tanzschuh erkennen!“ ruft? Oder gar, wenn Bruce Willis mit einem großen Teddybären im Arm nach Los Angeles fliegt, um seine Frau auf der Weihnachtsparty im Nakatomi-Hochhaus zu besuchen?Manche Filme schaut man nur einmal, manche immer, wenn es Weihnachten wird. Denn Weihnachten ist ein Fest der Rituale – nicht nur was Christbaum und Krippenspiel betrifft. Die Filmgeschichte bietet einen reichhaltigen Schatz: Auf den wird in der besinnlichen Zeit aufgrund eines Zusammenspiels v",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "1a5c73a19602",
+      "title": "Jahreshoroskop 2027: Widder",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-widder/403205003",
+      "category": "Horoskop",
+      "excerpt": "Ein Jahr, in dem aus Entschlossenheit echte Stärke werden kann.Beruf und Erfolg2027 gehört für Sie zu den Jahren, in denen wichtige Weichen für die Zukunft gestellt werden können. Saturn bewegt sich durch Ihr Zeichen und fordert Sie auf, Ihre Fähigkeiten, Ziele und bisherigen Entscheidungen kritisch zu betrachten. Vielleicht stellen Sie fest, dass manche Aufgaben nicht mehr zu Ihnen passen oder dass Sie sich beruflich weiterentwickeln möchten. Dabei geht es weniger um rasche Erfolge als um den Aufbau einer soliden Grundlage.Möglicherweise werden Ihnen zusätzliche Verantwortlichkeiten übertragen, oder Sie müssen beweisen, dass Sie auch unter schwierigen Bedingungen zuverlässig und belastbar sind. Gerade wenn Sie eine Führungsposition anstreben, sich selbstständig machen oder ein größeres Pr",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "d4bae63e2635",
+      "title": "Jahreshoroskop 2027: Fische",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-fische/403205033",
+      "category": "Horoskop",
+      "excerpt": "Eigene Werte erkennen und neue Sicherheit gewinnen.Beruf und ErfolgDurch den freundlichen kosmischen Rückenwind, beginnt für Sie eine Phase, in der persönliche Erkenntnisse und bisherige Erfahrungen zunehmend praktische Bedeutung gewinnen. Vielleicht haben Sie in den vergangenen Jahren Ihre Ziele, Wünsche oder beruflichen Vorstellungen grundlegend überdacht. Nun stellt sich die Frage, wie sich diese Erkenntnisse im Alltag zu Ihrem Besten umsetzen lassen. Nehmen Sie sich aber Zeit bis März, ehe Sie verbindliche Beschlüsse fassen! Auch Einkommen, materielle Sicherheit und der Wert Ihrer eigenen Leistungen rücken nun zunehmend ins Blickfeld. Sie könnten sich intensiver mit finanziellen Fragen beschäftigen oder erkennen, dass Ihre Fähigkeiten bisher nicht ausreichend honoriert wurden. Der idea",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "868a2c7ee3a0",
+      "title": "Jahreshoroskop 2027: Skorpion",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-skorpion/403205023",
+      "category": "Horoskop",
+      "excerpt": "Berufliche Chancen nutzen und den Alltag neugestalten.Beruf und ErfolgJupiter könnte bis Ende Juli zu überambitioniertem Handeln verleiten. Lassen Sie sich nicht zu Dingen verführen, die eine Nummer zu groß für Sie sind! Etwa eine teure Anschaffung, die sich langfristig nicht rentiert oder ein Projekt, das mehr Kraft und Zeit erfordert, als Sie aufbringen können. Dennoch bietet die erste Jahreshälfte interessante Möglichkeiten, beruflich voranzukommen und Ihre Leistungen sichtbar zu machen, solange Sie das realistisch Machbare im Auge behalten. Die Oktober-Skorpione sollten sich aus Machtkämpfen heraushalten.Ab August wandert Jupiter in einen freundlichen Winkel zu Ihrer Sonne und unterstützt berufliche Netzwerke und Teamprojekte. Neue Interessen können zusätzliche Möglichkeiten eröffnen. ",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "ce6d7e1e6f20",
+      "title": "Jahreshoroskop 2027: Schütze",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-schuetze/403205024",
+      "category": "Horoskop",
+      "excerpt": "Berufliche Chancen nutzen und den Alltag neugestalten.Beruf und ErfolgJupiter könnte bis Ende Juli zu überambitioniertem Handeln verleiten. Lassen Sie sich nicht zu Dingen verführen, die eine Nummer zu groß für Sie sind! Etwa eine teure Anschaffung, die sich langfristig nicht rentiert oder ein Projekt, das mehr Kraft und Zeit erfordert, als Sie aufbringen können. Dennoch bietet die erste Jahreshälfte interessante Möglichkeiten, beruflich voranzukommen und Ihre Leistungen sichtbar zu machen, solange Sie das realistisch Machbare im Auge behalten. Die Oktober-Skorpione sollten sich aus Machtkämpfen heraushalten.Ab August wandert Jupiter in einen freundlichen Winkel zu Ihrer Sonne und unterstützt berufliche Netzwerke und Teamprojekte. Neue Interessen können zusätzliche Möglichkeiten eröffnen. ",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "6400fcc7d901",
+      "title": "Jahreshoroskop 2027: Krebs",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-krebs/403205016",
+      "category": "Horoskop",
+      "excerpt": "Berufliche Verantwortung und persönliche Sicherheit in Einklang bringen.Beruf und ErfolgSaturn bewegt sich 2027 im Spannungswinkel zu Ihrer Sonne. Damit rücken Karriere, gesellschaftliche Stellung und langfristige Ziele verstärkt in den Mittelpunkt. Möglicherweise werden höhere Anforderungen an Sie gestellt, oder Sie übernehmen Aufgaben, die ein besonderes Maß an Verantwortung verlangen. Diese Entwicklung kann zunächst anstrengend erscheinen, bietet jedoch die Chance, sich beruflich zu etablieren. Wer bereit ist, konsequent an seinen Zielen zu arbeiten, kann seine Kompetenz unter Beweis stellen und sich langfristig eine bessere Position schaffen. Die zu Beginn des Zeichens Geborenen brauchen noch ein wenig Zeit, bis sich ein konkretes Ziel vor ihren Augen abzeichnet.Allerdings sollten Sie ",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "bf365ee72423",
+      "title": "Jahreshoroskop 2027: Löwe",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-loewe/403205018",
+      "category": "Horoskop",
+      "excerpt": "Selbstvertrauen, Wachstum und neue Lebensperspektiven.Beruf und ErfolgDie erste Jahreshälfte könnte für Sie zu den erfreulichsten Abschnitten des Jahres gehören. Jupiter bewegt sich bis zum 26. Juli durch Ihr Zeichen und stärkt Selbstvertrauen, Optimismus und die Bereitschaft, neue Möglichkeiten zu nutzen. Sie können Ihre Fähigkeiten überzeugend präsentieren, andere für Ihre Ideen begeistern und beruflich stärker in Erscheinung treten. Besonders günstig erscheint diese Zeit für Bewerbungen, die Übernahme neuer Aufgaben, die Gründung eines Unternehmens oder die Vorstellung kreativer Projekte.Saturn im Widder ist Ihnen wohlgesonnen und unterstützt langfristige Pläne, Weiterbildungen und die Erweiterung Ihres beruflichen Horizonts. Vielleicht möchten Sie eine zusätzliche Qualifikation erwerbe",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "045ee687ef92",
+      "title": "Jahreshoroskop 2027: Stier",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-stier/403205005",
+      "category": "Horoskop",
+      "excerpt": "Innere Klarheit schafft die Grundlage für neue Möglichkeiten.Erfolg und Beruf2027 lädt Sie dazu ein, Ihre berufliche Situation mit etwas Abstand zu betrachten. Reflektieren Sie die Erfahrungen der letzten Jahre. Vielleicht erkennen Sie, was Sie daraus gewonnen haben. Zugegeben, es war mitunter harter Tobak, und Stress war sicherlich kein Fremdwort. Doch nun dürfen Sie sich auf ein angenehmes Fahrwasser freuen, denn der Unruhestifter Uranus hat Ihr Zeichen inzwischen längst verlassen. Sie können Ihren Blick nun verstärkt auf zusätzliche Einnahmequellen richten. Neue Verdienstmöglichkeiten, digitale Geschäftsmodelle oder ungewöhnliche Formen der Zusammenarbeit könnten diesbezüglich interessant werden. Gleichzeitig empfiehlt es sich, finanzielle Risiken sorgfältig abzuwägen.Jupiter unterstütz",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "0f08385c0a6d",
+      "title": "Jahreshoroskop 2027: Zwillinge",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-zwillinge/403205007",
+      "category": "Horoskop",
+      "excerpt": "Neue Ideen eröffnen ungeahnte Perspektiven.Beruf und ErfolgMit Uranus in Ihrem Zeichen beginnt eine längere Phase persönlicher Veränderungen. Sie möchten unabhängiger handeln, neue Möglichkeiten ausprobieren und sich weniger von bisherigen Vorstellungen einschränken lassen. Besonders im beruflichen Bereich kann dies zu überraschenden Entwicklungen führen. Vielleicht entdecken Sie ein neues Interessengebiet, möchten Ihre technischen Kenntnisse erweitern oder stellen fest, dass Ihre bisherige Tätigkeit nicht mehr genügend Abwechslung bietet. Berufe, die Kommunikation, Technologie, Forschung oder kreative Problemlösungen erfordern, können besonders interessant werden.Sie bekommen auch reichlich kosmische Unterstützung. Saturn im Widder unterstützt Sie dabei, Ihre Zukunftspläne auf eine realis",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "c25097ac6f19",
+      "title": "Jahreshoroskop 2027: Jungfrau",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-jungfrau/403205021",
+      "category": "Horoskop",
+      "excerpt": "Nach einer Phase der Vorbereitung beginnt ein neuer Aufschwung.Beruf und Erfolg2027 bringt für Sie eine interessante Entwicklung, deren Höhepunkt vor allem in der zweiten Jahreshälfte liegt. Uranus in den Zwillingen kann längerfristig Veränderungen im beruflichen Bereich anstoßen. Vielleicht entstehen neue Aufgaben, bisher unbekannte Tätigkeitsfelder oder der Wunsch, sich beruflich unabhängiger zu machen. Gerade technische Entwicklungen und neue Arbeitsmethoden könnten Ihre bisherige Tätigkeit verändern. Wer bereit ist, dazuzulernen und vertraute Abläufe zu hinterfragen, kann daraus erhebliche Vorteile ziehen.Bis Ende Juli eignet sich die Zeit besonders zur Vorbereitung. Sie können Pläne ausarbeiten, sich weiterbilden und im Hintergrund wichtige Voraussetzungen schaffen. Auch wenn es nach ",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "4a4779a0f014",
+      "title": "Jahreshoroskop 2027: Waage",
+      "url": "https://kurier.at/horoskop/jahreshoroskop-2027-waage/403205022",
+      "category": "Horoskop",
+      "excerpt": "Beziehungen und gemeinsame Entscheidungen verlangen Klarheit.Beruf und ErfolgSaturn bewegt sich das ganze Jahr 2027 durch das gegenüberliegende Feuerzeichen Widder. Dies zeigt an, dass Kritik von außen an Ihrem Ego kratzen kann und dass berufliche Zusammenarbeit, Verträge und geschäftliche Beziehungen nicht immer halten, was sie versprechen. Gerade die September-Waagen profitieren davon, ihre Erwartungen realistisch zu halten und auf verlässliche Menschen zu setzen. Messen Sie Ihre Mitmenschen an ihren Taten und nicht an ihren Worten, das bewahrt vor Enttäuschungen.Vielleicht müssen Sie auch feststellen, dass sich vieles verändert hat und manche Vereinbarungen nicht mehr zur aktuellen Situation passen. Besonders bei gemeinsamen Projekten ist es wichtig, klare Absprachen zu treffen und unte",
+      "source": "Kurier",
+      "date": "2026-12-20T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "c60f8187b079",
+      "title": "Brennerstraße nach Felssturz bei Gries gesperrt",
+      "url": "https://kurier.at/chronik/oesterreich/brennerstrasse-strassensperre-felssturz-bei-gries/403214488",
+      "category": "Chronik/Österreich",
+      "excerpt": "Die Brennerstraße B182 ist am Samstagabend nach einem Felssturz im Gemeindegebiet von Gries am Brenner gesperrt worden. Gegen 22.19 Uhr waren mehrere Felsfragmente auf die Fahrbahn gestürzt, die Straße wurde daraufhin in beide Fahrtrichtungen gesperrt. Die Feuerwehren von Gries und Obernberg waren mit mehreren Fahrzeugen im Einsatz, um die Straße zu räumen.Die Sperre werde zumindest bis Sonntagmittag dauern, meinte Karl Mühlsteiger, Bürgermeister von Gries am Brenner, gegenüber der APA. Ein Ausweichen sei nur über die Brennerautobahn A13 möglich. Am Vormittag war der Landesgeologe zur Beurteilung der Situation im Gelände unterwegs. Der Föhnsturm der vergangenen Tage dürfte zur Absplitterung der Felsbrocken geführt haben, sagte Mühlsteiger.",
+      "source": "Kurier",
+      "date": "2026-12-20T08:58:30+00:00",
+      "featured": false
+    },
+    {
+      "id": "6211333597f2",
+      "title": "Venedig-Eintritt: Gebühr für Touristen kann auf bis zu 20 Euro steigen",
+      "url": "https://kurier.at/chronik/welt/venedig-eintrittsgebuehr-tagestouristen-20-euro/403214486",
+      "category": "Chronik/Welt",
+      "excerpt": "Venedig kann die Eintrittsgebühr für Tagestouristen künftig auf bis zu 20 Euro erhöhen. Der Haushaltsausschuss der italienischen Abgeordnetenkammer billigte einen entsprechenden Änderungsantrag der Regierungspartei Fratelli d'Italia zum Haushaltsgesetz. Damit erhält die Stadt mehr Spielraum bei der Steuerung der Besucherströme.Die Neuregelung sieht vor, dass die Gebühr auf maximal 20 Euro steigen kann. Voraussetzung ist, dass den Besuchern zusätzliche kostenlose Leistungen angeboten werden. Ziel ist es, die Touristenströme besser zu verteilen. Eine automatische Erhöhung auf den Höchstbetrag ist damit nicht verbunden. Von der Gebühr ausgenommen sind Besucher, die in einer Unterkunft innerhalb des Stadtgebiets übernachten. Sie müssen keinen Eintritt bezahlen.72 gebührenpflichtige Tage im Jah",
+      "source": "Kurier",
+      "date": "2026-12-20T08:48:20+00:00",
+      "featured": false
+    },
+    {
+      "id": "c8c1fa7c2c4b",
+      "title": "Krim-Brücke erneut mit Drohnen und Raketen angegriffen",
+      "url": "https://kurier.at/politik/ausland/ukraine-krieg-krim-bruecke-mit-drohnen-und-raketen-von-angegriffen/403214485",
+      "category": "Politik/Ausland",
+      "excerpt": "Die Ukraine hat nach Angaben der Besatzungsbehörden erneut die Brücke zur von Russland annektierten Schwarzmeer-Halbinsel Krim angegriffen. Kiew habe mehr als 200 Drohnen und Raketen eingesetzt, teilte der von Moskau eingesetzte Verwaltungschef Sergej Aksjonow mit. Der Verkehr über das Bauwerk sei derzeit eingestellt. Details zu möglichen Folgen nannte Aksjonow nicht. Das Verkehrsministerium in Moskau teilte mit, dass Fachleute die Konstruktionen des Bauwerks untersuchten.Die 19 Kilometer lange Brücke vom russischen Festland zur bereits 2014 von Russland annektierten Krim gilt als Prestigeprojekt von Kremlchef Wladimir Putin. Sie war in der Vergangenheit bereits mehrfach Ziel ukrainischer Angriffe geworden.Verkehr vorübergehend eingestelltZuletzt war am Freitag der Zugverkehr über die Brüc",
+      "source": "Kurier",
+      "date": "2026-12-20T08:32:42+00:00",
+      "featured": false
+    },
+    {
+      "id": "64addb52a9fc",
+      "title": "Viele Verletzte bei Demo gegen Regierung",
+      "url": "https://orf.at/stories/3451551/",
+      "category": "Ausland",
+      "excerpt": "Die Proteste gegen die neue israelische Regierung sind am Samstagabend eskaliert. Die Polizei meldete 43 verletzte Einsatzkräfte, so die BBC am Sonntag. 45 Menschen wurden festgenommen. Der abgewählte Regierungschef Benjamin Netanjahu rief seine Anhängerinnen und Anhänger dazu auf, so lange weiter zu demonstrieren, bis die Regierung gestürzt sei. Ministerpräsident Gadi Eisenkot warnte vor weiterer Gewalt.",
+      "source": "ORF",
+      "date": "2026-12-20T08:31:02+01:00",
+      "featured": false
+    },
+    {
+      "id": "7771433df880",
+      "title": "Pensionsreform: Tirols Landeshauptmann Mattle will Arbeitsjahre stärker berücksichtigen",
+      "url": "https://www.diepresse.com/41566063/pensionsreform-tirols-landeshauptmann-mattle-will-arbeitsjahre-staerker-beruecksichtigen",
+      "category": "Die Presse",
+      "excerpt": "Es dürfe bei der Pension nicht nur auf das Lebensalter geschaut werden, sagt ÖVP-Politiker Mattle. Er stützt Bundeskanzler und ÖVP-Chef Christian Stocker.",
+      "source": "Die Presse",
+      "date": "2026-12-20T08:23:19+00:00",
+      "featured": false
+    },
+    {
+      "id": "bec2c2be7d0e",
+      "title": "Entwurf für neues Sexualstrafrecht steht",
+      "url": "https://orf.at/stories/3451553/",
+      "category": "Inland",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-19T07:40:32+01:00",
+      "date": "2026-12-20T08:18:41+01:00",
       "featured": false
     },
     {
-      "id": "c745dc87908c",
-      "title": "Wien übernimmt zum Jahreswechsel das Zepter der Landeshauptleutekonferenz",
-      "url": "https://www.derstandard.at/story/3000000355118/lh-konferenz-wien-252bernimmt-zum-jahreswechsel-das-zepter?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Wiens Bürgermeister Ludwig wählte das Motto \"Miteinander durch fordernde Zeiten\". Seine Schwerpunkte sind Arbeit, KI, Finanzausgleich und Reformpartnerschaft",
-      "source": "Der Standard",
-      "date": "2026-12-19T07:32:01+00:00",
-      "featured": false
-    },
-    {
-      "id": "93b84821a0d2",
-      "title": "Schulpaket zwischen Lob und Skepsis",
-      "url": "https://orf.at/stories/3451401/",
-      "category": "Inland",
-      "excerpt": "Die Hitzewelle hat die Schulen heuer besonders getroffen, aus den Klassen wurden teils über 30 Grad gemeldet. Mangels einer Hitzeregelung waren die Direktionen zum Improvisieren gezwungen. Künftig sollen sie aus einem Bündel an Maßnahmen wählen können, um den Unterricht an extreme Temperaturen anzupassen. In den Stellungnahmen zu dem Gesetzesentwurf des Bildungsministeriums, dessen Begutachtungsfrist am Freitag endete, gab es Lob und auch Skepsis.",
-      "source": "ORF",
-      "date": "2026-12-19T07:31:51+01:00",
-      "featured": false
-    },
-    {
-      "id": "32db03c48db0",
-      "title": "Wird der Libanon zum zweiten Westjordanland?",
-      "url": "https://kurier.at/politik/ausland/meinl-reisinger-libanon-besuch-reise-unifil-abzug-blauhelme-un-hibsollah/403213254",
-      "category": "Politik/Ausland",
-      "excerpt": "Der sichtbarste Hinweis auf den Machtkampf, den sich die Islamisten der Hisbollah mit der libanesischen Regierung gerade liefern, sind die Müllberge, die in der Hauptstadt wachsen: Die Hisbollah hat die Zufahrtsstraßen zur Mülldeponie im Süden Beiruts blockiert. Jeder Müllberg ist ein Triumph über die Regierung, die durch Korruption und ein lähmendes Proporzsystem seit Jahrzehnten geschwächt ist.Seit Wochen gibt es Ausschreitungen, Proteste und Straßenblockaden in Beirut: Die Regierung will die Entwaffnung des militärischen Arms der Hisbollah, einer Verbündeten des Irans, unter Drängen der USA und der Saudis. Akuter Auslöser der Eskalation ist die Beschlagnahmung mehrerer Hundert Kilogramm Sprengstoff der Miliz sowie die Überweisung des Falls an den Justizrat – eine riskante Entscheidung.D",
+      "id": "f1476da4a0fd",
+      "title": "Neue Energieprojekte machen Österreich krisenfester",
+      "url": "https://kurier.at/wirtschaft/energie-projekte-strom-netz-waerme-unabhaengigkeit-krisensicherheit/403211483",
+      "category": "PLUS - Wirtschaft",
+      "excerpt": "Die Ereignisse auf internationaler Bühne in diesem Jahr haben vielen Österreichern vor Augen geführt, wie schnell sich die Lage bei der heimischen Versorgungssicherheit ändern kann. Durch den Iran-Krieg wurde vor allem der Energiebereich arg in Mitleidenschaft gezogen. Steigende Treibstoff- und Gaspreise durch die Blockade der Straße von Hormus waren Wasser auf die Mühlen jener Stimmen, die schon seit langer Zeit darauf drängen, dass das Land bei der Energieversorgung unabhängiger und krisenfester werden sollte. Einige große Projekte zeigen, dass es in dieser Hinsicht auch einige Fortschritte gibt.Riesenbatterie in den Bergen lädt aufEines der spektakulärsten in diesem Jahr ist die Inbetriebnahme eines neuen Pumpspeicherkraftwerks in Tirol. Im Kühtai hat die TIWAG einen neuen Speichersee s",
       "source": "Kurier",
-      "date": "2026-12-19T07:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "ea17b3aa6fa6",
-      "title": "US-Luftfahrtbehörde will Aufgaben von Fluglotsen an KI übertragen",
-      "url": "https://kurier.at/chronik/welt/us-luftfahrtbehoerde-will-aufgaben-von-fluglotsen-an-ki-uebertragen/403214182",
-      "category": "Chronik/Welt",
-      "excerpt": "Die US-Luftfahrtbehörde FAA treibt einem Medienbericht zufolge den Einsatz Künstlicher Intelligenz (KI) in der Flugsicherung trotz Kritik mit hohem Tempo voran. Die KI solle einen Teil der Aufgaben von menschlichen Fluglotsen übernehmen, berichtete die Zeitung New York Times (NYT) am Freitag unter Berufung auf Behördenvertreter und Protokolle eines Treffens. Das Vorhaben befinde sich in einem frühen Stadium, und es gebe noch keinen genauen Zeitplan für die Umsetzung.Die FAA nutzt seit September im Großraum Washington ein neues KI-System namens SMART. Die Software analysiert Flugpläne, Wetterdaten, Flughafenkapazitäten und den Zustand des Luftraums, um den Verkehrsfluss vorherzusagen und mögliche Konflikte zu erkennen. Das System, das am 10. November landesweit eingeführt wurde, stieß jedoc",
-      "source": "Kurier",
-      "date": "2026-12-19T07:28:57+00:00",
-      "featured": false
-    },
-    {
-      "id": "f71253c4f039",
-      "title": "Wahlbehörde Waidhofen/Ybbs bestätigt: Fünf Listen bei Gemeinderatswahl",
-      "url": "https://kurier.at/chronik/niederoesterreich/waidhofenybbs-gemeinderatswahl-stadtwahlbehoerde-fuenf-listen/403214175",
-      "category": "Chronik/Niederösterreich",
-      "excerpt": "Bei der Gemeinderatswahl am 24. Jänner 2027 in Waidhofen an der Ybbs werden laut Kundmachung der Stadtwahlbehörde vom 18. Dezember fünf Listen antreten. Die fristgerecht mit 4. Dezember eingereichten Listen wurden nach Prüfung bestätigt.Ins Rennen gehen ÖVP, SPÖ, Farblose Unabhängige Formierte Uniformierte (FUFU), FPÖ und „Forum Waidhofen an der Ybbs“ um Stadtrat Wolfgang Durst, der 2022 für MFG (Menschen-Freiheit-Grundrechte) kandidiert hatte. Die Grünen, die derzeit ein Mandat halten, treten nicht an. Die MFG hatte im Sog der Corona-Pandemie auf Anhieb Platz drei erreicht.Der Urnengang in der Statutarstadt im Mostviertel findet turnusmäßig nicht gleichzeitig mit den landesweiten Gemeinderatswahlen in Niederösterreich statt. Zu vergeben sind 40 Mandate. 8.827 Personen sind stimmberechtigt",
-      "source": "Kurier",
-      "date": "2026-12-19T07:01:40+00:00",
-      "featured": false
-    },
-    {
-      "id": "eb93c2a5e62b",
-      "title": "Bund legt in Vorarlberg Rindertuberkulose-Seuchengebiet fest",
-      "url": "https://www.derstandard.at/story/3000000355112/bund-legt-in-vorarlberg-rindertuberkulose-seuchengebiet-fest?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "In Vorarlberg werden seit Anfang Dezember Kontrolluntersuchungen vorgenommen. 37 infizierte Rinder wurden bis vergangenen Mittwoch in 13 Betrieben bestätigt",
-      "source": "Der Standard",
-      "date": "2026-12-19T06:43:11+00:00",
-      "featured": false
-    },
-    {
-      "id": "e956675922de",
-      "title": "Für fast 7 Milliarden Dollar: US-Regierung schickt Waffenlieferungen nach Israel",
-      "url": "https://kurier.at/politik/ausland/us-regierung-waffenlieferungen-israel/403214174",
-      "category": "Politik/Ausland",
-      "excerpt": "Die Regierung von US-Präsident Donald Trump hat einem Zeitungsbericht zufolge ungeachtet des Widerstands einiger ranghoher Demokraten im Kongress Waffenlieferungen im Wert von fast sieben Milliarden Dollar an Israel auf den Weg gebracht. Das Außenministerium habe den Kongress formell über die geplanten Transfers informiert, berichtete die New York Times am Freitag (Ortszeit) unter Berufung auf Dokumente der Behörde.Das Paket umfasse unter anderem Zehntausende schwere Bomben sowie Ausrüstung für Luftangriffe. Die ranghöchste Demokratin im Außenausschuss des Senats, Jeanne Shaheen, verurteilte die Entscheidung als verfrüht und forderte die Regierung auf, den Schritt umgehend rückgängig zu machen.Shaheen warf dem Außenministerium vor, ihre Bedenken zu ignorieren und ihre langjährige Blockade ",
-      "source": "Kurier",
-      "date": "2026-12-19T06:28:05+00:00",
-      "featured": false
-    },
-    {
-      "id": "38e4c089c03f",
-      "title": "Verwaltungsexpertin aus Guyana könnte vorläufig UN führen",
-      "url": "https://kurier.at/politik/ausland/catherine-pollard-verwaltungsexpertin-guyana-vorlaeufig-un-fuehren/403214173",
-      "category": "Politik/Ausland",
-      "excerpt": "Da sich der UN-Sicherheitsrat bisher nicht auf einen Nachfolger des aus dem Amt scheidenden UN-Generalsekretärs António Guterres einigen konnte, wird nun eine Übergangslösung angestrebt. Diplomatenkreisen zufolge sollen sich die fünf Vetomächte auf die langjährige UN-Diplomatin Catherine Pollard aus Guyana als Interimslösung verständigt haben. Guterres ist seit 2017 UN-Generalsekretär und scheidet am 31. Dezember aus dem Amt.Eine Entscheidung zur Nachfolge könnte bereits am Montag fallen. Dann soll der Sicherheitsrat mit allen 15 Mitgliedern erneut zusammenzukommen, um darüber zu befinden, „ob wir im Konsens einen kommissarischen Generalsekretär für einen Zeitraum von möglicherweise zwei Monaten, nicht länger, ernennen können“, sagte der UN-Botschafter Panamas, Eloy Alfaro de Alba, in New ",
-      "source": "Kurier",
-      "date": "2026-12-19T06:18:53+00:00",
+      "date": "2026-12-20T08:01:55+00:00",
       "featured": false
     }
   ],
@@ -1590,247 +1590,377 @@
       "featured": false
     },
     {
-      "id": "90f218aa0241",
-      "title": "Rumänien wirft Russland Angriffe auf Handelsschiffe vor",
-      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html",
+      "id": "e6ab41b95519",
+      "title": "Neuer ukrainischer Angriff auf Krim-Brücke",
+      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html",
       "category": "Tagesschau",
-      "excerpt": "Immer wieder werden Schiffe im Schwarzen Meer mit Drohnen attackiert. Beim jüngsten Vorfall vor der Küste Rumäniens sollen gleich drei Schiffe ins Visier geraten sein. Rumänien macht Russland dafür verantwortlich.",
+      "excerpt": "Das Prestige-Projekt von Kremlchef Putin, ist offenbar erneut Ziel ukrainischer Angriffe geworden. 200 Drohnen und Raketen sollen nach russischen Angaben auf die Krim-Brücke abgeschossen worden sein.",
       "source": "Tagesschau",
-      "date": "2026-12-19T09:27:03+01:00",
+      "date": "2026-12-20T10:43:35+01:00",
       "featured": false
     },
     {
-      "id": "50400b38d265",
-      "title": "\"Einfach und wirkungsvoll\" - was die US-Demokraten planen",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-senat-demokraten-100.html",
+      "id": "271e44850f5a",
+      "title": "US-Militär tötet erneut mutmaßliche Drogenschmuggler",
+      "url": "https://www.tagesschau.de/ausland/amerika/us-angriff-drogenboot-100.html",
       "category": "Tagesschau",
-      "excerpt": "Wenn sie im US-Kongress Anfang Januar die Macht übernehmen, wollen die Demokraten schnell viele populäre Gesetze auf den Weg bringen. Und selbst wenn Trump dann sein Veto nutzen sollte, könnten sie nur gewinnen - so das Kalkül. Von C. Kühntopp.",
+      "excerpt": "Die US-Armee hat erneut ein mutmaßliches Boot von Drogenschmugglern vor der Küste Südamerikas angegriffen und vier Menschen getötet. Kritiker bezweifeln die Rechtmäßigkeit der Aktionen in internationalen Gewässern.",
       "source": "Tagesschau",
-      "date": "2026-12-19T09:21:55+01:00",
+      "date": "2026-12-20T10:35:21+01:00",
       "featured": false
     },
     {
-      "id": "4f96412b43e2",
-      "title": "Der Streit um die Reform des britischen Oberhauses hat begonnen",
-      "url": "https://www.derstandard.at/story/3000000355077/der-streit-um-die-reform-des-britischen-oberhauses-hat-begonnen?ref=rss",
+      "id": "d5354a9af1be",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC World",
+      "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "source": "BBC World",
+      "date": "2026-12-20T09:37:08+00:00",
+      "featured": false
+    },
+    {
+      "id": "286ba8634668",
+      "title": "Eisenkot warnt Opposition vor Anwendung von Gewalt, Netanjahu rief zu Regierungssturz auf",
+      "url": "https://www.derstandard.at/story/3000000355198/eisenkot-warnt-opposition-vor-anwendung-von-gewalt-netanjahu-rief-zu-regierungssturz-auf?ref=rss",
       "category": "Der Standard",
-      "excerpt": "Auch König Charles schaltete sich in Debatte ein, was prompt zu verfassungsrechtlichen Bedenken führte",
+      "excerpt": "45 Menschen wurden bei den Protesten in Israel festgenommen. 43 Polizisten wurden verletzt und 13 von ihnen ins Krankenhaus gebracht",
       "source": "Der Standard",
-      "date": "2026-12-19T09:13:26+00:00",
+      "date": "2026-12-20T09:36:48+00:00",
       "featured": false
     },
     {
-      "id": "cec0f65efcab",
-      "title": "‘A closer moon, a brighter moon’: cold supermoon to usher in Christmas Eve",
-      "url": "https://www.theguardian.com/science/2026/dec/19/cold-supermoon-christmas-eve",
-      "category": "The moon",
-      "excerpt": "The year’s last full moon will be the closest it has been to Earth in eight years leading up to 24 December One typically hears the phrase “do you see what I see” in the days leading up to Christmas since it’s a line from a classic holiday song – though for this festive season it may also be because the closest full moon in eight years is expected.The year’s last full moon is going to be at peak illumination in the US at 8.28pm EST on 23 December, or 1.28am GMT on Christmas Eve in England, according to weather forecasters. It is not only going to be a supermoon – a full moon occurring near the closest part of its orbit around Earth, but it is also going to be the full moon closest to Earth since 2 January 2018, being 221,667 miles (356,740km) away. Continue reading...",
+      "id": "6cb7af5a9721",
+      "title": "Eisenkot says government 'will not surrender' as Israel protests turn violent",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC World",
+      "excerpt": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "source": "BBC World",
+      "date": "2026-12-20T09:24:29+00:00",
+      "featured": false
+    },
+    {
+      "id": "4d54d4b0277c",
+      "title": "Neue Welle von Cyberangriffen in Australien",
+      "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html",
+      "category": "Tagesschau",
+      "excerpt": "In Australien häufen sich die Cyberattacken. Nach Angriffen auf die Supermarktkette Woolworth und den Discounter Aldi traf es jetzt das Innenministerium. Das sei noch nicht das Ende, warnen Experten.",
+      "source": "Tagesschau",
+      "date": "2026-12-20T09:17:01+01:00",
+      "featured": false
+    },
+    {
+      "id": "5d686e605737",
+      "title": "«Eurotrash» als Roadmovie, Neues von Rapper Kollegah und Dada-Ausstellung im Cabaret Voltaire: Die Kulturtipps der NZZ am Sonntag",
+      "url": "https://www.nzz.ch/feuilleton/ein-roadmovie-nach-christian-kracht-neues-von-felix-blume-der-frueher-kollegah-hiess-und-dada-im-cabaret-voltaire-die-kulturtipps-der-nzz-am-sonntag-ld.10094603",
+      "category": "NZZ",
+      "excerpt": "Das müssen Sie gelesen, gehört oder gesehen haben.",
+      "source": "NZZ",
+      "date": "2026-12-20T09:09:07+00:00",
+      "featured": false
+    },
+    {
+      "id": "efdded09315a",
+      "title": "Debatte um Prüfung eines AfD-Verbotsverfahrens: Grüner Ministerpräsident für gemeinsamen Weg",
+      "url": "https://www.derstandard.at/story/3000000355191/zeitung-pr252fung-von-afd-verbotsverfahren-214zdemir-appelliert-an-bund-und-l228nder?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Cem Özdemir, Ministerpräsident von Baden-Württemberg, ruft zu einem gemeinsamen Vorgehen von Bund und Ländern um ein mögliches Verbotsverfahren der AfD auf",
+      "source": "Der Standard",
+      "date": "2026-12-20T09:04:27+00:00",
+      "featured": false
+    },
+    {
+      "id": "a59882d6fcb3",
+      "title": "‘They should be muzzled’: the celebrity craze for £40,000 trained attack dogs",
+      "url": "https://www.theguardian.com/lifeandstyle/2026/dec/20/they-should-be-muzzled-the-celebrity-craze-for-40000-trained-attack-dogs",
+      "category": "Dogs",
+      "excerpt": "Demand grows among wealthy for protection animals, raising fears for safety of smaller petsMaud, a two-year-old jack russell, was being taken for her daily walk down Kensington High Street when she was “ripped apart” by a giant, jet-black cane corso.“This huge dog dragged his walker off the lead and clamped his jaws around my dog, and his jaws are the size of my dog,” said the writer Tom Parker Bowles of the “traumatic” attack. Continue reading...",
       "source": "The Guardian",
-      "date": "2026-12-19T09:00:32+00:00",
+      "date": "2026-12-20T09:00:01+00:00",
       "featured": false
     },
     {
-      "id": "4871690de769",
-      "title": "MELDUNGEN SCHWEIZ - Seco-Chefin Helene Budliger hat womöglich das Amtsgeheimnis verletzt – Bundesrat kontaktiert Bundesanwaltschaft",
-      "url": "https://www.nzz.ch/schweiz/schweiz-die-neuesten-meldungen-ld.10096711",
+      "id": "95d582e5965c",
+      "title": "Kirchner, Bacon, Beckmann: Meisterwerke der Moderne im Bündner Kunstmuseum",
+      "url": "https://www.nzz.ch/feuilleton/vom-hosenverkaeufer-zum-kunstsammler-ld.10093217",
       "category": "NZZ",
-      "excerpt": "Die neuesten Meldungen aus der Schweiz.",
+      "excerpt": "Die Leidenschaft des Kunstsammlers Uwe Holy gilt den Meisterwerken der Moderne. Nun ist seine fulminante Sammlung in Chur zu bestaunen.",
       "source": "NZZ",
-      "date": "2026-12-19T09:00:15+00:00",
+      "date": "2026-12-20T08:58:59+00:00",
       "featured": false
     },
     {
-      "id": "7bbf465e9687",
-      "title": "DIE NEUESTEN ENTWICKLUNGEN - Cyberattacken in Europa: Hacker erbeuten IBAN-Nummern von Galaxus-Kunden",
-      "url": "https://www.nzz.ch/wissenschaft/cyberattacken-in-europa-outdoor-haendler-transa-meldet-ki-gestuetzten-angriff-ld.10096507",
+      "id": "0a40966e186c",
+      "title": "Israeli PM Eisenkot condemns violence at rightwing protests as 29 police injured",
+      "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured",
+      "category": "Israel",
+      "excerpt": "Prime minister urges opposition to ‘act responsibly’ after Netanyahu said he would fight against government ‘in the streets and everywhere’The Israeli prime minister, Gadi Eisenkot, has condemned violence during mass rightwing protests on Saturday night against him and his government, vowing not to give in.“We will not surrender to violence,” Eisenkot said on Sunday at a cabinet meeting, during which he also urged the opposition to “act responsibly”. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-20T08:58:49+00:00",
+      "featured": false
+    },
+    {
+      "id": "eef4b9570265",
+      "title": "Randale contra Eisenkot: Netanyahu ruft zu Protesten bis zum Regierungssturz auf",
+      "url": "https://www.nzz.ch/international/randale-gegen-eisenkot-rechte-opposition-protestiert-gegen-israelische-regierung-ld.10097736",
       "category": "NZZ",
-      "excerpt": "In der Schweiz, Deutschland und anderen Ländern werden immer mehr Firmen, Verwaltungen und Pensionskassen gehackt. Dabei setzen Cyberkriminelle zunehmend auf künstliche Intelligenz.",
+      "excerpt": "Tausende demonstrieren in Tel Aviv erneut gegen die neue Regierung unter Gadi Eisenkot. Polizisten werden mit Steinen beworfen – und Demonstranten blockieren stundenlang das Haus des Parlamentschefs.",
       "source": "NZZ",
-      "date": "2026-12-19T08:59:51+00:00",
+      "date": "2026-12-20T08:56:40+00:00",
       "featured": false
     },
     {
-      "id": "83094d987109",
-      "title": "Oklahoma nutzt nach Posse um Trump-Veto neues Epstein-Gesetz und klagt Justizministerium",
-      "url": "https://www.derstandard.at/story/3000000355121/oklahoma-nutzt-nach-posse-um-trump-veto-neues-epstein-gesetz-und-klagt-justizministerium?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Der Bundesstaat argumentiert mit bisher nicht geklärten Verbrechen gegen Frauen aus Oklahoma. Trump sagt nach der Niederlage rund um sein Veto, er sei \"beliebter als je zuvor\"",
-      "source": "Der Standard",
-      "date": "2026-12-19T08:32:04+00:00",
-      "featured": false
-    },
-    {
-      "id": "56fb5bd60885",
-      "title": "Ein Fest mit unsichtbaren Narben: wie der Ukraine-Krieg in Schweizer Schulzimmern sitzt und über die Eisbahnen gleitet",
-      "url": "https://www.nzz.ch/panorama/ein-fest-mit-unsichtbaren-narben-wie-der-ukraine-krieg-in-schweizer-schulzimmern-sitzt-und-ueber-die-eisbahnen-gleitet-ld.10085731",
-      "category": "NZZ",
-      "excerpt": "Ein Samichlaus aus der Ukraine verteilt Glace, ein zehnjähriges Mädchen weint im Französischunterricht. Eine kleine Weihnachtsgeschichte über das Leben im Dazwischen – und darüber, was wir übersehen, wenn alles ganz friedlich aussieht.",
-      "source": "NZZ",
-      "date": "2026-12-19T08:29:05+00:00",
-      "featured": false
-    },
-    {
-      "id": "f7e7891a7482",
-      "title": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-      "url": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-      "category": "Accidents and Safety",
-      "excerpt": "A woman sustained critical injuries at the long-running Irn-Bru Carnival in Glasgow, the police said. Two other people were hurt, including a 9-year-old girl.",
+      "id": "8655263d7f13",
+      "title": "Thousands Demonstrate Against Eisenkot’s Government in Israel",
+      "url": "https://www.nytimes.com/2026/12/19/world/middleeast/israel-protest-netanyahu-eisenkot.html",
+      "category": "Demonstrations, Protests and Riots",
+      "excerpt": "At least 45 people were arrested in a melee that included stone throwing and injured dozens of officers, the police said. Benjamin Netanyahu, the former prime minister, had called for the rally.",
       "source": "New York Times",
-      "date": "2026-12-19T08:25:08+00:00",
+      "date": "2026-12-20T08:53:31+00:00",
       "featured": false
     },
     {
-      "id": "937c0d88fc1b",
-      "title": "Home Office accused of ‘intimidation’ over Palestine Action film screening",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/19/home-office-accused-of-intimidation-over-palestine-action-film-screening",
+      "id": "a2451f917f7a",
+      "title": "Die Rückkehr eines ukrainischen Kriegshelden befeuert die Debatte um Neuwahlen",
+      "url": "https://www.nzz.ch/international/die-rueckkehr-eines-ukrainischen-kriegshelden-befeuert-die-debatte-um-neuwahlen-ld.10097851",
+      "category": "NZZ",
+      "excerpt": "Waleri Saluschni, der frühere Oberbefehlshaber und gegenwärtige Botschafter in London, gilt als aussichtsreichster Herausforderer von Präsident Selenski bei einer künftigen Präsidentschaftswahl. Nun hat er überraschend seine Rückkehr in die Ukraine angekündigt.",
+      "source": "NZZ",
+      "date": "2026-12-20T08:49:36+00:00",
+      "featured": false
+    },
+    {
+      "id": "eb5746b191cc",
+      "title": "Angriffe auf Ecuadors Fischer: \"Das Meer ist zum Schlachtfeld geworden\"",
+      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-fischer-us-kampf-gegen-drogen-100.html",
+      "category": "Tagesschau",
+      "excerpt": "Als Jimmy Toala Garcia und seine Crew vor der Küste Ecuadors fischten, wurden sie angegriffen und von Uniformierten ins Ausland verschleppt - mutmaßlich durch eine US-Einheit. Es ist kein Einzelfall. Von Anne Herrberg.",
+      "source": "Tagesschau",
+      "date": "2026-12-20T08:46:03+01:00",
+      "featured": false
+    },
+    {
+      "id": "47e10eeb5d38",
+      "title": "Krim-Brücke von Ukraine mit Drohnen und Raketen angegriffen",
+      "url": "https://www.derstandard.at/jetzt/livebericht/3000000355167/krim-bruecke-von-ukraine-mit-drohnen-und-raketen-angegriffen?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "US-Geheimdienste vermuten laut einem Bericht Russland hinter der Explosionsserie in Serbien. Rumänien schoss eine Drohne im eigenen Luftraum ab",
+      "source": "Der Standard",
+      "date": "2026-12-20T08:15:04+00:00",
+      "featured": false
+    },
+    {
+      "id": "ce5cf70afd03",
+      "title": "Jordanien richtet neun wegen Terrorakten verurteilte Männer hin",
+      "url": "https://www.derstandard.at/story/3000000355177/jordanien-richtet-neun-m228nner-hin-verurteilt-wegen-terrorakten?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Drei Männer sind wegen eines tödlichen Anschlags auf eine Kirche im Oktober gehängt worden",
+      "source": "Der Standard",
+      "date": "2026-12-20T08:07:05+00:00",
+      "featured": false
+    },
+    {
+      "id": "267948d15dd8",
+      "title": "Huthis melden zehn Tote bei saudi-arabischen Angriffen in Sanaa",
+      "url": "https://www.derstandard.at/story/3000000355176/huthis-melden-zehn-tote-bei-saudi-arabischen-angriffen-in-sanaa?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Laut dem Gesundheitsministerium der Huthis sind 33 Menschen bei den Attacken auf eine Straße und eine Tankstelle in Sanaa verletzt worden",
+      "source": "Der Standard",
+      "date": "2026-12-20T07:59:12+00:00",
+      "featured": false
+    },
+    {
+      "id": "ef2138e05107",
+      "title": "Hamas: Elf Tote bei israelischen Angriffen im Gazastreifen",
+      "url": "https://www.derstandard.at/story/3000000355175/hamas-beh246rden-elf-tote-bei-israelischen-angriffen-im-gazastreifen?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Erneut starb laut dem von der Hamas kontrollierten Gesundheitsministerium ein Säugling an Unterkühlung. Die Waffenruhe wird immer wieder verletzt",
+      "source": "Der Standard",
+      "date": "2026-12-20T07:49:15+00:00",
+      "featured": false
+    },
+    {
+      "id": "6ec1bc4a165a",
+      "title": "Zu viel Neuschnee: Auch der Riesenslalom der Frauen in St. Moritz ist abgesagt",
+      "url": "https://www.nzz.ch/sport/ski/auch-der-riesenslalom-der-frauen-in-st-moritz-ist-abgesagt-ld.10097887",
+      "category": "NZZ",
+      "excerpt": "Erstmals seit zehn Jahren hätten auf der Corviglia wieder Technikrennen stattfinden sollen. Starker Schneefall und heftiger Wind verunmöglichen die Durchführung des Weltcup-Rennens.",
+      "source": "NZZ",
+      "date": "2026-12-20T07:47:21+00:00",
+      "featured": false
+    },
+    {
+      "id": "98fe00090031",
+      "title": "Melania Trump wehrt sich gegen Spekulation zu Epstein",
+      "url": "https://www.derstandard.at/story/3000000355174/melania-trump-wehrt-sich-gegen-spekulation-zu-epstein?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Die First Lady der USA forderte den republikanischen Kongressabgeordneten Massie zu einer Entschuldigung auf",
+      "source": "Der Standard",
+      "date": "2026-12-20T07:37:51+00:00",
+      "featured": false
+    },
+    {
+      "id": "425075420c8b",
+      "title": "JD Vance auf konservativer Jugendkonferenz ausgebuht",
+      "url": "https://www.derstandard.at/story/3000000355173/jd-vance-auf-konservativer-jugendkonferenz-ausgebuht?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Vance musste seine Rede auf der Konferenz \"AmericaFest\" mehrmals unterbrechen. Das \"Wall Street Journal\" sieht eine tiefe Spaltung der Partei",
+      "source": "Der Standard",
+      "date": "2026-12-20T07:19:43+00:00",
+      "featured": false
+    },
+    {
+      "id": "77ea5cf1c4ba",
+      "title": "‘I find it bizarre’: rail passengers frustrated by delay repay inconsistencies",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/20/rail-passengers-delay-repay-inconsistencies",
+      "category": "Rail transport",
+      "excerpt": "How much a traveller is refunded, if at all, varies – even between operators on the same route – but change is afootTom Davison* frequently travels by train between Sheffield and London. If his train is delayed by 20 minutes, he sometimes gets compensation, but on other occasions he doesn’t. It depends which operator is running the service.If Davison takes a train operated by East Midlands Railway (EMR) or Northern Rail and it is delayed by more than 15 minutes, he will get 25% of the ticket price back. If he does the same journey on the same line but on a service run by Hull Trains, he will get nothing for any delay that is less than 30 minutes. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-20T07:00:03+00:00",
+      "featured": false
+    },
+    {
+      "id": "445999afc123",
+      "title": "Counter-terror arrests in UK six times higher than all EU states combined last year",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/20/counter-terror-arrests-uk-six-times-higher-all-eu-states-combined-last-year-palestine-action",
       "category": "Palestine Action",
-      "excerpt": "Showing of Operation Recomply, which follows families of pro-Palestine prisoners, in Derby was cancelled after department intervenedThe Home Office has been accused of “intimidation tactics” after the screening of a film following families of pro-Palestine prisoners was cancelled following an intervention from the department.Operation Recomply, which focuses on relatives of defendants in jail awaiting trial over a 2024 Palestine Action raid on an Israeli arms factory in Filton, near Bristol, was pulled by the Quad in Derby, two days before it was due to be shown. Continue reading...",
+      "excerpt": "Defend Our Juries criticise ‘draconian’ proscription as majority of 3,034 arrests linked to support for Palestine ActionCounter-terror arrests in Great Britain were six times higher than all of the EU member states combined last year owing to the proscription of Palestine Action.There were 3,034 arrests in Great Britain in 2025 and 2,279 of those were linked to support for the direct action group banned in July last year, which targeted UK entities it claims to be complicit in Israeli oppression of Palestinians. Most were of people holding signs that said: “I oppose genocide, I support Palestine Action.” Continue reading...",
       "source": "The Guardian",
-      "date": "2026-12-19T08:25:03+00:00",
-      "featured": false
-    },
-    {
-      "id": "64be18334f61",
-      "title": "LIVE-TICKER - Krieg in der Ukraine: Mehrere Tote in der Ukraine nach russischen Raketenangriffen",
-      "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-liveticker-ld.10021245",
-      "category": "NZZ",
-      "excerpt": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.",
-      "source": "NZZ",
-      "date": "2026-12-19T08:18:52+00:00",
-      "featured": false
-    },
-    {
-      "id": "556e03c19b3e",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "category": "BBC World",
-      "excerpt": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "source": "BBC World",
-      "date": "2026-12-19T08:04:25+00:00",
-      "featured": false
-    },
-    {
-      "id": "6fc8dbd629c1",
-      "title": "Venezuela: Oppositionsvertreterin Figuera unter kürzlich Begnadigten",
-      "url": "https://www.derstandard.at/story/3000000355119/venezuela-oppositionsvertreterin-figuera-unter-k252rzlich-begnadigten?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Der Name der Ex-Abgeordneten wurde auf einer im Amtsblatt veröffentlichten Liste genannt, sowie jene von mehr als 1000 politisch verfolgten Personen",
-      "source": "Der Standard",
-      "date": "2026-12-19T07:47:42+00:00",
-      "featured": false
-    },
-    {
-      "id": "a9586473529b",
-      "title": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
-      "url": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
-      "category": "Vice Presidents and Vice Presidency (US)",
-      "excerpt": "Ms. Duterte, a scion of a powerful political family, was removed from office after Philippine senators convicted her of amassing unexplained wealth.",
-      "source": "New York Times",
-      "date": "2026-12-19T07:46:10+00:00",
-      "featured": false
-    },
-    {
-      "id": "7164d5c2b63e",
-      "title": "US says thousands of Somali refugees could be deported",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC World",
-      "excerpt": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "source": "BBC World",
-      "date": "2026-12-19T07:27:23+00:00",
-      "featured": false
-    },
-    {
-      "id": "1b81fa4be14a",
-      "title": "DIE NEUESTEN ENTWICKLUNGEN - Der Fall Epstein: Der amerikanische Gliedstaat Oklahoma verklagt das Justizministerium wegen zurückgehaltener Akten",
-      "url": "https://www.nzz.ch/international/der-fall-epstein-die-neusten-entwicklungen-ld.1896828",
-      "category": "NZZ",
-      "excerpt": "Der Fall des verstorbenen Sexualstraftäters Jeffrey Epstein gewinnt erneut an politischer Brisanz. Von Donald Trump über die Clintons bis hin zum britischen Adel geraten einflussreiche Weggefährten unter massiven Erklärungsdruck.",
-      "source": "NZZ",
-      "date": "2026-12-19T07:19:45+00:00",
-      "featured": false
-    },
-    {
-      "id": "8b3e8e315960",
-      "title": "Brandenburg: ICE rammt Auto an Bahnübergang - zwei Tote",
-      "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html",
-      "category": "Tagesschau",
-      "excerpt": "Bei einem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg sind zwei Menschen ums Leben gekommen. Im Zug sei niemand verletzt worden, so die Polizei. Die wichtige Strecke ist bis auf Weiteres gesperrt.",
-      "source": "Tagesschau",
-      "date": "2026-12-19T07:14:04+01:00",
-      "featured": false
-    },
-    {
-      "id": "ea7346122472",
-      "title": "\"Wir sind nicht dumm\": Trump droht Südkorea wegen Handelsstreit mit Truppenabzug",
-      "url": "https://www.derstandard.at/story/3000000355115/wir-sind-nicht-dumm-trump-droht-s252dkorea-mit-truppenabzug?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Der US-Präsident hatte die jährliche Militärübung Südkoreas mit den USA im Sommer deutlich kleiner ausfallen lassen. Als Grund nannte er seine gute Beziehung zu Nordkoreas Kim",
-      "source": "Der Standard",
-      "date": "2026-12-19T07:08:04+00:00",
-      "featured": false
-    },
-    {
-      "id": "e42c46ebaaf6",
-      "title": "Elf Tote in Ecuador nach heftigen Überschwemmungen",
-      "url": "https://www.derstandard.at/story/3000000355113/elf-tote-in-ecuador-nach-heftigen-220berschwemmungen?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Zwölf Personen werden in San Vicente vermisst. Wegen schwieriger Wetterbedingungen musste die Suche am Freitag unterbrochen werden",
-      "source": "Der Standard",
-      "date": "2026-12-19T07:02:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "2eb5459ac308",
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "category": "El Niño southern oscillation",
-      "excerpt": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in ParaguayA landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly under the grip of a historic El Niño.The climate phenomenon, in which the eastern Pacific warms every few years, occurs naturally, but this year is at its strongest in decades and possibly centuries, causing devastating floods in some areas and severe droughts, record heat and wildfires in others. Continue reading...",
-      "source": "The Guardian",
-      "date": "2026-12-19T06:49:56+00:00",
-      "featured": false
-    },
-    {
-      "id": "55705615ffa5",
-      "title": "US-Regierung bringt Waffenlieferungen für Israel auf Weg – trotz Widerstand der Demokraten",
-      "url": "https://www.derstandard.at/story/3000000355114/us-regierung-bringt-waffenlieferungen-f252r-israel-auf-weg?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Das Paket umfasst laut einem Bericht der \"New York Times\" unter anderem Zehntausende schwere Bomben und Ausrüstung für Luftangriffe",
-      "source": "Der Standard",
-      "date": "2026-12-19T06:49:37+00:00",
-      "featured": false
-    },
-    {
-      "id": "d741dd8ce1f2",
-      "title": "Bericht: US-Luftfahrtbehörde will Aufgaben von Fluglotsen an KI übertragen",
-      "url": "https://www.derstandard.at/story/3000000355111/bericht-us-luftfahrtbeh246rde-will-aufgaben-von-fluglotsen-an-ki-252bertragen?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Laut dem stellvertretenden Leiter der FAA-Flugverkehrsabteilung soll die KI Flugzeuge in großen Höhen selbstständig dirigieren, Menschen würden Abläufe nur in \"Ausnahmefällen\" kontrollieren",
-      "source": "Der Standard",
-      "date": "2026-12-19T06:34:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "1bd2797b3990",
-      "title": "Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
-      "url": "https://www.derstandard.at/jetzt/livebericht/3000000355098/b?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Die über die Feiertage vereinbarten Feuerpausen bieten laut Selenskyj eine Chance für eine dauerhafte Waffenruhe. Die Ukraine hat erneut die russische Brücke zur Krim angegriffen",
-      "source": "Der Standard",
-      "date": "2026-12-19T06:22:28+00:00",
-      "featured": false
-    },
-    {
-      "id": "d5bebde275b8",
-      "title": "British man deported from Sweden ended up sleeping rough in UK",
-      "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
-      "category": "Brexit",
-      "excerpt": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and homeA 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home.Although born in Britain, Charles, an only child with no children himself, does not have family in the UK and had no home to go to when he was expelled from Sweden, where he had lived for almost 10 years. Continue reading...",
-      "source": "The Guardian",
-      "date": "2026-12-19T06:00:29+00:00",
+      "date": "2026-12-20T07:00:02+00:00",
       "featured": false
     }
   ],
   "finance": [
+    {
+      "id": "d5354a9af1be",
+      "title": "Iran bans sale of GTA 6 over violence and nudity",
+      "url": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+      "source": "BBC Business",
+      "date": "2026-12-20T09:37:08+00:00",
+      "featured": false
+    },
+    {
+      "id": "23764202d448",
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "url": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "Developers have scheduled two upgrades for the Hegótá fork next year",
+      "source": "Cointelegraph",
+      "date": "2026-12-20T09:05:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "d5b1e7b86f92",
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
+      "source": "Cointelegraph",
+      "date": "2026-12-20T07:43:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "9f9891b53beb",
+      "title": "BBQ was used to heat home, fire service says",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+      "source": "BBC Business",
+      "date": "2026-12-20T07:40:58+00:00",
+      "featured": false
+    },
+    {
+      "id": "0c7bbbe9a709",
+      "title": "The food banks relieving Christmas anxiety",
+      "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+      "source": "BBC Business",
+      "date": "2026-12-20T06:47:12+00:00",
+      "featured": false
+    },
+    {
+      "id": "cdd3782e132a",
+      "title": "I asked an AI bot to make my phone calls. Here's what happened",
+      "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+      "source": "BBC Business",
+      "date": "2026-12-20T00:40:33+00:00",
+      "featured": false
+    },
+    {
+      "id": "5d71e734e0bc",
+      "title": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+      "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+      "category": "Movies",
+      "excerpt": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
+      "source": "NYT Business",
+      "date": "2026-12-19T21:40:28+00:00",
+      "featured": false
+    },
+    {
+      "id": "8797a63bc637",
+      "title": "‘Avengers: Doomsday’ Heads for a Box Office Record Despite Poor Reviews",
+      "url": "https://www.nytimes.com/2026/12/19/business/media/avengers-doomsday-dune-part-three-box-office.html",
+      "category": "Box Office Sales",
+      "excerpt": "The Marvel movie was on pace to collect $380 million in North America. “Dune: Part Three” was headed for a blockbuster $80 million debut of its own.",
+      "source": "NYT Business",
+      "date": "2026-12-19T21:38:35+00:00",
+      "featured": false
+    },
+    {
+      "id": "886aeb965e0c",
+      "title": "Holiday Catalogs Don’t Have Prices. Why?",
+      "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+      "category": "Personal Finances",
+      "excerpt": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+      "source": "NYT Business",
+      "date": "2026-12-19T19:20:42+00:00",
+      "featured": false
+    },
+    {
+      "id": "52ffdf232488",
+      "title": "A Record El Niño Is Here, and It’s Disrupting Global Markets",
+      "url": "https://www.nytimes.com/2026/12/19/business/dealbook/el-nino-economy-business.html",
+      "category": "El Nino Southern Oscillation",
+      "excerpt": "The effects of the climate pattern will continue rippling through the economy well into the new year.",
+      "source": "NYT Business",
+      "date": "2026-12-19T13:00:05+00:00",
+      "featured": false
+    },
+    {
+      "id": "e9a58c00cb6a",
+      "title": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+      "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+      "category": "Movies",
+      "excerpt": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
+      "source": "NYT Business",
+      "date": "2026-12-19T10:02:02+00:00",
+      "featured": false
+    },
+    {
+      "id": "d0e83d280831",
+      "title": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
+      "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
+      "category": "Toys",
+      "excerpt": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.",
+      "source": "NYT Business",
+      "date": "2026-12-19T10:01:35+00:00",
+      "featured": false
+    },
+    {
+      "id": "28f09ae35345",
+      "title": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
+      "url": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
+      "category": "Lingerie and Underwear",
+      "excerpt": "Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.",
+      "source": "NYT Business",
+      "date": "2026-12-19T10:00:12+00:00",
+      "featured": false
+    },
     {
       "id": "eb60d765d5e2",
       "title": "Late Christmas shopping surge 'essential' says retail association",
@@ -1892,6 +2022,16 @@
       "featured": false
     },
     {
+      "id": "18404ebf2eb7",
+      "title": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here’s What Really Happened.",
+      "url": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
+      "category": "Colossal Biosciences Inc",
+      "excerpt": "Colossal Biosciences, a $10 billion start-up, says it can solve the planet’s extinction crisis. But the animals it engineered as proof weren’t what the company claimed.",
+      "source": "NYT Business",
+      "date": "2026-12-18T22:19:43+00:00",
+      "featured": false
+    },
+    {
       "id": "ac0696969623",
       "title": "Binance restricts KuCoin transactions following EU sanctions",
       "url": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1922,6 +2062,16 @@
       "featured": false
     },
     {
+      "id": "aaa437a66c97",
+      "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
+      "url": "https://www.nytimes.com/2026/12/18/business/ai-interest-rates-stock-market-2027.html",
+      "category": "Stocks and Bonds",
+      "excerpt": "Wall Street bulls are counting on A.I. to pull the stock market higher in 2027. But rising interest rates — and investor worries about A.I. — could derail a rally.",
+      "source": "NYT Business",
+      "date": "2026-12-18T21:26:28+00:00",
+      "featured": false
+    },
+    {
       "id": "902043340f42",
       "title": "Gas bills to rise by £237 a year from January",
       "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
@@ -1930,165 +2080,15 @@
       "source": "BBC Business",
       "date": "2026-12-18T21:26:25+00:00",
       "featured": false
-    },
-    {
-      "id": "4b7a36a16569",
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "url": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-      "source": "Cointelegraph",
-      "date": "2026-12-18T21:09:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "cb36af4952e1",
-      "title": "Fed Vote on Bank Rules Shows Trump’s Influence",
-      "url": "https://www.nytimes.com/2026/12/18/business/fed-bank-rules-trump-influence.html",
-      "category": "Federal Reserve System",
-      "excerpt": "A divisive Federal Reserve vote to ease capital requirements for big banks highlighted the implications of an executive branch with more influence over rule-making.",
-      "source": "NYT Business",
-      "date": "2026-12-18T20:49:02+00:00",
-      "featured": false
-    },
-    {
-      "id": "26d5586af07f",
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "url": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-      "source": "Cointelegraph",
-      "date": "2026-12-18T20:49:01+00:00",
-      "featured": false
-    },
-    {
-      "id": "cc4263db29bb",
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "url": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "The decision marks the second instance of regulatory relief involving tokenized securities this week, following a similar move involving asset manager WisdomTree.",
-      "source": "Cointelegraph",
-      "date": "2026-12-18T20:42:03+00:00",
-      "featured": false
-    },
-    {
-      "id": "68377d305f8a",
-      "title": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
-      "url": "https://www.nytimes.com/2026/12/18/movies/avengers-doomsday-dune-part-three-dunesday-release.html",
-      "category": "Movies",
-      "excerpt": "The simultaneous release of two megawatt films, “Avengers: Doomsday” and “Dune: Part Three,” has rivaled the fever of “Barbenheimer” — and will likely out-earn it.",
-      "source": "NYT Business",
-      "date": "2026-12-18T20:36:27+00:00",
-      "featured": false
-    },
-    {
-      "id": "5dc47561bc70",
-      "title": "Warby Parker’s Next Big Bet: Smart Glasses",
-      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/warby-parker-smart-glasses.html",
-      "category": "Wearable Computing",
-      "excerpt": "The eyewear brand has started shipping smart glasses powered by Google software, the latest shift for the company.",
-      "source": "NYT Business",
-      "date": "2026-12-18T19:25:28+00:00",
-      "featured": false
-    },
-    {
-      "id": "dd9d445df403",
-      "title": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
-      "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
-      "category": "Lutnick, Howard W",
-      "excerpt": "Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.",
-      "source": "NYT Business",
-      "date": "2026-12-18T18:57:06+00:00",
-      "featured": false
-    },
-    {
-      "id": "9e90d68f48b5",
-      "title": "Two Years After Brian Thompson’s Killing, UnitedHealthcare Remains a Target of Consumer Outrage",
-      "url": "https://www.nytimes.com/2026/12/18/nyregion/unitedhealthcare-cost-mangione-thompson.html",
-      "category": "Health Insurance and Managed Care",
-      "excerpt": "Rising health care costs and delays in coverage for medical care have kept a spotlight on the insurance conglomerate.",
-      "source": "NYT Business",
-      "date": "2026-12-18T18:13:57+00:00",
-      "featured": false
-    },
-    {
-      "id": "86389e209295",
-      "title": "Who Should Have Stopped Nvidia Chips From Reaching China?",
-      "url": "https://www.nytimes.com/video/business/100000011350267/who-should-have-stopped-nvidia-chips-from-reaching-china.html",
-      "category": "United States Politics and Government",
-      "excerpt": "At a heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains.",
-      "source": "NYT Business",
-      "date": "2026-12-18T17:42:05+00:00",
-      "featured": false
-    },
-    {
-      "id": "a2bdada76828",
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Markets",
-      "excerpt": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995.",
-      "source": "Cointelegraph",
-      "date": "2026-12-18T17:40:44+00:00",
-      "featured": false
-    },
-    {
-      "id": "0be696695573",
-      "title": "How Carl Icahn’s $25 Billion Fortune Practically Vanished",
-      "url": "https://www.nytimes.com/2026/12/18/business/carl-icahn-fortune.html",
-      "category": "Icahn, Carl C",
-      "excerpt": "His bets against the stock market and oil prices, as well as a tangle of personal loans, have depleted his investment empire.",
-      "source": "NYT Business",
-      "date": "2026-12-18T15:40:40+00:00",
-      "featured": false
-    },
-    {
-      "id": "a9471c3bca31",
-      "title": "Bitget secures Dubai license for spot and margin crypto trading",
-      "url": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Bitget plans to offer eligible UAE residents margin trading with up to 5x leverage once it receives the necessary operational approval.",
-      "source": "Cointelegraph",
-      "date": "2026-12-18T14:35:31+00:00",
-      "featured": false
-    },
-    {
-      "id": "9f8235163478",
-      "title": "The Deadline to Spend Your F.S.A. Money May Be Looming",
-      "url": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
-      "category": "Health Insurance and Managed Care",
-      "excerpt": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
-      "source": "NYT Business",
-      "date": "2026-12-18T14:00:04+00:00",
-      "featured": false
-    },
-    {
-      "id": "3c4aa897c354",
-      "title": "World Liberty Financial agrees to pay $36.5K in Justin Sun legal costs",
-      "url": "https://cointelegraph.com/news/world-liberty-pay-365k-justin-sun-legal-fees?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "The Tron founder sought nearly $264,000 in sanctions after World Liberty Financial failed to disclose its ownership ties to the UAE.",
-      "source": "Cointelegraph",
-      "date": "2026-12-18T13:51:47+00:00",
-      "featured": false
-    },
-    {
-      "id": "8ad4cac9e0d5",
-      "title": "The Costs of Lutnick’s Blame-Game Defense",
-      "url": "https://www.nytimes.com/2026/12/18/business/dealbook/lutnick-senate-testimony-blame.html",
-      "category": "internal-storyline-no",
-      "excerpt": "Commerce Secretary Howard Lutnick defiantly deflected blame in his Senate hearing on Thursday. Other Trump administration officials could take the heat.",
-      "source": "NYT Business",
-      "date": "2026-12-18T13:04:53+00:00",
-      "featured": false
     }
   ],
   "crypto": {
-    "btc_eur": 44031,
-    "btc_usd": 46996,
-    "btc_24h": 5.995152329812041,
-    "eth_eur": 1468.17,
-    "eth_usd": 1567.05,
-    "eth_24h": 10.078872155856827
+    "btc_eur": 43578,
+    "btc_usd": 46491,
+    "btc_24h": -0.941838923960737,
+    "eth_eur": 1452.95,
+    "eth_usd": 1550.08,
+    "eth_24h": -0.8891896786997435
   },
   "sport_articles": [
     {
@@ -2102,293 +2102,293 @@
       "featured": false
     },
     {
-      "id": "0061d447b418",
-      "title": "Doppelführung der Rettenegger-Brüder in Ramsau",
-      "url": "https://sport.orf.at/stories/3166459/",
-      "category": "Ski Nordisch",
+      "id": "3468c7d2ed49",
+      "title": "Gleirscher-Brüder in China auf dem Podest",
+      "url": "https://sport.orf.at/stories/3166505/",
+      "category": "Sport",
       "excerpt": "",
       "source": "ORF Sport",
-      "date": "2026-12-19T10:13:31+01:00",
+      "date": "2026-12-20T10:28:54+01:00",
       "featured": false
     },
     {
-      "id": "6072c612a6d8",
-      "title": "Erneut Probleme vor Rennen in Gröden und St. Moritz",
-      "url": "https://sport.orf.at/stories/3166457/",
+      "id": "279fab834061",
+      "title": "Millionenstrafe für Milwaukee nach Vertragstrick",
+      "url": "https://sport.orf.at/stories/3166503/",
+      "category": "Basketball",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-20T10:20:20+01:00",
+      "featured": false
+    },
+    {
+      "id": "39e41b1dec7c",
+      "title": "Seahawks feiern wichtigen Sieg im Play-off-Rennen",
+      "url": "https://sport.orf.at/stories/3166501/",
+      "category": "US-Sport",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-20T10:06:34+01:00",
+      "featured": false
+    },
+    {
+      "id": "7f9c340fc05a",
+      "title": "Picklum und Medina holen sich auf Hawaii WM-Titel",
+      "url": "https://sport.orf.at/stories/3166500/",
+      "category": "Sport",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-20T10:02:05+01:00",
+      "featured": false
+    },
+    {
+      "id": "e32fd9deb2b6",
+      "title": "Polizei stoppt Pogacar bei Rekordversuch",
+      "url": "https://sport.orf.at/stories/3166498/",
+      "category": "Radsport",
+      "excerpt": "Superstar Tadej Pogacar ist zum Abschluss seines Trainingslagers an der Costa Blanca von der spanischen Polizei gestoppt worden – weil er zu schnell am Berg war. Der Slowene unternahm mit seinem mexikanischen Teamkollegen Isaac del Toro den Versuch, seinen eigene Rekord bei der Auffahrt zum berühmten Coll de Rates aufzustellen und überschritt dabei das Tempolimit von 30 km/h an der gemessenen Stelle vermutlich deutlich.",
+      "source": "ORF Sport",
+      "date": "2026-12-20T09:50:16+01:00",
+      "featured": false
+    },
+    {
+      "id": "8eecd64c6ecc",
+      "title": "San Joses Jungstars auch gegen Canucks erfolgreich",
+      "url": "https://sport.orf.at/stories/3166499/",
+      "category": "Eishockey",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-20T09:36:48+01:00",
+      "featured": false
+    },
+    {
+      "id": "c304e75f3cb4",
+      "title": "Millionenstrafe für Milwaukee Bucks nach Vertragstrick in NBA",
+      "url": "https://www.derstandard.at/story/3000000355195/millionenstrafe-fuer-milwaukee-bucks-nach-vertragstrick-in-nba?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "NBA verhängte in Causa Trent Jr. 15-Millionen-Strafe, zudem kommt es zum Verlust zweier Erstrunden-Draft-Picks und einer Sperre für den General Manager",
+      "source": "Der Standard Sport",
+      "date": "2026-12-20T09:24:16+00:00",
+      "featured": false
+    },
+    {
+      "id": "de020cf85613",
+      "title": "San Joses Jungstars in NHL auch gegen Rossis Canucks erfolgreich",
+      "url": "https://www.derstandard.at/story/3000000355193/san-joses-jungstars-in-nhl-auch-gegen-rossis-canucks-erfolgreich?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Celebrini und Stenberg punkteten im zwölften NHL-Spiel in Folge und fügten dem Team um Rossi eine 1:2-Niederlage zu",
+      "source": "Der Standard Sport",
+      "date": "2026-12-20T09:13:55+00:00",
+      "featured": false
+    },
+    {
+      "id": "cf7e8a7d0ae6",
+      "title": "New Zealand declare to set up thrilling finish v Australia",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "source": "BBC Sport",
+      "date": "2026-12-20T09:05:24+00:00",
+      "featured": false
+    },
+    {
+      "id": "af62b7fd30c4",
+      "title": "Starker Regen gefährdet Herren-Riesentorlauf",
+      "url": "https://sport.orf.at/stories/3166494/",
       "category": "Ski Alpin",
       "excerpt": "",
       "source": "ORF Sport",
-      "date": "2026-12-19T09:54:09+01:00",
+      "date": "2026-12-20T09:04:26+01:00",
       "featured": false
     },
     {
-      "id": "c97cc2a1172b",
-      "title": "Steu/Kindl gewinnen Weltcup in Yanqing",
-      "url": "https://sport.orf.at/stories/3166456/",
-      "category": "Sport",
-      "excerpt": "Die Rodler Thomas Steu und Wolfgang Kindl haben am Samstag den Doppelsitzer-Bewerb beim Weltcup im Olympiaeiskanal im chinesischen Yanqing nach einem Tausendstelkrimi für sich entschieden und mit ihrem insgesamt siebenten Weltcup-Erfolg auch die Führung im Gesamtweltcup übernommen.",
-      "source": "ORF Sport",
-      "date": "2026-12-19T09:50:06+01:00",
-      "featured": false
-    },
-    {
-      "id": "6da2d8c78a55",
-      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
+      "id": "28034cb082b4",
+      "title": "From Achilles rupture to gold - Sawyers' remarkable comeback",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/c9vg2mmr4jg4o?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
+      "excerpt": "After completing her comeback from a career-threatening injury to win major medals this year, Jazmin Sawyers is targeting the Olympic podium at LA 2028.",
       "source": "BBC Sport",
-      "date": "2026-12-19T09:40:07+00:00",
+      "date": "2026-12-20T09:03:42+00:00",
       "featured": false
     },
     {
-      "id": "d97a3dd8f6a5",
-      "title": "Vancouver Whitecaps gewinnen mit Thomas Müller erstmals Titel in der Major League Soccer",
-      "url": "https://www.derstandard.at/story/3000000355127/vancouver-whitecaps-gewinnen-mit-thomas-mueller-erstmals-titel-in-der-major-league-soccer?ref=rss",
+      "id": "aa38a737d112",
+      "title": "Pogačar beim Training am Berg schneller als die Polizei erlaubt",
+      "url": "https://www.derstandard.at/story/3000000355183/pogacar-bam-berg-schneller-als-die-polizei-erlaubt?ref=rss",
       "category": "Der Standard Sport",
-      "excerpt": "Das kanadische Team setzte sich im Finale im heimischen BC Place vor Whitecaps-Rekordkulisse von 54.260 Zuschauern gegen New England Revolution knapp durch",
+      "excerpt": "UAE-Profi überschritt bei Saisonvorbereitung in Spanien Tempolimit und wurde von der Polizei gestoppt",
       "source": "Der Standard Sport",
-      "date": "2026-12-19T09:09:24+00:00",
+      "date": "2026-12-20T08:50:23+00:00",
       "featured": false
     },
     {
-      "id": "bc28a57fb828",
-      "title": "Steu/Kindl gewinnen Doppelsitzer-Weltcup in China",
-      "url": "https://sport.orf.at/stories/3166455/",
-      "category": "Sport",
-      "excerpt": "",
+      "id": "09ce848af1af",
+      "title": "Wetterchaos zwingt zu nächster Absage",
+      "url": "https://sport.orf.at/stories/3166493/",
+      "category": "SkiAlpin:Damen",
+      "excerpt": "Erneut schlechte Nachrichten aus St. Moritz – auch der für Sonntag geplante Riesentorlauf der Damen ist abgesagt worden. Starker Schneefall und Wind würden die Durchführung des Rennens unmöglich machen, teilte der internationale Skiverband (FIS) am Sonntagmorgen mit. Schon der Super-G am Samstag war im WM-Ort von 2017 abgesagt worden.",
       "source": "ORF Sport",
-      "date": "2026-12-19T08:51:43+01:00",
+      "date": "2026-12-20T08:33:31+01:00",
       "featured": false
     },
     {
-      "id": "8fb7671113c1",
-      "title": "Pöltl bei Sieg von Toronto verletzt out",
-      "url": "https://sport.orf.at/stories/3166448/",
-      "category": "Basketball",
-      "excerpt": "Jakob Pöltl hat sich am Freitag (Ortszeit) beim 115:112 der Toronto Raptors gegen die Golden State Warriors in der National Basketball Association (NBA) eine Zerrung der Bauchmuskulatur zugezogen. Für den 2,13 Meter großen Center war die Partie damit bereits zur Halbzeit zu Ende. Bis dahin hatte der zuletzt in starker Form spielende 31-jährige Wiener acht Punkte, fünf Rebounds und je einen Steal sowie Block gesammelt. Er war 15:15 Minuten auf dem Parkett dabei.",
-      "source": "ORF Sport",
-      "date": "2026-12-19T08:31:14+01:00",
-      "featured": false
-    },
-    {
-      "id": "5a1ad67dc5b8",
-      "title": "Pöltl verletzt sich bei Sieg Torontos gegen Golden State",
-      "url": "https://www.derstandard.at/story/3000000355123/poeltl-verletzt-sich-bei-sieg-torontos-gegen-golden-state?ref=rss",
+      "id": "b833702078db",
+      "title": "Auch Riesentorlauf der Frauen in St. Moritz abgesagt",
+      "url": "https://www.derstandard.at/story/3000000355180/auch-riesentorlauf-der-frauen-in-st-moritz-abgesagt?ref=rss",
       "category": "Der Standard Sport",
-      "excerpt": "Für den Center war die Partie damit bereits zur Halbzeit zu Ende. Bis dahin hatte er acht Punkte und fünf Rebounds erzielt",
+      "excerpt": "Damit konnte nur eines der drei geplanten Rennen im Oberengadin stattfinden",
       "source": "Der Standard Sport",
-      "date": "2026-12-19T08:28:16+00:00",
+      "date": "2026-12-20T08:32:00+00:00",
       "featured": false
     },
     {
-      "id": "36a7b4fa2374",
-      "title": "Vancouver Whitecaps holen MLS-Titel",
-      "url": "https://sport.orf.at/stories/3166449/",
-      "category": "Fußball",
+      "id": "e0486fb41d19",
+      "title": "Wu ends Higgins' home title hopes in last-frame thriller",
+      "url": "https://www.bbc.co.uk/sport/snooker/articles/cqn88lygmlneo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "John Higgins is unable to prevent an all-China final after being beaten 6-5 in a semi-final thriller by world champion Wu Yize at the Scottish Open.",
+      "source": "BBC Sport",
+      "date": "2026-12-20T08:30:43+00:00",
+      "featured": false
+    },
+    {
+      "id": "e3fdb5775ccb",
+      "title": "Damen-Riesentorlauf in St. Moritz abgesagt",
+      "url": "https://sport.orf.at/stories/3166492/",
+      "category": "SkiAlpin:Damen",
       "excerpt": "",
       "source": "ORF Sport",
-      "date": "2026-12-19T08:26:29+01:00",
+      "date": "2026-12-20T08:08:15+01:00",
       "featured": false
     },
     {
-      "id": "05f12f974385",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+      "id": "28869bcd5362",
+      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "excerpt": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides.",
       "source": "BBC Sport",
-      "date": "2026-12-19T07:39:44+00:00",
+      "date": "2026-12-20T07:45:20+00:00",
       "featured": false
     },
     {
-      "id": "df3d21f85f53",
-      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+      "id": "4dce622195cd",
+      "title": "Haney targets Garcia unification bout after Paro win",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/ckzddpp5g5jpo?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "excerpt": "Devin Haney says a welterweight unification bout with Ryan Garcia is the \"biggest fight in boxing\" after beating Liam Paro by unanimous decision in California.",
       "source": "BBC Sport",
-      "date": "2026-12-19T07:34:41+00:00",
+      "date": "2026-12-20T07:20:44+00:00",
       "featured": false
     },
     {
-      "id": "d1ff384befd5",
-      "title": "Who am I? Plus today's other quizzes",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss",
+      "id": "d4901c01eb82",
+      "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "excerpt": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
       "source": "BBC Sport",
-      "date": "2026-12-19T06:30:52+00:00",
+      "date": "2026-12-20T06:37:35+00:00",
       "featured": false
     },
     {
-      "id": "923265ef1f7c",
-      "title": "How swimming is trying to catch the eye beyond the Olympics",
-      "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss",
+      "id": "a42bddc1592e",
+      "title": "The team established on Zoom with play-off dreams",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm4gng7prw11o?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
+      "excerpt": "After establishing a team during the Covid pandemic, the only northern club in PWR are sitting in third after winning three of their opening four matches.",
       "source": "BBC Sport",
-      "date": "2026-12-19T06:26:40+00:00",
+      "date": "2026-12-20T06:23:59+00:00",
       "featured": false
     },
     {
-      "id": "09270aa8a473",
-      "title": "The people in football with a mission to save lives",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss",
+      "id": "541ba38bc5aa",
+      "title": "'I don't bounce any more' - Whitaker still jumping at 71",
+      "url": "https://www.bbc.co.uk/sport/equestrian/articles/cxzd9d10qz27o?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "excerpt": "At 71, showjumping legend John Whitaker reflects on 50 years of competing at the London International Horse Show and explains why retirement is not on his mind.",
       "source": "BBC Sport",
-      "date": "2026-12-19T06:18:18+00:00",
+      "date": "2026-12-20T06:08:12+00:00",
       "featured": false
     },
     {
-      "id": "78c5867f004b",
-      "title": "Sudan will WM-Fixplatz 2030 aus humanitären Gründen",
-      "url": "https://sport.orf.at/stories/3166447/",
-      "category": "Fußball",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-18T23:09:24+01:00",
-      "featured": false
-    },
-    {
-      "id": "9e2686078483",
-      "title": "Russell leads Bath to record away win at Newcastle",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
-      "source": "BBC Sport",
-      "date": "2026-12-18T23:07:20+00:00",
-      "featured": false
-    },
-    {
-      "id": "c0e99b4e18c6",
-      "title": "Bayern geht mit Sieg in die Pause",
-      "url": "https://sport.orf.at/stories/3166446/",
-      "category": "Fußball",
-      "excerpt": "Der FC Bayern kann Weihnachten etwas entspannter feiern. Nach zuletzt zwei Niederlagen mit acht Gegentoren gingen die Münchner am Freitag ohne den verletzten Konrad Laimer nach einem dominanten Auftritt gegen Werder Bremen als 2:0-Heimsieger vom Platz und rückten zumindest vorübergehend bis auf einen Punkt an Spitzenreiter Borussia Dortmund heran. Der BVB ist am Samstag im Schlager der letzten Runde 2026 bei RB Leipzig gefordert.",
-      "source": "ORF Sport",
-      "date": "2026-12-18T22:59:30+01:00",
-      "featured": false
-    },
-    {
-      "id": "7f7adbba39b0",
-      "title": "World Darts Championship schedule and results",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-      "source": "BBC Sport",
-      "date": "2026-12-18T22:50:34+00:00",
-      "featured": false
-    },
-    {
-      "id": "d90c6d424f03",
-      "title": "Deutschland und Frankreich im Finale der Frauen-EM",
-      "url": "https://sport.orf.at/stories/3166445/",
-      "category": "Sport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-18T22:35:07+01:00",
-      "featured": false
-    },
-    {
-      "id": "40daae559947",
-      "title": "Fivers nach Sieg über Graz kurz vor Winterkrone",
-      "url": "https://sport.orf.at/stories/3166444/",
-      "category": "Sport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-18T22:32:46+01:00",
-      "featured": false
-    },
-    {
-      "id": "439bb11ee427",
-      "title": "Eight-try Ulster thrash Ospreys in Belfast",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwy7r7kjvlxvo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Ulster cruise to a third consecutive win in all competitions as they ran in eight tries in a hugely impressive bonus-point win over Ospreys in Belfast.",
-      "source": "BBC Sport",
-      "date": "2026-12-18T22:07:28+00:00",
-      "featured": false
-    },
-    {
-      "id": "8a084fabf3c6",
-      "title": "Munster grind out win against determined Scarlets",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c6qx5x8229jdo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Munster extend their winning streak over Scarlets to nine matches by grinding out a 10-0 win in appalling Cork conditions.",
-      "source": "BBC Sport",
-      "date": "2026-12-18T21:59:15+00:00",
-      "featured": false
-    },
-    {
-      "id": "534974947732",
-      "title": "Salzburg holt ersten Saisonsieg gegen Linz",
-      "url": "https://sport.orf.at/stories/3166437/",
-      "category": "Eishockey",
-      "excerpt": "Red Bull Salzburg hat in der win2day ICE Hockey League im dritten Saisonduell mit den Steinbach Black Wings Linz den ersten Sieg gefeiert. Die „Bullen“ setzten sich am Freitag daheim mit 4:1 durch. Dank der Schützenhilfe baute der HC Bozen Südtirol Alperia seine Tabellenführung vor den Oberösterreichern aus. Die Italiener gewannen beim EC iDM Wärmepumpen VSV mit 5:2.",
-      "source": "ORF Sport",
-      "date": "2026-12-18T21:54:16+01:00",
-      "featured": false
-    },
-    {
-      "id": "c0dac59b9bd7",
-      "title": "FC Bayern sorgt mit Sieg gegen Bremen für Weihnachtsruhe",
-      "url": "https://www.derstandard.at/story/3000000355109/fc-bayern-s?ref=rss",
+      "id": "d35ddab1b2a5",
+      "title": "Blindschach oder die Angst vor dem Wahnsinn",
+      "url": "https://www.derstandard.at/story/3000000355142/blindschach-oder-die-angst-vor-dem-wahnsinn?ref=rss",
       "category": "Der Standard Sport",
-      "excerpt": "Der Rekordmeister gewann ohne den verletzten Konrad Laimer verdient gegen Werder und bleibt damit in Schlagdistanz zur Tabellenspitze",
+      "excerpt": "Bis heute beeindruckt das Schachspiel ohne Brett staunende Laien wie kaum etwas sonst. Dabei ist es eigentlich gar nicht so schwer",
       "source": "Der Standard Sport",
-      "date": "2026-12-18T21:51:30+00:00",
+      "date": "2026-12-20T05:00:00+00:00",
       "featured": false
     },
     {
-      "id": "f7d93bf34bbf",
-      "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss",
+      "id": "b30a8d359a95",
+      "title": "Reynolds chat inspires Kabore's first Wrexham goal",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8p3v3p5ln52o?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
+      "excerpt": "Former Manchester City wing-back Issa Kabore reveals he spoke with co-owner Ryan Reynolds before and after Wrexham's 2-1 win over QPR.",
       "source": "BBC Sport",
-      "date": "2026-12-18T21:46:09+00:00",
+      "date": "2026-12-20T04:40:20+00:00",
       "featured": false
     },
     {
-      "id": "48c80702aa00",
-      "title": "St. Pölten beendet gegen Sokol/Post Negativlauf",
-      "url": "https://sport.orf.at/stories/3166443/",
-      "category": "Sport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-18T21:21:22+01:00",
-      "featured": false
-    },
-    {
-      "id": "880a19c161d6",
-      "title": "Black Wings Linz verlieren in Salzburg, KAC siegt in Innsbruck",
-      "url": "https://www.derstandard.at/story/3000000355108/black-wings-linz-verlieren-in-salzburg-kac-siegt-in-innsbruck?ref=rss",
-      "category": "Der Standard Sport",
-      "excerpt": "HCB Südtirol gewinnt in Villach und baut Führung in der ICE-Eishockeyliga aus",
-      "source": "Der Standard Sport",
-      "date": "2026-12-18T21:20:25+00:00",
-      "featured": false
-    },
-    {
-      "id": "bf8647c32cb3",
-      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
+      "id": "cc5ab1335177",
+      "title": "India's Kumar extends Asia record as Aspinall shines",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+      "excerpt": "India's Nitin Kumar upsets Mike De Dekker to extend a record winning return for Asian darts at the World Championship, where Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman in the field.",
       "source": "BBC Sport",
-      "date": "2026-12-18T21:17:26+00:00",
+      "date": "2026-12-20T00:22:01+00:00",
       "featured": false
     },
     {
-      "id": "715e2baaceaa",
-      "title": "Van Gerwen through and Coates beats Wright",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss",
+      "id": "8792e080796b",
+      "title": "Calvert-Lewin hitting his peak and getting better - Dublin",
+      "url": "https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo?at_medium=RSS&at_campaign=rss",
       "category": "BBC Sport",
-      "excerpt": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
+      "excerpt": "Match of the Day pundit Dion Dublin believes Dominic Calvert-Lewin is reaching the prime of his career, after the English striker scored twice in Leeds United's 3-0 win over Fulham in the Premier League.",
       "source": "BBC Sport",
-      "date": "2026-12-18T21:14:45+00:00",
+      "date": "2026-12-20T00:15:33+00:00",
+      "featured": false
+    },
+    {
+      "id": "31037cea0072",
+      "title": "'He's forcing it' - What went wrong with Donnarumma blunder?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Match of the Day pundits Dion Dublin and Joe Hart look at what led to the Manchester City goalkeeper Gianluigi Donnarumma gifting Hull City a goal in his side's 2-1 win in the Premier League.",
+      "source": "BBC Sport",
+      "date": "2026-12-20T00:01:47+00:00",
+      "featured": false
+    },
+    {
+      "id": "52ae4dc232ef",
+      "title": "Donnarumma slips up again to leave questions over Man City keeper",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Gianluigi Donnarumma's latest howler for Manchester City was met with sheer disbelief at Etihad Stadium on Saturday.",
+      "source": "BBC Sport",
+      "date": "2026-12-20T00:01:36+00:00",
+      "featured": false
+    },
+    {
+      "id": "a5c37ad6daef",
+      "title": "Could Valdimarsson have saved Barnes' free-kick?",
+      "url": "https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Match of the Day pundit Joe Hart explains why Hakon Valdimarsson struggled to save Harvey Barnes' freekick, having just come on after Caoimhin Kelleher's sending off in Brentford's defeat to Newcastle United.",
+      "source": "BBC Sport",
+      "date": "2026-12-20T00:01:33+00:00",
+      "featured": false
+    },
+    {
+      "id": "42282df73b6a",
+      "title": "Spurs crying out for a goalscorer - and a penalty",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive.",
+      "source": "BBC Sport",
+      "date": "2026-12-19T23:57:30+00:00",
       "featured": false
     }
   ],
@@ -2397,6 +2397,6 @@
     "date": "2026-11-16T12:14:02.916117+00:00"
   },
   "_meta": {
-    "last_updated": "2026-12-19T09:44:23.232511+00:00"
+    "last_updated": "2026-12-20T09:49:12.621225+00:00"
   }
 }
