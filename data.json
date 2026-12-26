@@ -1,69 +1,69 @@
 {
   "weather": {
-    "temp_current": 8.4,
-    "humidity": 75,
-    "wind": 12.7,
-    "temp_max": 9.0,
-    "temp_min": 5.0,
-    "precip": 0.1,
+    "temp_current": 7.7,
+    "humidity": 73,
+    "wind": 3.1,
+    "temp_max": 8.6,
+    "temp_min": 5.7,
+    "precip": 0.0,
     "description": "Bewölkt",
     "emoji": "☁️",
     "code": 3,
     "hourly": [
       {
         "hour": "06:00",
-        "temp": 6.9,
-        "code": 3,
-        "emoji": "☁️",
-        "precip": 28
+        "temp": 5.8,
+        "code": 2,
+        "emoji": "⛅",
+        "precip": 0
       },
       {
         "hour": "08:00",
-        "temp": 6.6,
-        "code": 1,
-        "emoji": "🌤️",
+        "temp": 5.8,
+        "code": 2,
+        "emoji": "⛅",
         "precip": 0
       },
       {
         "hour": "10:00",
-        "temp": 7.6,
-        "code": 3,
-        "emoji": "☁️",
+        "temp": 6.7,
+        "code": 2,
+        "emoji": "⛅",
         "precip": 0
       },
       {
         "hour": "12:00",
-        "temp": 8.4,
+        "temp": 8.0,
         "code": 3,
         "emoji": "☁️",
         "precip": 0
       },
       {
         "hour": "14:00",
-        "temp": 8.9,
+        "temp": 8.6,
         "code": 3,
         "emoji": "☁️",
         "precip": 0
       },
       {
         "hour": "16:00",
-        "temp": 8.7,
+        "temp": 8.4,
         "code": 3,
         "emoji": "☁️",
         "precip": 0
       },
       {
         "hour": "18:00",
-        "temp": 7.6,
-        "code": 1,
-        "emoji": "🌤️",
+        "temp": 7.2,
+        "code": 3,
+        "emoji": "☁️",
         "precip": 0
       },
       {
         "hour": "20:00",
-        "temp": 6.5,
-        "code": 0,
-        "emoji": "☀️",
+        "temp": 6.8,
+        "code": 3,
+        "emoji": "☁️",
         "precip": 0
       }
     ]
@@ -1350,253 +1350,253 @@
   ],
   "national": [
     {
-      "id": "07bdb7a23755",
-      "title": "Waffenruhe bleibt trotz Verstößen in Kraft",
-      "url": "https://orf.at/stories/3451999/",
-      "category": "Ausland",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-25T11:25:45+01:00",
-      "featured": false
-    },
-    {
-      "id": "2b456ed9c636",
-      "title": "Der Christtag, an dem George Michael starb",
-      "url": "https://orf.at/stories/3451406/",
-      "category": "Kultur",
-      "excerpt": "Vor genau zehn Jahren, am 25. Dezember 2016 kurz vor Mitternacht, haben sich die ersten Eilmeldungen gehäuft: Der britische Sänger George Michael ist tot. Er starb mit nur 53 Jahren in seinem Haus in Oxfordshire – und das ausgerechnet am britischen Weihnachtstag, dem Christtag in Österreich. Sein Schaffen ist untrennbar mit dem Klassiker „Last Christmas“ verbunden. Doch seine Karriere entwickelte sich anders, als man das zu Beginn der Boyband Wham! erwarten konnte.",
-      "source": "ORF",
-      "date": "2026-12-25T11:19:33+01:00",
-      "featured": false
-    },
-    {
-      "id": "1eab6676cef9",
-      "title": "Wellen reißen in der Bretagne zwei Menschen ins Meer",
-      "url": "https://orf.at/stories/3451996/",
+      "id": "7f93b1c8a255",
+      "title": "Starker Schneefall: Über 100 Flüge in Japan gestrichen",
+      "url": "https://orf.at/stories/3452059/",
       "category": "Chronik",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-25T11:03:47+01:00",
+      "date": "2026-12-26T11:18:20+01:00",
       "featured": false
     },
     {
-      "id": "02e0e6d032d0",
-      "title": "Winterstürme setzen USA zu Weihnachten zu",
-      "url": "https://orf.at/stories/3451988/",
-      "category": "Chronik",
-      "excerpt": "Überschwemmungen, Schneechaos, Stromausfälle: Winterstürme setzen den USA über die Weihnachtsfeiertage zu. Landesweit kam es am Donnerstag und Freitag inmitten des starken Reiseverkehrs zu Hunderten Verkehrsunfällen, Tausende Flüge waren verspätet, mehr als 700 mussten gestrichen werden. Die Wetterkarten spielten Warnungen in praktisch allen Farben.",
-      "source": "ORF",
-      "date": "2026-12-25T10:39:53+01:00",
-      "featured": false
-    },
-    {
-      "id": "6387b93c0c31",
-      "title": "Exportblockade: Europa droht der nächste Chip-Krieg mit den USA",
-      "url": "https://kurier.at/politik/ausland/usa-eu-bruessel-von-der-leyen-asml-nvidia-china/403215124",
-      "category": "Politik/Ausland",
-      "excerpt": "Neues Jahr, alte Sorgen. 2027 läuft für Maroš Šefčovič ganz ähnlich an wie das Vorjahr, mit einem eiligen Trip nach Washington. Der erfahrene EU-Handelskommissar muss schon kurz nach Neujahr Kontakt mit US-Handelsminister Howard Lutnick, aber auch mit dem US-Kongress aufnehmen. Denn schon wieder steht eine direkt an Brüssel gerichtete Drohung aus den USA im Raum: Eine Exportblockade für Hochleistungs-Computerchips aus den USA. Bauteile also, die für Europas ohnehin schwächelnde Industrie unverzichtbar sind und etwa in der Autoindustrie oder im Maschinenbau die Bänder stillstehen lassen könnten.Der US-Kongress dreht wieder auf Kollisionskurs mit ChinaDas Gesetzespaket, das der US-Kongress gerade verabschiedet hat, verschärft erneut den Kurs gegenüber China, vor allem im Bereich der High-Tec",
-      "source": "Kurier",
-      "date": "2026-12-25T10:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "7e9abf3c7070",
-      "title": "Schneefall und Wind: Wo jetzt Lawinen drohen",
-      "url": "https://kurier.at/chronik/oesterreich/schnee-wind-lawinengefahr-bundeslaender-gestiegen/403215448",
-      "category": "Chronik/Österreich",
-      "excerpt": "Schneefall und Wind haben die Lawinengefahr in den Bergen Österreichs stark ansteigen lassen: In Tirol, weiten Teilen Osttirols und Salzburgs sowie in manchen Regionen der Steiermark, Kärntens und Oberösterreichs herrschte am Freitag in höheren Lagen Warnstufe 4 (hoch) auf der fünfstufigen Gefahrenskala. Das kann zu spontanen Lawinenabgängen führen. In tieferen Lagen und in den Randbereichen der Gebirge lag Stufe 3 (erheblich) vor.Nach bis zu 25 Zentimetern Neuschnee zu Weihnachten herrschte am Christtag praktisch in ganz Nord- und Osttirol Lawinenwarnstufe 4 (groß). Ausgenommen war lediglich die Südspitze Osttirols, dort galt Stufe 3. Die große Lawinengefahr war oberhalb von 1.800 Metern Seehöhe gegeben. Es seien zahlreiche spontane Lawinenabgänge zu erwarten, vereinzelt auch sehr große, ",
-      "source": "Kurier",
-      "date": "2026-12-25T10:21:47+00:00",
-      "featured": false
-    },
-    {
-      "id": "c5f50732672f",
-      "title": "Russland nimmt Krim-Brücke nach Angriffen wieder in Teilbetrieb",
-      "url": "https://orf.at/stories/3451990/",
+      "id": "3c569210c7a9",
+      "title": "Demos für Ex-Machthaberin Hasina in Bangladesch",
+      "url": "https://orf.at/stories/3452058/",
       "category": "Ausland",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-25T10:05:06+01:00",
+      "date": "2026-12-26T11:13:03+01:00",
       "featured": false
     },
     {
-      "id": "e68e41ca5516",
-      "title": "Die IT:U sprengt  sich selbst in die Luft",
-      "url": "https://kurier.at/chronik/oberoesterreich/die-itu-sprengt-sich-selbst-in-die-luft/403215447",
-      "category": "PLUS - Chronik/Oberösterreich",
-      "excerpt": "Eigentlich sollte die Bekanntgabe des neuen Standorts der Digitaluniversität IT:U im fünften Jahr ihrer Gründung Jubel auslösen. Das tut sie aber nicht, man nimmt das zur Kenntnis. Der Standort im ehemaligen kika-Verkaufsladen neben dem PRO-Kauf in Linz-Urfahr ist nicht besonders prickelnd.Aber nach dem Motto, lieber den Spatz in der Hand als die Taube am Dach, nimmt man, was man bekommt.Überschattet wird das positive Momentum von Internas der Universität, die nun öffentlich wurden. Nur ein minimaler Prozentsatz der 160 Studenten, für die 29 Professoren zur Verfügung stehen, kommt aus Österreich oder der EU. Der Großteil stammt aus Drittstaaten, so manchen von ihnen fehlen die Vorkenntnisse. Einige verschwinden, nachdem sie das Visum erhalten haben. Kündigungen und Abfindungen wurden großz",
+      "id": "0a416188c361",
+      "title": "DR Kongo: Bereits 7.000 Tote durch Ebola-Ausbruch",
+      "url": "https://orf.at/stories/3452057/",
+      "category": "Gesundheit",
+      "excerpt": "",
+      "source": "ORF",
+      "date": "2026-12-26T11:00:38+01:00",
+      "featured": false
+    },
+    {
+      "id": "933f5a6fdc33",
+      "title": "Tote und Verletzte nach Angriff auf Kiew",
+      "url": "https://orf.at/stories/3452052/",
+      "category": "Ausland",
+      "excerpt": "Russland hat die Ukraine nach Ablauf der 48-stündigen Weihnachtswaffenruhe in der Nacht auf Samstag mit neuen Angriffen überzogen. In der Hauptstadt Kiew wurde nach Behördenangaben eine Person bei einem Raketenangriff getötet. Mindestens 13 weitere seien verletzt worden, hieß es. Im Stadtgebiet kam es zu Stromausfällen.",
+      "source": "ORF",
+      "date": "2026-12-26T10:31:06+01:00",
+      "featured": false
+    },
+    {
+      "id": "31fb395d2815",
+      "title": "Schönste Bibliothek der Welt steht in Wien: So umgehen Sie den Ansturm",
+      "url": "https://kurier.at/chronik/wien/wien-museum-prunksal-bibliothek-ranking/403215265",
+      "category": "PLUS - Chronik/Wien",
+      "excerpt": "Gibt es etwas Schöneres als Bibliotheken? Der Geruch von alten Büchern, das Gefühl, inmitten unendlichen Wissens zu stehen, umgeben vom Hauch vergangener Zeiten und von Gedanken unzähliger Menschen. Und das oft auch eingebettet in ein spektakuläres Ambiente.Ein besonders sehenswertes Exemplar steht in Wien. Der Prunksaal der Nationalbibliothek wurde vom Reiseportal „Worth a Journey“ auf Platz 1 der 100 schönsten Bibliotheken gewählt – und das weltweit.Mit dem Ruhm kommen aber natürlich auch die Gäste, gerade in den Weihnachtsferien ist mit einem erhöhten Touristenaufkommen zu rechnen. Als Wienerin oder Wiener sollte man also erst ab Mitte Jänner den Ausflug in den Prunksaal wagen. Die Museen der Nationalbibliothek haben aber zahlreiche andere Highlights anzubieten. „Ich möchte die Wienerin",
       "source": "Kurier",
-      "date": "2026-12-25T10:03:41+00:00",
+      "date": "2026-12-26T10:00:00+00:00",
       "featured": false
     },
     {
-      "id": "1faa05305f4b",
-      "title": "Auf diese Bücher würde Eva Rossmann nie verzichten",
-      "url": "https://kurier.at/freizeit/zeitgeist/eva-rossmann-buecher-krimi-boell-italien-maraini-bestseller/403215062",
-      "category": "PLUS - Freizeit/Zeitgeist",
-      "excerpt": "In ihrem aktuellen Roman „Licht brennt“ lässt die Doyenne des heimischen Krimis einen ihrer persönlichen Lieblingsautoren, den großen Umberto Eco, eine wichtige Nebenrolle spielen. Denn Rossmanns Buch ist mehr als ein Krimi – es ist eine Liebeserklärung an die Welt der Bücher.Und so wundert man sich auch nicht, dass bei ihr zuhause praktisch an jeder zur Verfügung stehenden Wand ein Bücherregal steht. „Nachdem mein Mann Ernest und ich vor über 30 Jahren zusammengezogen sind, hat sich die Bibliothek verdoppelt und ist seither ständig weiter gewachsen. 15 Meter sind es derzeit etwa, aufgeteilt auf verschiedene Räume.“Hat die Autorin auch all diese Bücher gelesen?„Nein“, sagt sie lachend, „aber da halte ich es mit Umberto Eco. Auf die Frage, ob er alle seine Bücher gelesen habe, sagte er sinn",
-      "source": "Kurier",
-      "date": "2026-12-25T10:00:00+00:00",
+      "id": "8d5f1f93c6c8",
+      "title": "543 Anzeigen nach dem Verhüllungsverbot in Wien seit 2020",
+      "url": "https://www.diepresse.com/41577634/543-anzeigen-nach-dem-verhuellungsverbot-in-wien-seit-2020",
+      "category": "Die Presse",
+      "excerpt": "Das sogenannte Anti-Gesichtsverhüllungsgesetz, früher auch oft Burka-Verbot genannt, gilt in Österreich seit Herbst 2017. Der Zahl der Anzeigen lag heuer deutlich niedriger als zuletzt.",
+      "source": "Die Presse",
+      "date": "2026-12-26T09:47:45+00:00",
       "featured": false
     },
     {
-      "id": "005afb534c7a",
-      "title": "Ukraine: Vereinzelt Luftalarm trotz Waffenruhe",
-      "url": "https://kurier.at/politik/ausland/ukraine-krieg-luftalarm-waffenruhe-weihnachten/403215446",
-      "category": "Politik/Ausland",
-      "excerpt": "Trotz einer Waffenruhe über Weihnachten hat es in der Ukraine in der Nacht auf Freitag vereinzelt Luftalarm gegeben. Betroffen waren laut der offiziellen Warn-App mehrere Regionen im Süden und Osten des von Russland angegriffenen Landes, darunter Mykolajiw, Teile von Dnipropetrowsk und die teilweise von Russland besetzten Gebiete Donezk und Saporischschja. Dabei handelte es sich um Warnungen der Stufe Gelb, die gewöhnlich feindliche Drohnenangriffe ankündigt.Bei der höheren Warnstufe Rot drohen etwa Raketenangriffe. Seit Donnerstag gilt zwischen Russland und der Ukraine die erste von drei begrenzten Waffenruhen zum Jahreswechsel. Die jeweils zweitägigen Feuerpausen wurden von den USA vermittelt. Die nächsten Pausen sollen am 31. Dezember/1. Jänner über Neujahr sowie am 6./7. Jänner für das",
-      "source": "Kurier",
-      "date": "2026-12-25T09:49:54+00:00",
-      "featured": false
-    },
-    {
-      "id": "25650e7d67cc",
-      "title": "220 Millionen Dollar: NBA-Star der New York Knicks vor Mega-Vertrag",
-      "url": "https://kurier.at/sport/basketball-karl-anthony-towns-nba-knicks-vertrag/403215444",
-      "category": "Sport",
-      "excerpt": "Kurz vor Weihnachten darf sich Basketball-Star Karl-Anthony Towns von den New York Knicks offenbar über einen neuen, mit 220 Millionen Dollar (206 Mio. Euro) dotierten Vertrag freuen. Der Meister der nordamerikanischen Liga NBA und der Center hätten sich geeinigt, berichtete der Sender ESPN unter Berufung auf die Agentin des 31-Jährigen. Das neue Arbeitspapier soll für vier Jahre bis 2031 gelten.Eine offizielle Bestätigung des Clubs liegt noch nicht vor, aber auch andere Medien berichteten von dem Mega-Deal, dem ein monatelanges Tauziehen vorangegangen war. Towns wollte demnach schon nach dem Gewinn der Meisterschaft im Sommer verlängern. Den Berichten zufolge verzichtet er nun sogar auf rund 50 Millionen Dollar. Das gibt den Knicks finanziellen Spielraum.Der Titelverteidiger ist in dieser",
-      "source": "Kurier",
-      "date": "2026-12-25T09:37:12+00:00",
-      "featured": false
-    },
-    {
-      "id": "426ffbe0c348",
-      "title": "Wenn jemand am Christbaum fehlt: Was Trauernden helfen kann",
-      "url": "https://kurier.at/chronik/burgenland/weihnachten-trauer-sterntalerhof-trauerbegleitung-trauerbewaeltigung-burgenland/403215399",
-      "category": "PLUS - Chronik/Burgenland",
-      "excerpt": "Von Doris Doppelhofer-Ahmovic„Ich wusste, ich schaffe Weihnachten nicht, wenn wir zu dritt unter dem Christbaum sitzen“, sagt Cornelia T. Die 46-Jährige spricht vom ersten Weihnachtsfest ohne ihren Mann. Ein Jahr zuvor war er am 24. Dezember noch einmal aus dem Spital nach Hause gekommen. Ihre beiden Kinder waren damals vier Jahre alt.„Sie haben sich sehr gefreut über den Papa, mehr als über den Christbaum. Es war aber auch sehr belastend, weil man das Gefühl hatte, es ist das letzte gemeinsame Weihnachten“, erzählt sie. Drei Tage später ist ihr Mann gestorben. Besonders schwer seien danach die Abende gewesen. „Am Tag ist man in seinem Trott drinnen. Wenn die Kinder dann geschlafen haben, war es still. Es war niemand da, mit dem man reden kann oder der etwas brauchte.“Miteinander sprechenD",
-      "source": "Kurier",
-      "date": "2026-12-25T09:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "c8b34037c6b8",
-      "title": "83,2 Millionen Euro für Burgenlands Gemeinden",
-      "url": "https://kurier.at/chronik/burgenland/burgenland-gemeinden-bedarfszuweisungen-finanzausgleich-doskozil-gemeindefinanzen/403215284",
-      "category": "PLUS - Chronik/Burgenland",
-      "excerpt": "Die burgenländischen Gemeinden haben 2026 insgesamt 83,2 Millionen Euro an Bedarfszuweisungen erhalten. Die rot-grüne Landesregierung hat nun die Auszahlung der zweiten Tranche beschlossen, teilte Landeshauptmann Hans Peter Doskozil (SPÖ) am Mittwoch in einer Aussendung mit.Rund 51,8 Millionen Euro kamen vom Bund, weitere 31,4 Millionen Euro steuerte das Land bei. Bereits im November waren acht Millionen Euro vorzeitig überwiesen worden, um die Liquidität der Gemeinden zu stärken und ihnen mehr Planungssicherheit zu geben.6,5 Millionen Euro für Sonderprojekte6,5 Millionen Euro stellt das Land für kommunale Sonderprojekte zur Verfügung. Die zusätzlichen Landesmittel sollen vor allem dort eingesetzt werden, wo reguläre Förderungen nicht ausreichen. Als Beispiele nannte Doskozil den Bildungsc",
-      "source": "Kurier",
-      "date": "2026-12-25T09:30:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "606862305d4f",
-      "title": "Am Heiligen Abend: Baum stürzte im Mühlviertel auf fahrendes Auto",
-      "url": "https://kurier.at/chronik/oberoesterreich/baum-muehlviertel-langenstein-auto-lenker/403215445",
-      "category": "Chronik/Oberösterreich",
-      "excerpt": "Ein umstürzender Baum hat am späten Donnerstagnachmittag auf der Donau Straße (B3) bei Langenstein (Bezirk Perg) das vorbeifahrende Auto eines 36-Jährigen getroffen. Der Wagen wurde schwer beschädigt, der Lenker kam jedoch unverletzt davon, berichtete die Polizei. Elf Feuerwehrleute standen im Einsatz, um den Baum zu beseitigen.Der Pkw wurde abgeschleppt, der Lenker lehnte einen vorsorglichen Transport ins Spital mittels Revers ab.",
-      "source": "Kurier",
-      "date": "2026-12-25T09:25:14+00:00",
-      "featured": false
-    },
-    {
-      "id": "a3eeac0512ad",
-      "title": "Keine Anklage gegen Kiefer Sutherland wegen Straftat",
-      "url": "https://kurier.at/stars/kiefer-sutherland-straftat-anklage-fahrer/403215443",
-      "category": "Stars",
-      "excerpt": "Hollywood-Star Kiefer Sutherland (60, „Flatliners“, „24“) kommt ein knappes Jahr nach seiner Festnahme um eine Anklage wegen einer schwereren Straftat herum. Die Bezirksstaatsanwaltschaft in Los Angeles teilte laut US-Medien vom Donnerstag mit, dass es kein Verfahren wegen eines schweren Verbrechens mit einer möglichen Haftstrafe geben werde. Der Fall sei nun dem Rechtsamt der Stadt übergeben worden, das Schritte wegen eines geringfügigen Vergehens einleiten könnte, hieß es.Vorwürfe von BedrohungSutherland war im Jänner nach einem nächtlichen Vorfall wegen strafrechtlich relevanter Bedrohungen festgenommen worden. Nach Mitteilung der Polizei soll der gebürtige Kanadier in Los Angeles den Fahrer eines Fahrdienstes körperlich angegriffen und bedroht haben. Das Opfer habe dabei aber keine Ver",
-      "source": "Kurier",
-      "date": "2026-12-25T09:10:53+00:00",
-      "featured": false
-    },
-    {
-      "id": "6b4a447e7a58",
-      "title": "Ganztagsschule: Reformpartnerschaft will auch mehr Ferienbetreuung",
-      "url": "https://www.derstandard.at/story/3000000355889/ganztagsschule-reformpartnerschaft-will-auch-mehr-ferienbetreuung?ref=rss",
-      "category": "Der Standard",
-      "excerpt": "Laut Bildungsminister Christoph Wiederkehr brauche man \"natürlich die Flexibilität des Personals\". Zudem ist ein gemeinsames Dienstrecht für 40.000 Personen im Schuldienst geplant",
-      "source": "Der Standard",
-      "date": "2026-12-25T09:04:52+00:00",
-      "featured": false
-    },
-    {
-      "id": "9c1f25171ca8",
-      "title": "USA: Trump will demnächst über Militäreinsatz in Kuba entscheiden",
-      "url": "https://kurier.at/politik/ausland/usa-donald-trump-kuba-militaereinsatz/403215442",
-      "category": "Politik/Ausland",
-      "excerpt": "Die USA planen laut US-Präsident Donald Trump vor Jahresende keine Invasion Kubas. Trump sagte am Donnerstag gegenüber NBC News, er werde in den „kommenden Wochen“ entscheiden, ob ein Militäreinsatz gegen die kommunistisch geführte Karibikinsel notwendig sei. „Wir wissen es noch nicht, aber in den kommenden Wochen werden wir Klarheit haben“, sagte Trump. „Wir wissen nicht, ob sie Waffen oder Ähnliches herstellen, aber wir werden es herausfinden“, fügte der US-Präsident hinzu.Er unterstrich, dass „niemand weiß“, ob ein militärisches Eingreifen der USA in Kuba tatsächlich einen Wechsel der kommunistischen Führung herbeiführen würde. Die jüngsten Äußerungen Trumps deuten darauf hin, dass er vor Jahresende keine Intervention gegen Kuba erwartet. Dieser Zeitrahmen war laut US-Medienberichten zu",
-      "source": "Kurier",
-      "date": "2026-12-25T09:00:20+00:00",
-      "featured": false
-    },
-    {
-      "id": "384c300af14d",
-      "title": "Junge Oberösterreicherin startet mit Tech-Afrikafonds durch",
-      "url": "https://kurier.at/wirtschaft/oberoesterreich-afrika-start-ups-techszene-first-circle/403215305",
-      "category": "PLUS - Wirtschaft",
-      "excerpt": "Astrid Aistleitner war schon immer an der weiten Welt und der Wirtschaft interessiert. Während ihres Jusstudiums, das sie später abbrach, gründete sie 2015 in Jordanien eine sozial ausgerichtete Taschenmanufaktur, zwei Jahre später eine Textilproduktion in Kiew, ehe sie 2019 nach Uganda weiterzog, wo sie eine digitale Video- und Content-Plattform hochzog. Ein idealer Zeitpunkt, so Aistleitner, da kurze Zeit später Covid ausbrach und vieles nur noch digital abgewickelt wurde. In dieser Zeit entwickelte sie auch das Konzept für einen Venturefonds, der Risikokapital für afrikanische Tech-Start-ups in der Frühphase einsammeln sollte.Mittlerweile ist Aistleitners Plan voll aufgegangen. Gemeinsam mit den Investoren Michael Ströck, Teil der bekannten Wiener Bäckerfamilie, und Selma Ribica, eine f",
-      "source": "Kurier",
-      "date": "2026-12-25T09:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "33cfc5f143ac",
-      "title": "Polly Adlers „Chaos de luxe“: Frohes Crashfest!",
-      "url": "https://kurier.at/kolumnen/polly-adler-kolumne/403215237",
-      "category": "Kolumnen",
-      "excerpt": "My God, it’s over. We are free!“ Dieser Befreiungsschrei kam von Homer in einer Weihnachtsfolge der dysfunktionalen Tricksippe „The Simpsons“. Werden auch wir am 27. Dezember zu einem einzigen Entspannungsgatsch mutieren, wenn die Knödelgebirge und der Familienaufstellungsstress von uns gepurzelt sind? Machen Sie schon jetzt Meditationsübungen, indem Sie sich Buckelwalgesänge in die Ohren spülen.Kürzlich war ich in einer Bar namens W-Einkehr, wo mir ein grumpy Wirt einen Drink um 15 Euro, der zwei Fingernägel hoch das Glas bedeckte, servierte, die popeligen Nüsse mit drei Euro berechnete und beim Zahlen dann noch dreist Trinkgeld urgierte. Ich hatte meine Gewaltbereitschaft total unter Kontrolle und ging einfach in die nächstgelegene Bar, deren Klientel amüsanterweise wie die Statisterie e",
-      "source": "Kurier",
-      "date": "2026-12-25T09:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "b7c26f3be0f3",
-      "title": "Nach 170 Jahren: Pariser Traditionskaufhaus BHV schließt endgültig",
-      "url": "https://kurier.at/chronik/welt/paris-traditionskaufhaus-bhv-schliesst/403215441",
+      "id": "3d20fbd140c2",
+      "title": "Schüsse in Therme: Mann (25) schwer verletzt, Flucht in Bademänteln",
+      "url": "https://kurier.at/chronik/welt/therme-bad-saarow-schuesse-mann-verletzt-brandenburg/403215481",
       "category": "Chronik/Welt",
-      "excerpt": "Ende einer Ära in Paris: Das Traditionskaufhaus BHV steht vor dem Aus. Das vor 170 Jahren eröffnete Bazar de l'Hôtel de Ville schließt am Sonntagabend endgültig seine Pforten - und damit Wochen früher als geplant, wie die Geschäftsleitung am Donnerstag mitteilte. Für das Kaufhaus habe sich kein Käufer gefunden. Ein Übernahmeangebot lag demnach nicht vor.Ursprünglich sollte das Kaufhaus bis zum 11. Jänner geöffnet bleiben. Das in unmittelbarer Nähe des Pariser Rathauses gelegene BHV steckt seit mehreren Jahren in Schwierigkeiten. Insbesondere die Spannungen mit seinen Lieferanten und die Kontroverse um seine Ende 2025 geschlossene Partnerschaft mit dem asiatischen Onlinehändler Shein haben den Geschäftszahlen zugesetzt.Nachdem das Unternehmen zahlungsunfähig geworden war, leitete das zustän",
+      "excerpt": "In einer Therme in Brandenburg ist ein Mann durch mehrere Schüsse schwer verletzt worden. Am ersten Weihnachtsfeiertag seien Rettungskräfte und Polizisten kurz vor Mitternacht in die Therme in Bad Saarow gerufen worden, teilte ein Polizeisprecher der Polizeidirektion Ost mit. Mehrere Männer seien in Bademänteln vom Tatort geflüchtet, „die offenkundig mit dem Tatgeschehen im Zusammenhang stehen sollen“. Eine Mordkommission ermittelt zum Verdacht eines versuchten Tötungsdeliktes.Ob es sich um eine gezielte Schussabgabe gehandelt habe, sei noch unklar, so der Polizeisprecher. Auch zur Zahl der Schüsse und der mutmaßlichen Schützen machte er keine Angaben. Die Tat ereignete sich ihm zufolge im Außenbereich der Therme. Der Verletzte - ein 25 Jahre alter Mann aus Berlin - habe sich in einem krit",
       "source": "Kurier",
-      "date": "2026-12-25T08:47:10+00:00",
+      "date": "2026-12-26T09:39:10+00:00",
       "featured": false
     },
     {
-      "id": "42734c2785de",
-      "title": "Trump will Gesetz zu KI-Chips unterzeichnen: China warnt USA",
-      "url": "https://kurier.at/politik/ausland/usa-donald-trump-gesetz-ki-chips-china/403215440",
+      "id": "dce5e8b378e3",
+      "title": "Russische Raketen kurz nach Waffenruhe-Ende treffen die Ukraine schwer",
+      "url": "https://kurier.at/politik/ausland/ukraine-russland-waffenruhe-weihnachten-raketen-angriff-kiew/403215471",
       "category": "Politik/Ausland",
-      "excerpt": "US-Präsident Donald Trump will ein Gesetz zur Verschärfung der Exportkontrollen für hochmoderne KI-Chips nach China unterzeichnen und riskiert damit eine Eskalation im Handelsstreit. „Ich denke, es ist ein Gesetz, das viele Probleme verursachen kann, aber ich werde es unterschreiben“, sagte Trump am Donnerstag (Ortszeit). Die chinesische Botschaft in Washington forderte die USA auf, den Gesetzgebungsprozess zu stoppen und Handelsthemen nicht weiter als Waffe einzusetzen.Andernfalls werde China mit „entschlossenen Gegenmaßnahmen“ reagieren. Der Nachrichtenagentur Reuters zufolge erwägt die Regierung in Peking weitreichende Exportbeschränkungen für Seltene Erden, sollte das Gesetz in Kraft treten.Skandal um Nvidia war AuslöserDer Entwurf war zuvor einstimmig durch beide Kammern des US-Kongre",
+      "excerpt": "Kurz nach dem Ende einer zweitägigen Waffenruhe zu Weihnachten hat es schwere russische Luftangriffe auf die Ukraine gegeben. Offiziellen Angaben zufolge wurde dabei dem Energiesystem des Landes schwerer Schaden zugefügt. Große Probleme mit der Stromversorgung gebe es in der Hauptstadt Kiew und in den Regionen Wolyn, Schytomyr und Saporischschja, teilte das ukrainische Energieministerium am Stefanitag mit. In Kiew wurde„Wo die Sicherheitslage es zulässt, arbeiten die Energieversorger bereits daran, die Stromversorgung wiederherzustellen und zu stabilisieren“, hieß es. Doch die wiederholten Angriffe erschwerten die Arbeit der Reparaturteams. Das russische Militär bestätigte, dass in Kiew ein Kraftwerk im östlichen Stadtteil Darnyzja beschossen worden sein.Kiew mit Raketen und Dutzenden Droh",
       "source": "Kurier",
-      "date": "2026-12-25T08:37:36+00:00",
+      "date": "2026-12-26T09:27:05+00:00",
       "featured": false
     },
     {
-      "id": "d576b731ed35",
-      "title": "Japan beschließt bisher höchstes Staatsbudget",
-      "url": "https://orf.at/stories/3451983/",
+      "id": "7f1a19aad988",
+      "title": "Schnee sorgt für Chaos: Große Lawinengefahr, Orte weiter abgeschnitten",
+      "url": "https://kurier.at/chronik/tirol/schneefall-lawinengefahr-praegraten-osttirol-abgeschnitten/403215455",
+      "category": "Chronik/Tirol",
+      "excerpt": "Die aufgrund von Lawinengefahr bestehenden Straßensperren sind auch am Samstag teilweise aufrecht geblieben, insbesondere in Tirol. Prägraten am Großvenediger (Osttirol) war weiterhin nicht auf dem Straßenweg erreichbar. Straßen im Pitztal (Bezirk Imst), in Reutte sowie im Stubaital (Bezirk Innsbruck-Land) waren laut ÖAMTC ebenfalls gesperrt. Nach einem Felssturz in Landeck war dort die Hochgallmiggstraße (L312) nicht befahrbar. Die Lawinengefahr war weiterhin groß.Mehrere Straßen gesperrtVor allem in Tirol waren die Auswirkungen der Schneefälle auch am Samstag noch deutlich zu spüren. Die Gemeinde Prägraten war weiterhin abgeschnitten, sowohl die Virgentalstraße (L24) als auch sämtliche Gemeindestraßen waren aufgrund von Lawinengefahr gesperrt. Ebenfalls nicht befahrbar war die Berwang-Na",
+      "source": "Kurier",
+      "date": "2026-12-26T09:09:30+00:00",
+      "featured": false
+    },
+    {
+      "id": "fb932c43d192",
+      "title": "Nur Private ausgenommen: 2027 bringt EU-weite Bargeld-Obergrenze von 10.000 Euro",
+      "url": "https://kurier.at/politik/ausland/2027-eu-weite-bargeld-obergrenze-10000-euro-verordnung/403215267",
+      "category": "PLUS - Politik/Ausland",
+      "excerpt": "Am 1. Jänner 2002 wurde der Euro als Bargeld in Österreich eingeführt. 25 Jahre später soll man dieses nun nicht mehr grenzenlos ausgeben können. Jedenfalls im geschäftlichen Bereich.Konkret dürfen Händler und Dienstleister ab dem 10. Juli 2027 nicht mehr als 10.000 Euro in bar annehmen. Und zwar auch dann nicht, wenn die Summe auf mehrere Teilzahlungen aufgeteilt wird.Grundlage der neuen Regelung ist Artikel 80 der EU-Verordnung 2024/1624 gegen Geldwäsche. „Die EU-Verordnung gilt ab 10. Juli 2027 unmittelbar in Österreich“, bestätigt man auf KURIER-Anfrage auch seitens der Oesterreichischen Nationalbank, betont aber: „Die EU-Obergrenze betrifft gewerbliche Barzahlungen über 10.000 Euro, nicht aber Zahlungen zwischen Privatpersonen.“Die Verordnung gilt also für alle, die gewerblich Waren v",
+      "source": "Kurier",
+      "date": "2026-12-26T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "44d189b225a7",
+      "title": "Geld, Geduld und kein Auto: Der lange Weg zum österreichischen Pass",
+      "url": "https://kurier.at/chronik/oesterreich/staatsbuergerschaft-oesterreich-ma35-verfahren-dauer/403205993",
+      "category": "PLUS - Chronik/Österreich",
+      "excerpt": "„Ich warte seit bald zwei Jahren. Die MA 35 schickt mir einmal im Quartal einen Brief mit Dokumenten, die ich noch nachreichen muss“, erzählt Amir B. (Name von der Redaktion geändert) dem KURIER.Amir B. lebt seit 2004 in Wien. Mit zehn Jahren kam er nach Österreich, er hat hier maturiert, studiert und arbeitet als Ingenieur in einem Unternehmen. Sein Freundeskreis ist gemischt, in einer anderen Stadt als Wien zu leben, kann sich Amir B. nicht vorstellen.Die österreichische Staatsbürgerschaft zu beantragen, dazu entschied er sich aber erst vergangenes Jahr. Warum erst nach mehr als 20 Jahren? „Weil ich mich dadurch endlich an Wahlen beteiligen kann und so altmodische Gesetze und Politiker hoffentlich abwählen kann“, sagt Amir B.Doch seitdem tut sich wenig. Seit bald zwei Jahren zieht sich n",
+      "source": "Kurier",
+      "date": "2026-12-26T09:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "6ee4c5287867",
+      "title": "Tote nach Erdrutschen in Ecuador",
+      "url": "https://orf.at/stories/3452045/",
+      "category": "Umwelt",
+      "excerpt": "",
+      "source": "ORF",
+      "date": "2026-12-26T08:55:07+01:00",
+      "featured": false
+    },
+    {
+      "id": "6ab1f7ed6a8e",
+      "title": "Großeinsätze am Christtag: Brennende Kerzen lösten Brände aus",
+      "url": "https://kurier.at/chronik/oesterreich/kerzen-loesten-zwei-braende-in-der-steiermark-aus/403215480",
+      "category": "Chronik/Österreich",
+      "excerpt": "Brennende Kerzen haben am Christtag in der Steiermark zwei Brände ausgelöst. In Stiwoll (Bezirk Graz-Umgebung) erlitt ein 65-Jähriger beim Versuch, einen Brand auf seiner Terrasse zu löschen, eine Rauchgasvergiftung. Er hörte laut Polizei gegen 18 Uhr einen Knall und entdeckte die Flammen. Die Kerze hatte da bereits seit mehr als 24 Stunden auf der Terrasse gebrannt. Die Rettung brachte den 65-Jährigen nach der Erstversorgung ins Spital nach Graz.80 Feuerwehrleute mussten einen Teil der Fassade aufschneiden und entfernen, um alle Brandherde abzulöschen. Kurz nach 19 Uhr gaben die Feuerwehren „Brand aus“.In Söding-St. Johann (Bezirk Voitsberg) brach gegen 13 Uhr auf einem Balkon ein Feuer aus. Die 75-jährige Bewohnerin hatte eine Kerze auf dem Balkon gelassen und hatte die Wohnung verlassen",
+      "source": "Kurier",
+      "date": "2026-12-26T08:26:57+00:00",
+      "featured": false
+    },
+    {
+      "id": "f519adc8e31c",
+      "title": "ÖSV-Star nach OP vor Weihnachten: „Die nächsten Monate werden hart“",
+      "url": "https://kurier.at/sport/wintersport/lukas-feurstein-oesv-operation-alta-badia-sturz/403215479",
+      "category": "Sport/Wintersport",
+      "excerpt": "Skirennläufer Lukas Feurstein ist wenige Tage nach seinem Sturz beim Weltcup-Riesentorlauf in Alta Badia erfolgreich operiert worden. Der 25-jährige Vorarlberger zog sich am vergangenen Sonntag einen knöchernen Ausriss der rechten Adduktorensehnenplatte zu, am Mittwoch erfolgte der Eingriff in der Privatklinik Kettenbrücke in Innsbruck.„Die nächsten Monate werden hart, aber ich werde zurückkommen“, kündigte Feurstein an, der die Klinik am Heiligen Abend verlassen konnte.„Ich hätte mir ein anderes Ende für 2026 gewünscht, aber offenbar sollte es so sein“, schrieb der ÖSV-Athlet auf Instagram. Die laufende Weltcupsaison ist für Feurstein beendet.„Nach einer sechswöchigen Trainingspause kann, abhängig vom Heilungsverlauf, mit einem leichten Aufbautraining begonnen werden“, erklärt der behande",
+      "source": "Kurier",
+      "date": "2026-12-26T08:18:58+00:00",
+      "featured": false
+    },
+    {
+      "id": "64fe8326a27b",
+      "title": "Verband: Krise der deutschen Industrie verschärft sich",
+      "url": "https://orf.at/stories/3452039/",
       "category": "Wirtschaft",
       "excerpt": "",
       "source": "ORF",
-      "date": "2026-12-25T08:37:28+01:00",
+      "date": "2026-12-26T08:07:55+01:00",
       "featured": false
     },
     {
-      "id": "61d51b74f21d",
-      "title": "China will 2027 neue Mondlandefähre testen",
-      "url": "https://orf.at/stories/3451982/",
-      "category": "Science",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-25T08:31:09+01:00",
-      "featured": false
-    },
-    {
-      "id": "18a5f1514aaf",
-      "title": "Ganztagsschule: Plan auch für mehr Ferienbetreuung",
-      "url": "https://orf.at/stories/3451981/",
-      "category": "Inland",
-      "excerpt": "",
-      "source": "ORF",
-      "date": "2026-12-25T08:25:26+01:00",
-      "featured": false
-    },
-    {
-      "id": "c7e890019365",
-      "title": "Spanien: König Felipe warnt vor „Konfrontation und Spaltung“",
-      "url": "https://kurier.at/politik/ausland/spanien-koenig-felipe-vi-weihnachtsansprache/403215439",
-      "category": "Politik/Ausland",
-      "excerpt": "Inmitten der Beratungen über die Bildung einer neuen Regierung in Spanien hat König Felipe VI. vor einer weiteren politischen Spaltung des Landes gewarnt. Wenn die Gesellschaft ein „Klima der Konfrontation und Spaltung“ als normal oder unvermeidlich hinnehme, versage sie in gewisser Weise, sagte der Monarch am Donnerstag in seiner traditionellen Weihnachtsansprache. Mit Blick auf die Zeit nach der Parlamentswahl rief er dazu auf, „Respekt und Eintracht“ walten zu lassen.„Wir sind es uns selbst und den Jüngeren schuldig: Ihr verdient es nicht, ein wütendes und gespaltenes Land zu erben, sondern ein geeintes Spanien“, sagte Felipe VI. in seiner Ansprache aus dem Königspalast in Madrid.Bei der Parlamentswahl vor knapp vier Wochen, am 29. November, war die konservative Volkspartei PP von Alber",
+      "id": "90e274a91287",
+      "title": "Einkehrschwung: Unsere Top 5 Skihütten",
+      "url": "https://kurier.at/leben/essen-trinken/top-5-skihuetten-skifahren-essen-berge-huette/403215249",
+      "category": "Leben/Essen & Trinken",
+      "excerpt": "von Herbert Hacker5/ Verwallstube Eigentlich weit mehr als eine Ski-Hütte. An der Bergstation der Galzigbahn in St. Anton am Arlberg gelegen, zählt die „Verwallstube“ zu den höchstgelegenen Haubenlokalen Europas. Feine österreichische Küche, exzellente Weinauswahl. 6580 St. Anton am Arlberg, Bergstation Galzigbahn,verwallstube.at4/ Mondi Bellevue Alm GasteinBekannte Berghütte auf 1.265 Metern oberhalb von Bad Gastein mit Panoramaterrasse und Direkt-Zugang ins Skigebiet am Stubnerkogel. Klassische-österreichische Küche. Der Kaiserschmarrn ist eine beliebte Hausspezialität.5640 Bad Gastein, Bellevue Alm-Weg 6gastein.mondihotels.com3/ Almwirtschaft Gampe ThayaTolle Lage mit Ausblick auf der Gampealm im Skigebiet von Hochsölden. In dieser rund 300 Jahre alten Hütte auf 2.000 Metern stammt fast",
       "source": "Kurier",
-      "date": "2026-12-25T08:16:47+00:00",
+      "date": "2026-12-26T08:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "69787e77e2ae",
+      "title": "Tschad: 56 Soldaten bei Dschihadistenangriff getötet",
+      "url": "https://orf.at/stories/3452038/",
+      "category": "Ausland",
+      "excerpt": "",
+      "source": "ORF",
+      "date": "2026-12-26T07:55:09+01:00",
+      "featured": false
+    },
+    {
+      "id": "beeaad9d3e52",
+      "title": "Rekord-Mission: So lange war noch nie ein Chinese im Weltall",
+      "url": "https://kurier.at/chronik/welt/zhu-yangzhu-weltall-rekord-shenzhou-21-raumfahrer-tiangong/403215478",
+      "category": "Chronik/Welt",
+      "excerpt": "So lang wie Zhu Yangzhu war kein chinesischer Raumfahrer am Stück im All. Am Freitag (Ortszeit) hatte der 40-Jährige 215 Tage in der Erdumlaufbahn verbracht, wie das chinesische Staatsfernsehen CCTV berichtete. Den bisherigen chinesischen Rekord von 210 Tagen hatten erst im Mai die drei Raumfahrer der Mission Shenzhou 21 aufgestellt. Ihr Aufenthalt war nachträglich um rund einen Monat verlängert worden. Bei Zhus Mission war ein Langzeitaufenthalt von Anfang an geplant.Als erster Chinese soll er ein ganzes Jahr im All verbringen. Üblicherweise dauern die Einsätze auf der chinesischen Raumstation „Tiangong“ (Himmelspalast) rund sechs Monate. Zhu war am 24. Mai als Kommandant der Mission „Shenzhou 23“ ins All gestartet. Während die beiden anderen Mitglieder seiner Besatzung Ende November zur ",
+      "source": "Kurier",
+      "date": "2026-12-26T07:54:51+00:00",
+      "featured": false
+    },
+    {
+      "id": "cc319b055892",
+      "title": "Stocker: „Ich glaube nicht, dass wir zu wenig liefern“",
+      "url": "https://www.diepresse.com/41577573/stocker-ich-glaube-nicht-dass-wir-zu-wenig-liefern",
+      "category": "Die Presse",
+      "excerpt": "Bundeskanzler Christian Stocker will „zeigen, dass es eine Alternative zur Kickl-FPÖ gibt“ und glaubt an eine Einigung bei der Messenger-Überwachung. Seine Meinung zu Erwin Wurms Porträt von Ex-Nationalratspräsident Wolfgang Sobotka verteidigt er.",
+      "source": "Die Presse",
+      "date": "2026-12-26T07:47:09+00:00",
+      "featured": false
+    },
+    {
+      "id": "ba9d8ab8b3a7",
+      "title": "Stocker: Österreich könnte sich zu einer \"besseren Zweiten Republik\" entwickeln",
+      "url": "https://www.derstandard.at/story/3000000355908/stocker-zweite-republik-verbessern-statt-zerst246ren?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Stocker will \"zeigen, dass es eine Alternative zur Kickl-FPÖ gibt\". Der Bundeskanzler glaubt an eine Einigung bei der Messenger-Überwachung. Das Sobotka-Porträt sei ein \"falsches Signal zur falschen Zeit\"",
+      "source": "Der Standard",
+      "date": "2026-12-26T07:39:27+00:00",
+      "featured": false
+    },
+    {
+      "id": "a95f270eaf45",
+      "title": "Polizei beendet Geiselnahme in niederländischer Klinik",
+      "url": "https://orf.at/stories/3452037/",
+      "category": "Chronik",
+      "excerpt": "",
+      "source": "ORF",
+      "date": "2026-12-26T07:34:44+01:00",
+      "featured": false
+    },
+    {
+      "id": "e663ab22e336",
+      "title": "Jahr der Extreme in Bildern und Grafiken",
+      "url": "https://orf.at/stories/3451182/",
+      "category": "Umwelt",
+      "excerpt": "Angeheizt durch die Klimakrise und das Klimaphänomen „El Nino“ haben Menschen auf der ganzen Welt mit beispiellosen Extremwetterereignissen zu kämpfen gehabt. Ein Rückblick in Bildern und Grafiken zeigt ein Jahr geprägt von Temperaturhöchstwerten, schwerem Hochwasser und anhaltender Trockenheit. Ob das Jahr 2026 ein Ausreißer bleibt oder der Beginn der neuen klimatischen Normalität ist, hängt von den klimapolitischen Anstrengungen der nächsten Jahre ab.",
+      "source": "ORF",
+      "date": "2026-12-26T07:28:41+01:00",
+      "featured": false
+    },
+    {
+      "id": "91a735dc92be",
+      "title": "Dramatische Rettung: Frau stürzte mit Auto in reißende Ybbs",
+      "url": "https://kurier.at/chronik/niederoesterreich/hochwasser-ybbs-lebensgefahr-unfall-lunz-am-see-goestling-an-der-ybbs-feuerwehr-rettung/403215476",
+      "category": "PLUS - Chronik/Niederösterreich",
+      "excerpt": "Einen dramatischen Kampf um das Leben einer verunglückten Autolenkerin hatten zahlreiche Einsatzkräfte in der Nacht auf den Stephanietag in Lunz am See im Bezirk Scheibbs zu bestehen. Kurz vor Mitternacht war die Frau mit ihrem Auto zwischen Göstling an der Ybbs und Lunz verunglückt und in die stark hochwasserführende Ybbs gestürzt.Das Unfallwrack verfing sich in der Mitte des Flusses, wo sich die geschockte Verletzte völlig durchnässt und bei starker Kälte mit letzter Kraft vorerst aufs Autodach retten konnte.„Es grenzt an ein wahres Weihnachtswunder, dass bei diesem dramatischen Unfall nicht noch Schlimmeres passiert ist“, schildert die Feuerwehr Göstling an der Ybbs in ihrem umfangreichen Bericht nach dem vierstündigen Rettungs- und Bergungseinsatz am Samstagfrüh. Rund 100 Einsatzkräfte",
+      "source": "Kurier",
+      "date": "2026-12-26T07:02:05+00:00",
+      "featured": false
+    },
+    {
+      "id": "98b64c47bd7c",
+      "title": "Jahreshoroskop 2027: Was ist für Steinböcke wirklich zu tun?",
+      "url": "https://kurier.at/lifestyle/jahreshoroskop-steinbock-2027-astrologin-grafik/403213874",
+      "category": "PLUS - Lifestyle",
+      "excerpt": "2027 prüft, was Steinböcke tragen – und schenkt am Ende die Wärme, die sie sich lange verboten hatten. Niemand arbeitet so verlässlich wie Sie. Und niemand fragt sich so selten, ob es sich lohnt. 2027 stellt Ihr Herrscher Saturn eine unangenehme Frage: Ist das wirklich Ihre Aufgabe – oder hat sich nur niemand gefunden? Sie kennen die Antwort, Sie haben sie sich nur nie erlaubt.Ab Ende Juli kommt Jupiter auf Ihre Seite, ab September auch Mars. Nutzen Sie den Rückenwind: September und Oktober für alles, was Ausdauer braucht, den Dezember für eigene Wünsche. „Dein Wert hängt nicht von deinen Leistungen ab“, schreibt Wayne Dyer.Überlastung meldet sich heuer früher als sonst – gut, wenn Sie darauf hören. Am 25. November wechseln Venus und Mars in den Steinbock: Weihnachten 2027 darf genossen we",
+      "source": "Kurier",
+      "date": "2026-12-26T07:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "4837f366a091",
+      "title": "Jahreshoroskop 2027: Ein Neubeginn für Wassermänner",
+      "url": "https://kurier.at/lifestyle/jahreshoroskop-wassermann-2027-astrologin-grafik/403213877",
+      "category": "PLUS - Lifestyle",
+      "excerpt": "Nichts geht verloren. Wassermänner legen 2027 eine Schicht ab, die sie nie gebraucht haben. Es gibt kein Zeichen, das 2027 so umbaut wie Sie: Pluto steht in Ihrem Zeichen, drei der fünf Finsternisse treffen Ihre Achse. Gemeint ist etwas Leises – eine Version von Ihnen hat sich überlebt. Sie haben es kommen sehen. Sie haben nur gehofft, es geht noch ein Jahr. Ihr großer Monat ist der Juni: Uranus und zwei weitere langsame Planeten bilden eine Figur, die es nur alle paar Jahrzehnte gibt.Was Sie dann anfangen, reicht weit über das Jahr hinaus – Technik, Bildung, Netzwerke, etwas Eigenes. Ein zweites Fenster liegt im Spätsommer. Der Juni ist auch Ihr vitalster Monat, Mai und September brauchen Ruhe. In der Liebe ist der März stark, der Jahreswechsel herzlich. Sie waren immer gern anders. Jetzt",
+      "source": "Kurier",
+      "date": "2026-12-26T07:00:00+00:00",
       "featured": false
     }
   ],
@@ -1612,247 +1612,377 @@
       "featured": false
     },
     {
-      "id": "8d8eef5f88a6",
-      "title": "Weihnachtspredigt vom Papst: Ein eindringlicher Appell für Menschenwürde",
-      "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html",
-      "category": "Tagesschau",
-      "excerpt": "Papst Leo XIV. sieht die Menschheit durch Kriege und Unrecht bedroht - aber auch durch Gefahren von Künstlicher Intelligenz. In seiner Weihnachtspredigt forderte er, Menschlichkeit als Maßstab zu nutzen - und nicht Effizienz.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T11:55:26+01:00",
-      "featured": false
-    },
-    {
-      "id": "8edb75fbe6e9",
-      "title": "Jülich: Explosion in Wohnhaus - eine Person vermisst",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/juelich-explosion-in-wohnhaus-100.html",
-      "category": "Tagesschau",
-      "excerpt": "In einem Wohnhaus in Jülich westlich von Köln ist es an Heiligabend zu einer Explosion gekommen, ein Mensch wird vermisst. Das Haus ist einsturzgefährdet und kann derzeit nicht betreten werden. Die Ursache der Explosion ist unklar.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T11:21:38+01:00",
-      "featured": false
-    },
-    {
-      "id": "a34d64676834",
-      "title": "Queen Camilla to miss Christmas Day church service as she recovers from flu",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/25/queen-camilla-miss-christmas-day-church-service-recovers-flu",
-      "category": "Queen Camilla",
-      "excerpt": "King Charles expected to lead other members ​of the royal family at traditional service in SandringhamThe queen will miss this year’s Christmas Day church service with the royal family at Sandringham as she recovers from the flu, Buckingham Palace has said.Camilla was “greatly disappointed” to be missing out on the service “but hopes to join the family for some elements of the private celebrations later in the day”, the palace added. Continue reading...",
-      "source": "The Guardian",
-      "date": "2026-12-25T10:51:45+00:00",
-      "featured": false
-    },
-    {
-      "id": "991ca1ccad10",
-      "title": "Wellen in der Bretagne reissen Frau und Helfer am Heiligabend ins Meer",
-      "url": "https://www.nzz.ch/panorama/wellen-in-der-bretagne-reissen-frau-und-helfer-am-heiligabend-ins-meer-ld.10101529",
-      "category": "NZZ",
-      "excerpt": "Ein Spaziergang mit dem Hund endet an der Küste der Bretagne tödlich: Eine Frau wird von hohen Wellen ins Meer gerissen. Ein junger Mann, der helfen will, verliert ebenfalls das Leben.",
-      "source": "NZZ",
-      "date": "2026-12-25T10:08:14+00:00",
-      "featured": false
-    },
-    {
-      "id": "7500ee77e304",
-      "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
-      "url": "https://www.nytimes.com/2026/12/25/world/canada/eleanor-mccain-court-new-brunswick.html",
-      "category": "Canada",
-      "excerpt": "McCain Foods, the world’s largest maker of French fries, is mired in a bitter legal dispute brought by a daughter who wants to exit the family business.",
-      "source": "New York Times",
-      "date": "2026-12-25T10:01:22+00:00",
-      "featured": false
-    },
-    {
-      "id": "82b51dff82ac",
-      "title": "Want a Deal on a Seized Car? A Narco-Linked Hotel? This Auction Is for You.",
-      "url": "https://www.nytimes.com/2026/12/25/world/americas/mexico-narco-auction.html",
-      "category": "Auctions",
-      "excerpt": "The Mexican government put nearly 1,800 vehicles and 50 properties up for sale just before the holidays. People came to buy everything from motorcycles to office buildings.",
-      "source": "New York Times",
-      "date": "2026-12-25T10:01:01+00:00",
-      "featured": false
-    },
-    {
-      "id": "0b15e710b68e",
-      "title": "The Priest Who Became a D.J.",
-      "url": "https://www.nytimes.com/2026/12/25/world/europe/priest-dj.html",
-      "category": "Priests",
-      "excerpt": "On Saturday night, the Rev. Guilherme Guimarães Peixoto is often moving the dance floor. On Sunday morning, he’s in the pulpit.",
-      "source": "New York Times",
-      "date": "2026-12-25T10:00:11+00:00",
-      "featured": false
-    },
-    {
-      "id": "73d049863af6",
-      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC World",
-      "excerpt": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
-      "source": "BBC World",
-      "date": "2026-12-25T09:57:25+00:00",
-      "featured": false
-    },
-    {
-      "id": "e9e509a90a52",
-      "title": "Several UK festive swims cancelled over new water safety guidelines",
-      "url": "https://www.theguardian.com/uk-news/2026/dec/24/several-uk-festive-swims-cancelled-over-new-water-safety-guidelines",
-      "category": "RNLI",
-      "excerpt": "Events in Carmarthenshire, Newquay and Cumbria reference changes to RNLI guidance on organised eventsSeveral festive swims have been cancelled because of new water safety guidelines following fatalities at similar events last year.Swims in Carmarthenshire, Cornwall and Cumbria have all referenced “recent changes” to RNLI guidance on organised events as a reason for their cancellation. Continue reading...",
-      "source": "The Guardian",
-      "date": "2026-12-25T09:45:58+00:00",
-      "featured": false
-    },
-    {
-      "id": "b5b41410851c",
-      "title": "Folgen von El Niño: Südamerika erwartet weitere Überschwemmungen",
-      "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html",
-      "category": "Tagesschau",
-      "excerpt": "Steigende Pegelstände, überflutete Straßen: In mehreren Ländern Südamerikas kämpfen die Menschen mit den Folgen verheerender Überschwemmungen. Es gibt zahlreiche Tote. In Paraguay wurde der Notstand ausgerufen.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T09:33:08+01:00",
-      "featured": false
-    },
-    {
-      "id": "47edba287e92",
-      "title": "Schwarz-rote Bilanz für 2026: Gesundheit, Pflege, Rente - was ist geschafft, was nicht?",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
-      "category": "Tagesschau",
-      "excerpt": "Trotz häufiger Meinungsverschiedenheiten und mühsamer Kompromisse: Die schwarz-rote Koalition hat 2026 auch vieles auf den Weg gebracht. Wo kam die Bundesregierung voran - und welche Brocken stehen noch bevor? Von Nicole Markwald.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T09:23:47+01:00",
-      "featured": false
-    },
-    {
-      "id": "275573aba1d3",
-      "title": "Schneestürme und Unwetter erschweren Reisen zu Weihnachten in den USA",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html",
-      "category": "Tagesschau",
-      "excerpt": "Gestrichene Flüge, geflutete oder verschneite Straßen: An den Weihnachtstagen sorgen Unwetter in den USA für große Probleme im Reiseverkehr. Und in einigen Teilen des Landes drohen aufgrund des Starkregens nun noch Sturzfluten.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T09:10:08+01:00",
-      "featured": false
-    },
-    {
-      "id": "cff11a7bcbd1",
-      "title": "Astronauten im Außeneinsatz zur Reparatur der ISS",
-      "url": "https://www.tagesschau.de/ausland/amerika/iss-astronauten-ausseneinsatz-100.html",
-      "category": "Tagesschau",
-      "excerpt": "An der Internationalen Raumstation gibt es einen Defekt. Astronauten mussten deshalb an Heiligabend unerwartet zum Außeneinsatz aufbrechen - konnten das Problem aber noch nicht lösen.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T09:05:40+01:00",
-      "featured": false
-    },
-    {
-      "id": "51835db6cd3f",
-      "title": "Dog owners want to ban fireworks. Maybe it’s time to ban dogs?",
-      "url": "https://www.derstandard.at/story/3000000355345/dog-owners-want-to-ban-fireworks-maybe-its-time-to-ban-dogs?ref=rss",
+      "id": "9e78e83563c1",
+      "title": "Zahl der Ebola-Toten im Kongo auf mehr als 7000 gestiegen",
+      "url": "https://www.derstandard.at/story/3000000355914/ebola-zahl-der-toten-im-kongo-auf-mehr-als-7000-gestiegen?ref=rss",
       "category": "Der Standard",
-      "excerpt": "Animal-lovers demand a crackdown on things that cause noise, mess and injury. Very well",
+      "excerpt": "Es gibt fast 14.000 bestätigte Fälle in acht Provinzen. Die Sterblichkeitsrate liegt bei über 50 Prozent",
       "source": "Der Standard",
-      "date": "2026-12-25T09:00:00+00:00",
+      "date": "2026-12-26T10:32:26+00:00",
       "featured": false
     },
     {
-      "id": "1839ed1dc0fd",
-      "title": "Mainland Australia experiences rare Christmas snow in midst of summer",
-      "url": "https://www.theguardian.com/environment/2026/dec/25/mainland-australia-rare-christmas-snow-summer",
-      "category": "Environment",
-      "excerpt": "Sweep of cool Antarctic air turns rain to snow in higher ground of New South Wales after heatwaveWhile north-west Europe experiences one of its warmest Christmases on record, one part of Australia, in the midst of summer, has seen rare Christmas snow. High pressure moving east to the south of Australia drew a pool of cool Antarctic air into southern parts of the continent earlier this week, sweeping away heatwave conditions. Over two days, maximum temperatures across much of low-lying south-eastern Australia fell from the high 30sC -low 40sC on Tuesday to about 20-25C on Christmas Eve, 5-15C below average. Sydney is forecast to reach just 21C on Friday, which would be its coolest Christmas Day for 14 years.Over the higher ground of New South Wales, temperatures fell below zero on the morni",
+      "id": "22a8db208313",
+      "title": "Heavy rain forecast after one of UK’s warmest Christmas Days on record",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/heavy-rain-forecast-weather-boxing-day-one-of-warmest-christmas-days-on-record",
+      "category": "UK weather",
+      "excerpt": "Met Office issues yellow weather warning for parts of southern Scotland on Boxing Day including risk of floodingHeavy rain is expected to follow one of the UK’s warmest Christmas Days on record, as forecasters warned of possible flooding on Boxing Day.The Met Office issued a yellow warning for rain on Saturday for parts of southern Scotland and said there could be transport disruption and flooding in some areas. Continue reading...",
       "source": "The Guardian",
-      "date": "2026-12-25T08:50:57+00:00",
+      "date": "2026-12-26T10:23:41+00:00",
       "featured": false
     },
     {
-      "id": "827d84766696",
-      "title": "Photos: Christmas Celebrations Around the World",
-      "url": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-      "category": "Christmas",
-      "excerpt": "The holiday is celebrated with Masses and vigils, get-togethers and appearances from Santa.",
+      "id": "dbe4545c6674",
+      "title": "US-Kriegsschiff vor Kuba: Drohkulisse oder Vorbote eines Angriffs?",
+      "url": "https://www.derstandard.at/story/3000000355910/trumps-kriegsschiff-vor-kuba-drohkulisse-oder-vorboten-eines-angriffs?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "Die USA verlegen Flugzeuge und weitere Ausrüstung in Richtung Karibik. Blufft Trump oder macht er mit den kolportierten Umsturzplänen für die Weihnachtsferien ernst?",
+      "source": "Der Standard",
+      "date": "2026-12-26T10:23:21+00:00",
+      "featured": false
+    },
+    {
+      "id": "0516bdd23285",
+      "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
+      "category": "Tagesschau",
+      "excerpt": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
+      "source": "Tagesschau",
+      "date": "2026-12-26T10:18:59+01:00",
+      "featured": false
+    },
+    {
+      "id": "028f2d52dab0",
+      "title": "Pakistan Shuts Down Al Jazeera’s Islamabad Bureau",
+      "url": "https://www.nytimes.com/2026/12/26/world/asia/pakistan-al-jazeera-islamabad-bureau-closed.html",
+      "category": "News and News Media",
+      "excerpt": "Officials attributed the move to regulatory violations. It followed government criticism over how the news network covered a fatal attack on a mining project in Pakistan.",
       "source": "New York Times",
-      "date": "2026-12-25T08:48:49+00:00",
+      "date": "2026-12-26T10:08:14+00:00",
       "featured": false
     },
     {
-      "id": "7451dd95c8f8",
-      "title": "Trump will Gesetz zu KI-Chipexporten zustimmen - China droht mit Gegenmaßnahmen",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html",
+      "id": "b22b2006efaa",
+      "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
+      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
       "category": "Tagesschau",
-      "excerpt": "Mehrfach hat US-Präsident Trump vor negativen Folgen eines geplanten Gesetzes gewarnt, durch das der Export von KI-Chips eingeschränkt werden soll. Unterzeichnen will er es trotzdem. Damit steht die Annäherung an China wieder auf der Kippe.",
+      "excerpt": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
       "source": "Tagesschau",
-      "date": "2026-12-25T08:40:55+01:00",
+      "date": "2026-12-26T10:03:27+01:00",
       "featured": false
     },
     {
-      "id": "7afec0050441",
-      "title": "ERKLÄRT - Waffenruhen im Ukraine-Krieg: Was von den Feuerpausen über die Festtage zu erwarten ist",
-      "url": "https://www.nzz.ch/international/waffenruhen-im-ukraine-krieg-was-von-den-feuerpausen-ueber-die-festtage-zu-erwarten-ist-ld.10101095",
+      "id": "c5d5e66fc897",
+      "title": "Christians Have Lived in Gaza for About 2,000 Years. They Wonder How Much Longer.",
+      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/christians-have-lived-in-gaza-for-about-2000-years-they-wonder-how-much-longer.html",
+      "category": "Christians and Christianity",
+      "excerpt": "Many Christmas celebrations in Gaza are modest this holiday season. Only about half of the prewar population of Palestinian Christians remains.",
+      "source": "New York Times",
+      "date": "2026-12-26T10:01:56+00:00",
+      "featured": false
+    },
+    {
+      "id": "163e8633986a",
+      "title": "In Russia, the Human Cost of Putin’s War Is Borne Far From Moscow",
+      "url": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
+      "category": "Russian Invasion of Ukraine (2022)",
+      "excerpt": "In remote, poorer areas across Russia’s vast expanse, the deaths of thousands of soldiers sent to fight in Ukraine are leaving an indelible mark on towns and villages.",
+      "source": "New York Times",
+      "date": "2026-12-26T10:01:33+00:00",
+      "featured": false
+    },
+    {
+      "id": "7309e670edad",
+      "title": "To Grow an Empire, Rubio and Trump Embrace History as the Triumph of the Strong",
+      "url": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
+      "category": "Philosophy",
+      "excerpt": "Secretary of State Marco Rubio promotes the conservative idea that Western nations can act only if they take pride in their histories of conquest and expansion.",
+      "source": "New York Times",
+      "date": "2026-12-26T10:00:29+00:00",
+      "featured": false
+    },
+    {
+      "id": "54655663d5db",
+      "title": "‘Darkest accessible skies in Europe’: astronomers back reserve in Scottish Highlands",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/26/astronomers-stargazers-dark-sky-reserve-scottish-highlands",
+      "category": "Scotland",
+      "excerpt": "Designated area over glens and munros would protect ‘darkest skies in Europe that are accessible’ from light pollutionIt is so dark at Whiteadder reservoir on the edge of Edinburgh that is hard to see your own hands. But look into the freezing night sky, and billions of galaxies beckon. The lip of the reservoir blocks out most of the nearby city lights, revealing the Milky Way and scores of twinkling stars above.“This is the closest we’ll get to dark sky conditions near the city,” says Catherine Heymans, Scotland’s astronomer royal and a professor at the University of Edinburgh. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-26T10:00:19+00:00",
+      "featured": false
+    },
+    {
+      "id": "b122360a5e97",
+      "title": "China hopes boosting childcare will address looming demographic crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
+      "category": "China",
+      "excerpt": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at riskOn a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders lead them around a play area to a tinkling nursery rhyme, while a medic in a white coat looks on.The bright, airy daycare centre is operated by one of the city’s top maternity hospitals. It is a showcase of the type of support China’s government hopes will persuade would-be parents to boost a plummeting birthrate, though such institutions are still fairly rare. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-26T10:00:18+00:00",
+      "featured": false
+    },
+    {
+      "id": "b7d6e1e199a6",
+      "title": "DIE NEUESTEN ENTWICKLUNGEN - Ebola-Ausbruch in Zentralafrika: Mehr als 7000 Todesfälle in Kongo-Kinshasa +++ Keine Krankheitsfälle mehr in Kenia",
+      "url": "https://www.nzz.ch/wissenschaft/ebola-ausbruch-in-zentralafrika-mehr-als-300-ebola-tote-in-kongo-erster-fall-in-frankreich-nachgewiesen-ld.10007509",
       "category": "NZZ",
-      "excerpt": "Moskau und Kiew haben sich auf drei Waffenruhen über Weihnachten und Neujahr geeinigt. Das ukrainische Militär meldet dennoch viele Gefechte.",
+      "excerpt": "Die Weltgesundheitsorganisation (WHO) hat den Gesundheitsnotstand ausgerufen. Die Infektionszahlen steigen weiterhin an. Die wichtigsten Antworten zum Ebola-Virus.",
       "source": "NZZ",
-      "date": "2026-12-25T08:28:34+00:00",
+      "date": "2026-12-26T09:57:51+00:00",
       "featured": false
     },
     {
-      "id": "1fe6a2dcfd3d",
-      "title": "Harry Potter kehrt zurück - diesmal als Serie",
-      "url": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
+      "id": "7c66d756f876",
+      "title": "Viele Tote bei Gefechten mit Boko Haram im Tschad",
+      "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html",
       "category": "Tagesschau",
-      "excerpt": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
+      "excerpt": "Bei einem Angriff der islamistischen Miliz Boko Haram im Tschad sind nach Militärangaben 56 Soldaten getötet worden. Bei den folgenden Gefechten nahe der Grenze zum Niger seien auch viele Mitglieder der Miliz getötet worden.",
       "source": "Tagesschau",
-      "date": "2026-12-25T08:17:33+01:00",
+      "date": "2026-12-26T09:38:19+01:00",
       "featured": false
     },
     {
-      "id": "7d0c74ef3ac3",
-      "title": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-      "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
+      "id": "ebaf11b597be",
+      "title": "Russia resumes strikes across Ukraine after ceasefire ends",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC World",
+      "excerpt": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
+      "source": "BBC World",
+      "date": "2026-12-26T09:35:19+00:00",
+      "featured": false
+    },
+    {
+      "id": "8fb964ca5f35",
+      "title": "LIVE-TICKER - Krieg in der Ukraine: Russische Angriffe nach Ende der Weihnachts-Waffenruhe – ein Toter, Verletzte und Schäden am Stromsystem",
+      "url": "https://www.nzz.ch/international/krieg-in-der-ukraine-finnland-meldet-mutmassliche-neue-luftraumverletzung-durch-russisches-flugzeug-angriff-auf-kiew-nach-ende-der-waffenruhe-ld.10021245",
+      "category": "NZZ",
+      "excerpt": "Seit fast fünf Jahren führt Russland Krieg gegen die Ukraine. Die wichtigsten Entwicklungen im Überblick.",
+      "source": "NZZ",
+      "date": "2026-12-26T09:18:07+00:00",
+      "featured": false
+    },
+    {
+      "id": "5c4cb4e628ae",
+      "title": "Brasilianer ächzen während Weihnachten unter Hitzewelle",
+      "url": "https://www.derstandard.at/story/3000000355911/brasilianer-aechzen-waehrend-weihnachten-unter-hitzewelle?ref=rss",
+      "category": "Der Standard",
+      "excerpt": "In São Paulo war es mit 36,6 Grad so heiß wie an Weihnachten noch nie seit Messbeginn. In Rio gilt seit drei Tagen die höchste Hitzewarnstufe",
+      "source": "Der Standard",
+      "date": "2026-12-26T09:11:44+00:00",
+      "featured": false
+    },
+    {
+      "id": "8dfa84031c5a",
+      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
+      "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
+      "category": "Gambling",
+      "excerpt": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubsUnregulated gambling companies will be banned from sponsoring Premier League clubs as part of a government crackdown on “irresponsible and unaccountable” operators.The ban, which will take effect in August 2027 ahead of the next football season, will block unregulated firms from sponsorship deals and physical advertising, meaning they can no longer appear on kits, stadium branding or pitch-side adverts. They will also be banned from holding naming rights for stadiums or training grounds. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-26T09:00:17+00:00",
+      "featured": false
+    },
+    {
+      "id": "1d18167fddfd",
+      "title": "Fracking-Boom wird zum Risiko für Argentiniens Umwelt",
+      "url": "https://www.tagesschau.de/ausland/amerika/argentinien-umwelt-fracking-lng-100.html",
+      "category": "Tagesschau",
+      "excerpt": "Argentinien setzt zunehmend auf den Export von Flüssiggas, gewonnen durch Fracking. Auch Deutschland soll bald zu den Abnehmern zählen. Doch der Sandabbau gefährdet Naturschutzgebiete. Es regt sich Protest. Von Kai Laufen.",
+      "source": "Tagesschau",
+      "date": "2026-12-26T08:49:44+01:00",
+      "featured": false
+    },
+    {
+      "id": "793e53fc73c8",
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC World",
+      "excerpt": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
+      "source": "BBC World",
+      "date": "2026-12-26T08:34:20+00:00",
+      "featured": false
+    },
+    {
+      "id": "dffccbb3ea2b",
+      "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
+      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
+      "category": "Tagesschau",
+      "excerpt": "Ramen, Sushi, Matcha: Japanische Ess- und Trinkkultur ist weltweit verbreitet. Nun versuchen sich Winzer in dem ostasiatischen Land mit Wein aus besonders klimaresistenten Trauben. Von Thorsten Iffland.",
+      "source": "Tagesschau",
+      "date": "2026-12-26T08:31:31+01:00",
+      "featured": false
+    },
+    {
+      "id": "7a18101131ce",
+      "title": "Österreich: Schneefall sorgt für Lawinengefahr und abgeschnittene Orte",
+      "url": "https://www.tagesschau.de/ausland/europa/oesterreich-lawinen-schnee-100.html",
+      "category": "Tagesschau",
+      "excerpt": "Bis zu einem Meter Neuschnee, dazu eine hohe Lawinengefahr - in Österreich sind deswegen einige Orte nicht mehr mit dem Auto zu erreichen. Am Dachstein wurden zwei Skifahrer verschüttet, konnten aber gerettet werden.",
+      "source": "Tagesschau",
+      "date": "2026-12-26T08:21:56+01:00",
+      "featured": false
+    },
+    {
+      "id": "d63b7482f8bd",
+      "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
+      "url": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
+      "category": "Homelessness",
+      "excerpt": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer termTen days before Christmas in Westminster, the UK’s rough sleeping capital, things are looking promising as Andy Burnham’s deadline for offering every rough sleeper in England a route off the streets nears.A “hotspot” near Victoria station, where six people were sleeping outside in September, is now empty, and the sleeping bags that once dotted the nearby area are nowhere to be seen. Continue reading...",
+      "source": "The Guardian",
+      "date": "2026-12-26T08:16:12+00:00",
+      "featured": false
+    },
+    {
+      "id": "6e6474ea53ec",
+      "title": "London’s Biggest Christmas Tradition Is Turning Everything Off",
+      "url": "https://www.nytimes.com/2026/12/25/world/europe/london-christmas-shutdown.html",
+      "category": "London (England)",
+      "excerpt": "Unlike New York, Paris or other major cities that run holiday schedules, London shuts down its entire public transit network. The people who keep the city running still need to get around.",
+      "source": "New York Times",
+      "date": "2026-12-26T08:11:54+00:00",
+      "featured": false
+    },
+    {
+      "id": "fcb336e87703",
+      "title": "The great Italian wine heist: who stole 30,000 bottles from high-end winery?",
+      "url": "https://www.theguardian.com/world/2026/dec/26/great-italian-wine-heist-30000-bottles-crime-marchesi-antinori",
       "category": "Italy",
-      "excerpt": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlashCalls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services.Even Italy, which for years has courted the wealthy with a generous flat tax regime on overseas income, has debated an “exit tax” on high-net-worth individuals leaving the country this year. Continue reading...",
+      "excerpt": "Unsolved theft in Tuscany worth €5m and two smaller raids in Piedmont show how wine is becoming as appealing to criminals as artIn the cavernous underground cellar of the Marchesi Antinori wine estate, carved into a hillside in Bargino, a hamlet in Tuscany, are row upon row of oak barrels, their contents slowly ageing. The setting is serene, much like an art gallery. But Renzo Cotarella, the chief executive of Marchesi Antinori, a family-owned business founded in the late 1300s and best known for its prestigious Tignanello and Solaia reds, is feeling anything but.More than two months have passed since Antinori was targeted in the biggest wine heist in Italy’s recent history. The theft followed two smaller ones at high-end Italian wineries this summer and underscored that thieves were becom",
       "source": "The Guardian",
-      "date": "2026-12-25T08:00:47+00:00",
-      "featured": false
-    },
-    {
-      "id": "285fdc310bfb",
-      "title": "HMRC was owed £27bn in overdue tax this autumn amid economic squeeze",
-      "url": "https://www.theguardian.com/politics/2026/dec/25/hmrc-overdue-tax-vat-paye",
-      "category": "HMRC",
-      "excerpt": "Exclusive: Corporation tax, VAT and PAYE outstanding shows UK ‘running on very thin margins’, says expertBritain’s tax authority was owed £27bn in overdue payments this autumn despite continued attempts to crack down on the issue, suggesting many organisations are still struggling to find money to pay their bill.The figure includes overdue corporation tax, VAT and pay as you earn, the system used by HM Revenue and Customs to collect income tax and national insurance from employees’ salaries. Continue reading...",
-      "source": "The Guardian",
-      "date": "2026-12-25T08:00:47+00:00",
-      "featured": false
-    },
-    {
-      "id": "ba5d1b478af4",
-      "title": "Krieg gegen die Ukraine: Waffenruhe weiterhin größtenteils intakt",
-      "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html",
-      "category": "Tagesschau",
-      "excerpt": "An der Frontlinie scheint es trotz Waffenruhe sporadisch zu Kampfhandlungen zu kommen - sowohl Präsident Selenskyj als auch Kremlchef Putin beschuldigten sich gegenseitig. In der Nacht gab es in der Ukraine vereinzelt Luftalarm.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T07:40:54+01:00",
-      "featured": false
-    },
-    {
-      "id": "7afe3814193c",
-      "title": "Gaza-Krieg überschattet Mitternachtsmesse in Bethlehem",
-      "url": "https://www.tagesschau.de/ausland/asien/weihnachten-bethlehem-mitternachtsmesse-100.html",
-      "category": "Tagesschau",
-      "excerpt": "In Bethlehem haben Einheimische und Besucher aus aller Welt die Mitternachtsmesse gefeiert. Trotz festlicher Stimmung überschatteten der Gaza-Krieg und seine Folgen den traditionellen Gottesdienst. Von Bettina Meier.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T07:12:52+01:00",
-      "featured": false
-    },
-    {
-      "id": "e6dc30524d7b",
-      "title": "Pop-Ikone der 1980er-Jahre: Was heute von George Michael bleibt",
-      "url": "https://www.tagesschau.de/kultur/george-michael-214.html",
-      "category": "Tagesschau",
-      "excerpt": "Mit \"Last Christmas\" landete George Michael 1984 einen der größten Weihnachtshits aller Zeiten. Der vor zehn Jahren verstorbene Brite war aber weit mehr als nur ein Popstar. Von Ida Hermes.",
-      "source": "Tagesschau",
-      "date": "2026-12-25T06:49:01+01:00",
+      "date": "2026-12-26T08:08:26+00:00",
       "featured": false
     }
   ],
   "finance": [
+    {
+      "id": "65dbd78ee58d",
+      "title": "Do We Really Need All Those Pickleball Courts?",
+      "url": "https://www.nytimes.com/2026/12/26/business/picklr-bankruptcy-pickleball-slows.html",
+      "category": "Pickleball (Sport)",
+      "excerpt": "A major franchiser of pickleball facilities has filed for bankruptcy. Clubs have closed and consolidated across the country. The shakeout comes after a breathless expansion that left some places flooded with courts.",
+      "source": "NYT Business",
+      "date": "2026-12-26T10:01:07+00:00",
+      "featured": false
+    },
+    {
+      "id": "07e290d48bad",
+      "title": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+      "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+      "category": "Automobiles",
+      "excerpt": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+      "source": "NYT Business",
+      "date": "2026-12-26T10:00:09+00:00",
+      "featured": false
+    },
+    {
+      "id": "36c63e2897dc",
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "source": "BBC Business",
+      "date": "2026-12-26T09:50:53+00:00",
+      "featured": false
+    },
+    {
+      "id": "77be930d1040",
+      "title": "Are influencers changing the way we see car boot sales?",
+      "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+      "source": "BBC Business",
+      "date": "2026-12-26T07:11:56+00:00",
+      "featured": false
+    },
+    {
+      "id": "baacd4bd354e",
+      "title": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+      "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+      "category": "France",
+      "excerpt": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+      "source": "NYT Business",
+      "date": "2026-12-26T05:01:08+00:00",
+      "featured": false
+    },
+    {
+      "id": "c39293d3e667",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+      "source": "Cointelegraph",
+      "date": "2026-12-25T21:50:46+00:00",
+      "featured": false
+    },
+    {
+      "id": "f105ccbb9568",
+      "title": "High Housing Costs Are Giving Rise to Multigenerational Living",
+      "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+      "category": "Personal Finances",
+      "excerpt": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+      "source": "NYT Business",
+      "date": "2026-12-25T21:05:57+00:00",
+      "featured": false
+    },
+    {
+      "id": "8c3308eebe47",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Magazine",
+      "excerpt": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+      "source": "Cointelegraph",
+      "date": "2026-12-25T18:00:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "599dc5b5498d",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Markets",
+      "excerpt": "Historical market patterns suggest Bitcoin remains vulnerable to fresh lows in the three months following a major sell-off.",
+      "source": "Cointelegraph",
+      "date": "2026-12-25T16:04:58+00:00",
+      "featured": false
+    },
+    {
+      "id": "9f835ca0f50c",
+      "title": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
+      "url": "https://www.nytimes.com/2026/12/25/business/persian-gulf-ai-export-controls.html",
+      "category": "Artificial Intelligence",
+      "excerpt": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
+      "source": "NYT Business",
+      "date": "2026-12-25T15:34:32+00:00",
+      "featured": false
+    },
+    {
+      "id": "583f584bfa88",
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Business",
+      "excerpt": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "source": "BBC Business",
+      "date": "2026-12-25T14:01:20+00:00",
+      "featured": false
+    },
+    {
+      "id": "78f7a83e386d",
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+      "source": "Cointelegraph",
+      "date": "2026-12-25T13:33:38+00:00",
+      "featured": false
+    },
+    {
+      "id": "64d59802d1c0",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "url": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "category": "Latest News",
+      "excerpt": "Coinbase said a deposit processing bug led to the theft of corporate cash but said the attackers did not gain access to its systems or customer accounts.",
+      "source": "Cointelegraph",
+      "date": "2026-12-25T13:31:41+00:00",
+      "featured": false
+    },
     {
       "id": "7500ee77e304",
       "title": "Feuds and a Fortune: A French Fry Heiress Takes the Family Firm to Court",
@@ -1964,155 +2094,215 @@
       "featured": false
     },
     {
-      "id": "30dc6385018f",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
-      "source": "BBC Business",
-      "date": "2026-12-24T19:16:27+00:00",
-      "featured": false
-    },
-    {
-      "id": "45339d67cf92",
-      "title": "Diesel Prices Dip Below $5 for First Time in Months",
-      "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
-      "category": "Oil (Petroleum) and Gasoline",
-      "excerpt": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+      "id": "1c2591318648",
+      "title": "U.S. and China Extend Trade Truce to July",
+      "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+      "category": "China",
+      "excerpt": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
       "source": "NYT Business",
-      "date": "2026-12-24T19:15:21+00:00",
-      "featured": false
-    },
-    {
-      "id": "2a67ad0a9cda",
-      "title": "OpenAI Reveals What Caused Its A.I. Agents to Hold a Virtual Wedding",
-      "url": "https://www.nytimes.com/2026/12/24/business/openai-agents-wedding-cause.html",
-      "category": "Artificial Intelligence",
-      "excerpt": "An employee gave A.I. agents unauthorized access to the internet and deliberately disabled alerts that would have been sent to other employees.",
-      "source": "NYT Business",
-      "date": "2026-12-24T19:09:46+00:00",
-      "featured": false
-    },
-    {
-      "id": "f653f91d669b",
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "url": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Magazine",
-      "excerpt": "AI advances are pushing banks to upgrade their security systems years earlier than expected, according to Etherealize co-founder Danny Ryan.",
-      "source": "Cointelegraph",
-      "date": "2026-12-24T18:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "91b33916a4d9",
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "url": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "A smart contract exploit involving Butter Network has drained an estimated $3.2 million from crypto wallets.",
-      "source": "Cointelegraph",
-      "date": "2026-12-24T17:31:54+00:00",
-      "featured": false
-    },
-    {
-      "id": "a72bece585d5",
-      "title": "Singapore to Bring Criminal Charges Against Megaspeed",
-      "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-      "category": "Nvidia Security Controversy",
-      "excerpt": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
-      "source": "NYT Business",
-      "date": "2026-12-24T16:45:13+00:00",
-      "featured": false
-    },
-    {
-      "id": "06d7cab0e901",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "source": "BBC Business",
-      "date": "2026-12-24T16:40:54+00:00",
-      "featured": false
-    },
-    {
-      "id": "2f2d4375b020",
-      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Markets",
-      "excerpt": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-      "source": "Cointelegraph",
-      "date": "2026-12-24T16:26:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "f60f6b2c26cf",
-      "title": "Council seeks to reassure people over bank details request",
-      "url": "https://www.bbc.co.uk/news/articles/c90kk8n5yxm0o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "Colchester City Council has been contacting about 15,000 households about banking details.",
-      "source": "BBC Business",
-      "date": "2026-12-24T15:44:29+00:00",
-      "featured": false
-    },
-    {
-      "id": "691f3f25c26b",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "source": "BBC Business",
-      "date": "2026-12-24T15:28:06+00:00",
-      "featured": false
-    },
-    {
-      "id": "324aba89c417",
-      "title": "What ‘Mr. Irrelevant’ Reveals About David Ellison, Hollywood’s New King",
-      "url": "https://www.nytimes.com/2026/12/24/business/media/skydance-ellison-mr-irrelevant.html",
-      "category": "Movies",
-      "excerpt": "“Mr. Irrelevant” reveals a different side of David Ellison, the blockbuster-loving owner of Warner Bros. and Paramount.",
-      "source": "NYT Business",
-      "date": "2026-12-24T14:42:03+00:00",
-      "featured": false
-    },
-    {
-      "id": "83cf71cc2a4c",
-      "title": "Giant airship company goes into administration",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Business",
-      "excerpt": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "source": "BBC Business",
-      "date": "2026-12-24T13:34:28+00:00",
-      "featured": false
-    },
-    {
-      "id": "a481f9217cc8",
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
-      "source": "Cointelegraph",
-      "date": "2026-12-24T12:24:16+00:00",
-      "featured": false
-    },
-    {
-      "id": "f5d1df78eb95",
-      "title": "US Treasury finalizes rules for state oversight of stablecoins",
-      "url": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "category": "Latest News",
-      "excerpt": "Eligible state-licensed stablecoin issuers can continue operating for up to 12 months while federal regulators review state regulatory frameworks.",
-      "source": "Cointelegraph",
-      "date": "2026-12-24T10:56:22+00:00",
+      "date": "2026-12-24T19:32:55+00:00",
       "featured": false
     }
   ],
   "crypto": {
-    "btc_eur": 46876,
-    "btc_usd": 50205,
-    "btc_24h": 3.8934845621989,
-    "eth_eur": 1501.91,
-    "eth_usd": 1608.57,
-    "eth_24h": 2.7281542718605016
+    "btc_eur": 45655,
+    "btc_usd": 48994,
+    "btc_24h": -3.265030810289186,
+    "eth_eur": 1458.51,
+    "eth_usd": 1565.17,
+    "eth_24h": -3.4468362347947443
   },
   "sport_articles": [
+    {
+      "id": "6d7d001b7444",
+      "title": "LeBron James gewinnt gegen Sohn und Ex-Team",
+      "url": "https://www.derstandard.at/story/3000000355915/lebron-james-gewinnt-gegen-sohn-und-ex-team?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Philadelphia setzt sich gegen die Lakers durch. Die New York Knicks verlieren bereits ihr 16. Saisonspiel",
+      "source": "Der Standard Sport",
+      "date": "2026-12-26T10:33:05+00:00",
+      "featured": false
+    },
+    {
+      "id": "b5f1039d4eb0",
+      "title": "LeBron James gewinnt historisches Duell",
+      "url": "https://sport.orf.at/stories/3166660/",
+      "category": "Basketball",
+      "excerpt": "LeBron James hat das Basketball-Duell mit seinem Sohn Bronny bei der weihnachtlichen Rückkehr nach Los Angeles klar für sich entschieden. Der bald 42-Jährige gewann am Freitag (Ortszeit) in der National Basketball Associaiton (NBA) mit den Philadelphia 76ers 126:104 (63:61) gegen sein Ex-Team Los Angeles Lakers. Es war ein historisches Duell, denn erstmals standen sich Vater und Sohn in einem NBA-Spiel gegenüber.",
+      "source": "ORF Sport",
+      "date": "2026-12-26T10:30:29+01:00",
+      "featured": false
+    },
+    {
+      "id": "f88a7ea894df",
+      "title": "Ergebnisse und Statistik",
+      "url": "https://sport.orf.at/stories/3166616/",
+      "category": "Ski Nordisch",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-26T10:30:28+01:00",
+      "featured": false
+    },
+    {
+      "id": "5bce5445ab79",
+      "title": "Der steinige Weg zur Premiere der Frauen",
+      "url": "https://sport.orf.at/stories/3166391/",
+      "category": "Ski Nordisch",
+      "excerpt": "Jahrelang haben die Skispringerinnen dafür gekämpft, nun wird ihr Traum Wirklichkeit: Ab Montag (Qualifikation ab 13.30 Uhr, im Livestream in ORF ON, ab 14.10 Uhr live in ORF1) springen bei der 75. Vierschanzentournee erstmals auch Frauen um den „Goldenden Adler“. Für die Athletinnen ist das mehr als ein neuer Bewerb – es ist ein Meilenstein und ein weiterer Schritt in einer Entwicklung, die sich über Jahrzehnte erstreckt und in der auch österreichische Athletinnen eine wichtige Rolle spielen.",
+      "source": "ORF Sport",
+      "date": "2026-12-26T10:30:28+01:00",
+      "featured": false
+    },
+    {
+      "id": "1bc5cbf066c1",
+      "title": "Bears seal play-off spot as Bills close in on AFC top seed",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/cjlyy29z0vexo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "The Chicago Bears secure a play-off spot as the Buffalo Bills close in on AFC top seed after victory on Christmas Day.",
+      "source": "BBC Sport",
+      "date": "2026-12-26T10:13:49+00:00",
+      "featured": false
+    },
+    {
+      "id": "2c5e88f596fd",
+      "title": "Trent Jr. verlässt nach Millionenstrafe Bucks",
+      "url": "https://sport.orf.at/stories/3166661/",
+      "category": "Basketball",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-26T09:52:45+01:00",
+      "featured": false
+    },
+    {
+      "id": "a7a9a3abdeef",
+      "title": "Bills schenken sich Schlüsselsieg in Denver",
+      "url": "https://sport.orf.at/stories/3166654/",
+      "category": "US-Sport",
+      "excerpt": "Der Traum vom ersten Super-Bowl-Titel hat für die Buffalo Bills am Freitag (Ortszeit) neue Nahrung erhalten: Das Team von Star-Quarterback Josh Allen schenkte sich am ersten Weihnachtstag einen 24:20-Sieg im Schlagerspiel bei den Denver Broncos. Damit ist der Weg frei für den Topplatz in der American Football Conference (AFC), der ein Freilos und Heimrecht im Play-off garantiert. Den hatten die Bills zuletzt 1993 inne. Die Chicago Bears nahmen indes mit einem 21:19 gegen die Green Bay Packers auch die Detroit Lions mit ins Play-off. Titelverteidiger Seattle machte mit einem 20:13 gegen die LA Rams den nächsten Schritt.",
+      "source": "ORF Sport",
+      "date": "2026-12-26T09:40:04+01:00",
+      "featured": false
+    },
+    {
+      "id": "6367aea6af8c",
+      "title": "Traditionsrennen Sydney-Hobart gestartet",
+      "url": "https://sport.orf.at/stories/3166657/",
+      "category": "Sport",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-26T09:09:41+01:00",
+      "featured": false
+    },
+    {
+      "id": "7391ab42df7c",
+      "title": "'It felt like the backyard' - LeBron and Bronny make father-son history",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/c98rrj3zy816o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "LeBron and Bronny James make history as the first father-son duo to play against each other in an NBA game.",
+      "source": "BBC Sport",
+      "date": "2026-12-26T08:53:15+00:00",
+      "featured": false
+    },
+    {
+      "id": "9b4fedcd9c18",
+      "title": "Why Donnarumma is struggling - and what Man City should do",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gg503g18yo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Tony Pulis explains how he would deal with a goalkeeper who is making as many mistakes as Manchester City's Gianluigi Donnarumma has this season.",
+      "source": "BBC Sport",
+      "date": "2026-12-26T08:28:00+00:00",
+      "featured": false
+    },
+    {
+      "id": "fb21ef97fa62",
+      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "After winning the F1 Academy title, Alisha Palmowski is preparing to compete at the Race of Champions, an event she once watched as a young fan.",
+      "source": "BBC Sport",
+      "date": "2026-12-26T07:54:39+00:00",
+      "featured": false
+    },
+    {
+      "id": "4ab09c8ecfeb",
+      "title": "Who am I? Plus today's other quizzes",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm7448219y40o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "source": "BBC Sport",
+      "date": "2026-12-26T06:27:25+00:00",
+      "featured": false
+    },
+    {
+      "id": "c2ce44dc17f1",
+      "title": "The reasons behind Liverpool's curious running stats",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx8ddj6vj82no?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Liverpool are running less than their Premier League rivals but sprinting more - are they working smarter or is Andoni Iraola having to compromise?",
+      "source": "BBC Sport",
+      "date": "2026-12-26T06:25:23+00:00",
+      "featured": false
+    },
+    {
+      "id": "e3bc6e4f724d",
+      "title": "Unlicensed betting sponsors to be banned from Premier League",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.",
+      "source": "BBC Sport",
+      "date": "2026-12-26T06:07:10+00:00",
+      "featured": false
+    },
+    {
+      "id": "270f7d68baeb",
+      "title": "Prommegger brennt auf seinen letzten Ritt",
+      "url": "https://sport.orf.at/stories/3166652/",
+      "category": "Sport",
+      "excerpt": "Andreas Prommegger ist im alpinen Snowboard-Weltcup das, was man eine Institution nennt. Die Saison 2026/27 mit dem Highlight Heim-WM im März im Montafon ist allerdings die letzte in der erfolgreichen Karriere des mittlerweile 46-jährigen Salzburgers. Bei den Titelkämpfen möchte er noch einmal um den Titel mitmischen: „Das wäre ein cooler Karriereabschluss. Aber es ist kein Selbstläufer, weil wir ein wahnsinnig starkes Team haben.“",
+      "source": "ORF Sport",
+      "date": "2026-12-25T19:33:51+01:00",
+      "featured": false
+    },
+    {
+      "id": "afcbf748c0b5",
+      "title": "Rangnick heizt Stadiondebatte an",
+      "url": "https://sport.orf.at/stories/3166653/",
+      "category": "Fußball",
+      "excerpt": "Ralf Rangnick scheint in den mindestens noch zwei Jahren als Teamchef der österreichischen Fußballer noch zwei große Ziele zu haben: die Qualifikation für die EM 2028 in Großbritannien und Irland und die Weichenstellung für ein neues Nationalstadion in oder in der Nähe von Wien. Denn die Evaluierung von Alternativen zur Hauptstadt könnte sich positiv auswirken, wie der Deutsche in einem „Kurier“-Interview am Freitag durchblicken ließ: „In dem Moment, wo sich herausstellt, dass andere Standorte machbar sind, kommt vielleicht in die Happel-Geschichte Bewegung.“",
+      "source": "ORF Sport",
+      "date": "2026-12-25T18:35:16+01:00",
+      "featured": false
+    },
+    {
+      "id": "9afb776b104f",
+      "title": "Südafrikanischer Sprinter starb mit 28 Jahren",
+      "url": "https://www.derstandard.at/story/3000000355903/suedafrikanischer-sprinter-starb-mit-28-jahren?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Clarence Munyai nahm zweimal an den Olympischen Spielen und heuer bei den umstrittenen \"Enhanced Games\" teil",
+      "source": "Der Standard Sport",
+      "date": "2026-12-25T18:33:14+00:00",
+      "featured": false
+    },
+    {
+      "id": "f05dcf3ed188",
+      "title": "Bilderrausch im Zeichen der fünf Ringe",
+      "url": "https://sport.orf.at/stories/3166393/",
+      "category": "Sport",
+      "excerpt": "Die Blicke der Wintersportfans waren im Februar auf die norditalienischen Alpen und die Metropole Mailand gerichtet. Zum 25. Mal ging es um olympisches Gold, Silber und Bronze, allerdings waren die Wege zwischen den Wettkampfstätten so weit wie noch nie zuvor. Dennoch waren die Spiele von Mailand-Cortina ein bildgewaltiges Spektakel, in dem auch die Farbkombination rot-weiß-rot für das eine oder andere prägende Motiv sorgte.",
+      "source": "ORF Sport",
+      "date": "2026-12-25T18:00:19+01:00",
+      "featured": false
+    },
+    {
+      "id": "56ae8c0a1d29",
+      "title": "Sabitzer statt Kalajdžić, Austria statt Rapid: Das waren unsere Sporthighlights 2026",
+      "url": "https://www.derstandard.at/story/3000000355315/sabitzer-statt-kalajdzic-austria-statt-rapid-das-waren-unsere-sporthighlights-2026?ref=rss",
+      "category": "Der Standard Sport",
+      "excerpt": "Von Kansas City über die Verdonschlucht bis nach Cortina und Favoriten: Fünf persönliche Erinnerungen aus der STANDARD-Sportredaktion",
+      "source": "Der Standard Sport",
+      "date": "2026-12-25T16:00:00+00:00",
+      "featured": false
+    },
     {
       "id": "794ac4500595",
       "title": "First look: A fairy-tale comedy about a troll, a ghost and a witch",
@@ -2121,6 +2311,56 @@
       "excerpt": "Unwrap the adaptation of Julia Donaldson and Axel Scheffler's story on Christmas Day",
       "source": "BBC Sport",
       "date": "2026-12-25T15:36:25+00:00",
+      "featured": false
+    },
+    {
+      "id": "c82feda39459",
+      "title": "Phelps-Coach macht Mladenovic Beine",
+      "url": "https://sport.orf.at/stories/3166644/",
+      "category": "Schwimmen",
+      "excerpt": "Luka Mladenovic will den nächsten Schritt in seiner Karriere machen. Am Stützpunkt der österreichischen Schwimmhoffnung an der University of Texas in Austin (USA) wird bei den „Longhorns“ genannten Sportlern keine Zeit verschwendet. Mladenovic ist im Sommer von Michigan nach Texas gewechselt, um bei Bob Bowman, dem Ex-Coach von Legende Michael Phelps, näher an die Weltspitze zu kommen. Die ersten Trainings überraschten den Salzburger.",
+      "source": "ORF Sport",
+      "date": "2026-12-25T15:06:24+01:00",
+      "featured": false
+    },
+    {
+      "id": "2bec2d6d4e33",
+      "title": "Südafrikanischer Sprinter stirbt mit 28 Jahren",
+      "url": "https://sport.orf.at/stories/3166651/",
+      "category": "Chronik",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-25T15:03:47+01:00",
+      "featured": false
+    },
+    {
+      "id": "8cb362c9b935",
+      "title": "Kransjka Gora besteht Schneekontrolle",
+      "url": "https://sport.orf.at/stories/3166647/",
+      "category": "Ski Alpin",
+      "excerpt": "",
+      "source": "ORF Sport",
+      "date": "2026-12-25T12:22:30+01:00",
+      "featured": false
+    },
+    {
+      "id": "293a57d98b9a",
+      "title": "When England's players held a Christmas panto",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+      "source": "BBC Sport",
+      "date": "2026-12-25T12:04:29+00:00",
+      "featured": false
+    },
+    {
+      "id": "11e00430a7fa",
+      "title": "66 goals in 10 games - the most remarkable day in English football history?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm4gny51z92yo?at_medium=RSS&at_campaign=rss",
+      "category": "BBC Sport",
+      "excerpt": "If you're on social media at this time of year, it's almost impossible to avoid a screenshot of the football results for Boxing Day 1963.",
+      "source": "BBC Sport",
+      "date": "2026-12-25T12:02:24+00:00",
       "featured": false
     },
     {
@@ -2172,246 +2412,6 @@
       "source": "ORF Sport",
       "date": "2026-12-25T10:30:29+01:00",
       "featured": false
-    },
-    {
-      "id": "46c3ec697f17",
-      "title": "Magischer Moment prägte WM-Comeback",
-      "url": "https://sport.orf.at/stories/3166602/",
-      "category": "Fußball",
-      "excerpt": "Wer an das rot-weiß-rote Fußballjahr 2026 denkt, hat wohl schnell drei Worte im Kopf: „Bist du deppat.“ Der auf Anhieb legendäre Kommentar von ORF-Sportreporter Daniel Warmuth war im Sommer das Sahnehäubchen auf jenem magischen Moment, der Österreichs Comeback bei einer Fußballweltmeisterschaft prägte: Beim dramatischen 3:3 gegen Algerien in Kansas City verhinderte der Last-Minute-Treffer von Sasa Kalajdzic das vorzeitige Aus und sorgte für Ekstase im ganzen Land. Das ÖFB-Team erfüllte am Ende die Pflicht, mehr allerdings nicht.",
-      "source": "ORF Sport",
-      "date": "2026-12-25T10:30:29+01:00",
-      "featured": false
-    },
-    {
-      "id": "84b6f126f81c",
-      "title": "Jake Paul muss nächste Niederlage einstecken",
-      "url": "https://sport.orf.at/stories/3166640/",
-      "category": "Sport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-25T10:21:50+01:00",
-      "featured": false
-    },
-    {
-      "id": "6ca65746388f",
-      "title": "Der boxende Influencer Jake Paul kassierte eine erneute K.o.-Niederlage",
-      "url": "https://www.derstandard.at/story/3000000355891/der-boxende-influencer-jake-paul-kassierte-eine-erneute-ko-niederlage?ref=rss",
-      "category": "Der Standard Sport",
-      "excerpt": "Gegen den ehemaligen Kickbox-Weltmeister Doumbe ging Paul in Dubai in der sechsten Runde zu Boden",
-      "source": "Der Standard Sport",
-      "date": "2026-12-25T10:13:31+00:00",
-      "featured": false
-    },
-    {
-      "id": "d94b34af6488",
-      "title": "\"Eis ist rutschig\": Die besten Sprüche und Pointen im Sportjahr 2026",
-      "url": "https://www.derstandard.at/story/3000000355855/eis-ist-rutschig-die-besten-sprueche-und-pointen-im-sportjahr-2026?ref=rss",
-      "category": "Der Standard Sport",
-      "excerpt": "Von Vincent Kriechmayrs Holzbrettln über Dietmar Kühbauers Trinkfreude bis zu Stephanie Brunners kurioser Medaillenbilanz: ein Rückblick in Zitaten",
-      "source": "Der Standard Sport",
-      "date": "2026-12-25T10:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "0e2b5adccd92",
-      "title": "Sportjahr 2027 mit Ski-WM und Fußball-EM-Qualifikation als Highlights",
-      "url": "https://www.derstandard.at/story/3000000355704/sportjahr-2027-mit-ski-wm-und-fussball-em-qualifikation-als-highlights?ref=rss",
-      "category": "Der Standard Sport",
-      "excerpt": "Ski-WM von 1. bis 14. Februar in Crans-Montana, ÖFB-Männer wollen sich für die EURO 2028 qualifizieren. ÖFB-Frauen hoffen auf erstmalige WM-Teilnahme im Sommer in Brasilien",
-      "source": "Der Standard Sport",
-      "date": "2026-12-25T10:00:00+00:00",
-      "featured": false
-    },
-    {
-      "id": "9907ebce507a",
-      "title": "Fans haben Philadelphia aufgegeben",
-      "url": "https://sport.orf.at/stories/3166638/",
-      "category": "US-Sport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-25T09:49:40+01:00",
-      "featured": false
-    },
-    {
-      "id": "fc7e967d4d35",
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-      "source": "BBC Sport",
-      "date": "2026-12-25T09:43:10+00:00",
-      "featured": false
-    },
-    {
-      "id": "ec05fd5aad7c",
-      "title": "Knicks-Star Towns erhält Millionenvertrag",
-      "url": "https://sport.orf.at/stories/3166637/",
-      "category": "Basketball",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-25T09:17:39+01:00",
-      "featured": false
-    },
-    {
-      "id": "0d6dc9a1bc4d",
-      "title": "The 26 best sports photos of 2026 - and the stories behind them",
-      "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
-      "source": "BBC Sport",
-      "date": "2026-12-25T08:35:33+00:00",
-      "featured": false
-    },
-    {
-      "id": "4277932a8675",
-      "title": "BBC Sport's big cricket quiz of the year",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
-      "source": "BBC Sport",
-      "date": "2026-12-25T08:25:35+00:00",
-      "featured": false
-    },
-    {
-      "id": "46ea6742821d",
-      "title": "What is it like to play sport on Christmas Day?",
-      "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
-      "source": "BBC Sport",
-      "date": "2026-12-25T08:13:50+00:00",
-      "featured": false
-    },
-    {
-      "id": "b82c374e7f94",
-      "title": "Paul knocked out before farcical KSI confrontation",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T23:52:31+00:00",
-      "featured": false
-    },
-    {
-      "id": "ea3c52982c33",
-      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T23:02:45+00:00",
-      "featured": false
-    },
-    {
-      "id": "2eafbbfabda6",
-      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T22:41:12+00:00",
-      "featured": false
-    },
-    {
-      "id": "6100315cef38",
-      "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T18:59:18+00:00",
-      "featured": false
-    },
-    {
-      "id": "93a6ef02dda5",
-      "title": "Draper will not make injury comeback in Australia",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Jack Draper decides against making a January comeback from injury at Australian Open.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T18:41:07+00:00",
-      "featured": false
-    },
-    {
-      "id": "3b4b9fb38949",
-      "title": "Why Dragons are hoping it's 24th time lucky",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cm2kkdg145w3o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Dragons look to end a 12-year run of 23 consecutive league defeats by Cardiff when the two rivals meet at Rodney Parade on 26 December.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T17:22:30+00:00",
-      "featured": false
-    },
-    {
-      "id": "0d8800fd7b54",
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T16:25:39+00:00",
-      "featured": false
-    },
-    {
-      "id": "889633e9dbc1",
-      "title": "Is Barrett the biggest signing in Prem history?",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cvx2x3x2pkyro?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "BBC Sport analyses Beauden Barrett's move to Bristol - and you can have your say on the biggest signings down the years.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T15:50:15+00:00",
-      "featured": false
-    },
-    {
-      "id": "4e1ad394301c",
-      "title": "Volles Programm an den Feiertagen",
-      "url": "https://sport.orf.at/stories/3166634/",
-      "category": "Chronik",
-      "excerpt": "Der Spitzensport steht nicht still. Die Pausen, in den Fans auf ihren Lieblings-(TV)-Sport verzichten müssen, werden immer kürzer, so auch zu den Weihnachtsfeiertagen. In England wird ab dem 26. Dezember („Boxing Day“) durchgespielt. Hochsaison herrscht auf den Skipisten von Gosau bis Flachau, auf den Sprungschanzen und in den Eishallen. Der ORF überträgt wie gewohnt live. Spektakel bieten der US-Sport und die Darts-WM in London.",
-      "source": "ORF Sport",
-      "date": "2026-12-24T15:46:32+01:00",
-      "featured": false
-    },
-    {
-      "id": "5ca1d904977d",
-      "title": "Football-Star Raimann gibt sein Glück weiter",
-      "url": "https://sport.orf.at/stories/3166632/",
-      "category": "Leute",
-      "excerpt": "Mit einer eigenen Stiftung will Österreichs einziger NFL-Profi Bernhard Raimann auch abseits des Footballfeldes etwas bewirken. Die vom 29-jährigen Wiener und seiner Ehefrau Calli gegründete „Raimann Family Foundation“ unterstützt Kinder mit schweren und chronischen Krankheiten sowie deren Familien. Die Stiftung hilft auf unterschiedlichste Weise und erfüllt auch Weihnachtswünsche.",
-      "source": "ORF Sport",
-      "date": "2026-12-24T15:46:31+01:00",
-      "featured": false
-    },
-    {
-      "id": "b30c0f8d08e0",
-      "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
-      "category": "BBC Sport",
-      "excerpt": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
-      "source": "BBC Sport",
-      "date": "2026-12-24T15:38:55+00:00",
-      "featured": false
-    },
-    {
-      "id": "112c0f6b5851",
-      "title": "Innsbruck trennt sich von Stürmer Scherbak",
-      "url": "https://sport.orf.at/stories/3166635/",
-      "category": "Eishockey",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-24T15:36:27+01:00",
-      "featured": false
-    },
-    {
-      "id": "6f24f88bbcb7",
-      "title": "Woods nimmt Ausnahmeregel für 2027 in Anspruch",
-      "url": "https://sport.orf.at/stories/3166633/",
-      "category": "Trendsport",
-      "excerpt": "",
-      "source": "ORF Sport",
-      "date": "2026-12-24T14:33:35+01:00",
-      "featured": false
     }
   ],
   "briefing": {
@@ -2419,6 +2419,6 @@
     "date": "2026-11-16T12:14:02.916117+00:00"
   },
   "_meta": {
-    "last_updated": "2026-12-25T11:14:18.882638+00:00"
+    "last_updated": "2026-12-26T10:43:26.472358+00:00"
   }
 }
